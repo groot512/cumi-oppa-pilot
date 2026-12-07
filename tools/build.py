@@ -14,7 +14,7 @@ RUNTIME = r"""
   var DICT = dataEl ? JSON.parse(dataEl.textContent) : {ko:{},id:{},en:{}};
   var DEF = document.documentElement.getAttribute('data-default-lang') || 'ko';
   var LANGS = ['ko','id','en'];
-  var ATTRS = ['aria-label','alt','title','placeholder','content'];
+  var ATTRS = ['aria-label','alt','title','placeholder','content','data-label'];
   var nodes = [].slice.call(document.querySelectorAll('[data-i]'));
   var orig = {};
   nodes.forEach(function(el){
@@ -85,7 +85,7 @@ def main():
             merged[lang].update(d.get(lang, {}))
     src = open(page, encoding="utf-8").read()
     # coverage check
-    keys = set(re.findall(r'data-i="(\d+)"', src)) | set(re.findall(r'data-i-[a-z-]+="(a\d+)"', src))
+    keys = set(re.findall(r'data-i="(\d+)"', src)) | set(re.findall(r'data-i-[a-z-]+="(a\d+|L\d+)"', src))
     for lang in ("id", "en"):
         missing = sorted(keys - set(merged[lang].keys()), key=lambda x: (x[0] != 'a', int(x.lstrip('a')) if x.lstrip('a').isdigit() else 0))
         extra = set(merged[lang].keys()) - keys
