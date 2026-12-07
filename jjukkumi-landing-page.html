@@ -39,11 +39,11 @@ button{font-family:inherit}
 .lang button.on{background:var(--red);color:#fff}
 /* concept photos */
 .hero-photo{margin:0;position:relative}
-.hero-photo img{display:block;width:100%;max-width:460px;margin:0 auto;border-radius:22px;border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.hero-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;max-width:460px;margin:0 auto;border-radius:22px;border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 60px rgba(0,0,0,.55)}
 .hero-photo figcaption{margin-top:10px;text-align:center;font-size:10.5px;letter-spacing:.06em;color:#8c8073}
 .art-photo{display:block;width:100%;height:170px;object-fit:cover;border-radius:12px}
 .popshot{margin:26px 0 4px}
-.popshot img{display:block;width:100%;border-radius:20px;border:1px solid rgba(255,255,255,.12);max-height:340px;object-fit:cover}
+.popshot img{display:block;width:100%;height:320px;border-radius:20px;border:1px solid rgba(255,255,255,.12);object-fit:cover}
 .popshot figcaption{margin-top:9px;font-size:10.5px;color:#8c8073;letter-spacing:.04em}
 .concept-note{display:inline-block;font-size:10px;font-weight:900;letter-spacing:.08em;background:rgba(245,185,63,.16);color:#f5b93f;border:1px solid rgba(245,185,63,.35);border-radius:5px;padding:3px 7px;margin-bottom:10px}
 /* hero */
@@ -493,9 +493,9 @@ footer .big i{font-style:normal;color:var(--red)}
           </div>
           <label for="vlevel" data-ko="좋아하는 매운맛 단계" data-id="LEVEL PEDAS FAVORIT" data-en="FAVOURITE SPICE LEVEL">LEVEL PEDAS FAVORIT</label>
           <select id="vlevel" name="level">
-            <option value="1">Level 1 · Santai</option>
-            <option value="2" selected>Level 2 · Nendang</option>
-            <option value="3">Level 3 · Berani?</option>
+            <option value="1" data-ko="Level 1 · 순한맛" data-id="Level 1 · Santai" data-en="Level 1 · Mild">Level 1 · Santai</option>
+            <option value="2" selected data-ko="Level 2 · 매운맛" data-id="Level 2 · Nendang" data-en="Level 2 · Spicy">Level 2 · Nendang</option>
+            <option value="3" data-ko="Level 3 · 도전?" data-id="Level 3 · Berani?" data-en="Level 3 · Dare?">Level 3 · Berani?</option>
           </select>
           <button class="btn btn-p" type="submit" style="margin-top:6px" data-ko="보내고 코드 받기" data-id="Kirim &amp; dapatkan kode" data-en="Send &amp; get my code">Kirim &amp; dapatkan kode</button>
           <p class="fine" data-ko="보내면 팝업 개점 소식을 왓츠앱으로 받는 데 동의하는 것입니다. 데이터는 판매하지 않습니다." data-id="Dengan mengirim, kamu setuju dihubungi lewat WhatsApp soal pembukaan pop-up. Data tidak dijual." data-en="By submitting you agree to be contacted on WhatsApp about the pop-up opening. We do not sell data.">Dengan mengirim, kamu setuju dihubungi lewat WhatsApp soal pembukaan pop-up. Data tidak dijual.</p>
@@ -608,9 +608,7 @@ footer .big i{font-style:normal;color:var(--red)}
       var el = nodes[i];
       var txt = el.getAttribute('data-'+lang);
       if (txt === null) continue;
-      if (el.tagName === 'OPTION' || el.tagName === 'BUTTON' || el.tagName === 'A' || el.tagName === 'SPAN' || el.tagName === 'LI' || el.tagName === 'P' || el.tagName === 'DIV' || el.tagName === 'H1' || el.tagName === 'H2' || el.tagName === 'H3' || el.tagName === 'H4' || el.tagName === 'LABEL' || el.tagName === 'B' || el.tagName === 'SMALL' || el.tagName === 'I' || el.tagName === 'STRONG') {
-        el.innerHTML = txt;
-      }
+      el.innerHTML = txt;
     }
     var phs = document.querySelectorAll('[data-ph-ko][data-ph-id][data-ph-en]');
     for (var j=0;j<phs.length;j++){
