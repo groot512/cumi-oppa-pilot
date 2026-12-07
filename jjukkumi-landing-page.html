@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CUMI OPPA — Pedas Nendang, Halal Tenang</title>
+<meta name="description" content="Gurita mini bumbu Korea, tanpa babi dan tanpa lard. Pop-up Jakarta & Bandung.">
+<style>
+:root{
+  --red:#e0322a;--red-d:#b8241d;--coral:#ff6b4a;--ink:#17150f;--ink2:#221f18;
+  --cream:#faf6ec;--line:#2e2a22;--muted:#a99c8c;--green:#2e6b4c;--butter:#f5b93f;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:62px;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--ink);color:var(--cream);font-size:16px;line-height:1.65;
+ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+ overflow-wrap:break-word}
+img,svg{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+h1,h2,h3,h4{margin:0;line-height:1.15;letter-spacing:-.02em;font-weight:900}
+p{margin:0 0 12px}
+a{color:inherit}
+button{font-family:inherit}
+/* header */
+.hdr{position:sticky;top:0;z-index:80;background:rgba(23,21,15,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+.hdr .in{display:flex;align-items:center;gap:12px;max-width:1080px;margin:0 auto;padding:10px 16px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;flex:0 0 auto}
+.logo svg{width:26px;height:26px}
+.logo b{font-family:"Arial Black",Impact,sans-serif;font-size:15px;letter-spacing:.04em;color:var(--cream)}
+.logo b i{font-style:normal;color:var(--red)}
+.nav{display:none;gap:18px;margin-left:auto;font-size:13px;font-weight:700;letter-spacing:.02em}
+.nav a{text-decoration:none;color:#d9cdbe;opacity:.9}
+.nav a:hover{color:#fff}
+@media(min-width:860px){.nav{display:flex}}
+.lang{margin-left:auto;display:flex;border:1px solid rgba(255,255,255,.2);border-radius:999px;overflow:hidden}
+@media(min-width:860px){.lang{margin-left:12px}}
+.lang button{background:transparent;border:0;color:#c9bcae;font-size:12px;font-weight:800;padding:6px 11px;cursor:pointer;letter-spacing:.04em}
+.lang button.on{background:var(--red);color:#fff}
+/* hero */
+.hero{position:relative;padding:34px 0 0;overflow:hidden;background:
+ radial-gradient(90% 70% at 85% 0%,rgba(224,50,42,.35) 0%,rgba(224,50,42,0) 60%),
+ radial-gradient(70% 60% at 0% 100%,rgba(46,107,76,.25) 0%,rgba(46,107,76,0) 65%),var(--ink)}
+.hero .grid2{display:grid;gap:18px}
+@media(min-width:900px){.hero .grid2{grid-template-columns:1.15fr .85fr;align-items:center}}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:800;letter-spacing:.18em;color:#ffa48f;margin-bottom:14px}
+.eyebrow:before{content:"";width:22px;height:2px;background:var(--red)}
+.hero h1{font-size:clamp(36px,11vw,74px);letter-spacing:-.045em}
+.hero h1 .l2{color:var(--red);display:block}
+.hero .sub{color:#cfc2b4;font-size:clamp(15px,3.8vw,18px);margin:16px 0 0;max-width:30em}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:13px 22px;font-weight:900;font-size:14.5px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,background .15s ease}
+.btn:active{transform:scale(.97)}
+.btn-p{background:var(--red);color:#fff;box-shadow:0 8px 24px rgba(224,50,42,.35)}
+.btn-p:hover{background:var(--red-d)}
+.btn-g{background:transparent;color:var(--cream);border:1.5px solid rgba(255,255,255,.28)}
+.btn-g:hover{border-color:#fff}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.bdg{font-size:10.5px;font-weight:900;letter-spacing:.08em;border:1px solid rgba(255,255,255,.22);border-radius:6px;padding:6px 9px;color:#e3d7c9}
+.bdg.r{background:var(--red);border-color:var(--red);color:#fff}
+.bdg.g{background:rgba(46,107,76,.18);border-color:rgba(46,107,76,.6);color:#a9d8bf}
+/* hero art */
+.plate{display:flex;align-items:center;justify-content:center;position:relative;padding:10px 0 0}
+.plate svg{width:100%;max-width:420px;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.steam{animation:rise 4.5s ease-in-out infinite;transform-origin:center}
+.steam:nth-child(2){animation-delay:1.1s}
+.steam:nth-child(3){animation-delay:2.2s}
+@keyframes rise{0%{opacity:0;transform:translateY(6px) scale(.96)}35%{opacity:.75}100%{opacity:0;transform:translateY(-26px) scale(1.06)}}
+.flame{animation:flick 1.8s ease-in-out infinite}
+@keyframes flick{0%,100%{opacity:.85}50%{opacity:1}}
+/* marquee */
+.marq{border-top:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.1);overflow:hidden;background:#120f0b;margin-top:26px}
+.marq .track{display:flex;gap:0;white-space:nowrap;animation:slide 26s linear infinite;width:max-content}
+.marq span{font-family:"Arial Black",Impact,sans-serif;font-size:13px;letter-spacing:.14em;padding:11px 18px;color:#8d8073}
+.marq span b{color:var(--coral)}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* sections */
+.sec{padding:54px 0}
+.sec.cream{background:var(--cream);color:var(--ink)}
+.sec.dark2{background:#120f0b}
+.kick{font-size:11.5px;font-weight:900;letter-spacing:.2em;color:var(--red);margin-bottom:8px;text-transform:uppercase}
+.sec.cream .kick{color:var(--red-d)}
+.sec h2{font-size:clamp(26px,6.2vw,44px)}
+.sec .desc{color:#b9ab9c;font-size:15.5px;margin-top:12px;max-width:40em}
+.sec.cream .desc{color:#655b52}
+.grid3{display:grid;gap:14px;margin-top:26px}
+@media(min-width:760px){.grid3{grid-template-columns:repeat(3,1fr)}}
+.card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:20px}
+.sec.cream .card{background:#fff;border:1px solid #e6dbc9}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{font-size:14px;color:#b9ab9c;margin:0}
+.sec.cream .card p{color:#6a6057}
+.ico{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(224,50,42,.14);margin-bottom:12px}
+.sec.cream .ico{background:#fbe7e4}
+/* menu */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.filters button{background:#f0e8d9;color:#5c5349;border:0;border-radius:999px;padding:8px 14px;font-size:12.5px;font-weight:800;cursor:pointer}
+.filters button.on{background:var(--ink);color:var(--cream)}
+.menu{display:grid;gap:16px;margin-top:18px}
+@media(min-width:680px){.menu{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.menu{grid-template-columns:repeat(3,1fr)}}
+.mcard{background:#fff;border:1px solid #e6dbc9;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+.mcard:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(41,31,20,.12)}
+.mcard .art{background:#1b1914;padding:10px}
+.mcard .body{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.mcard .top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.mcard h3{font-size:17px;color:var(--ink)}
+.mcard .price{font-weight:900;font-size:16px;color:var(--red-d);white-space:nowrap}
+.mcard p{font-size:13px;color:#6d635a;margin:0;line-height:1.55}
+.lvl{display:inline-flex;gap:3px;margin-top:2px}
+.lvl i{width:16px;height:5px;border-radius:3px;background:#e6dbc9}
+.lvl[data-l="1"] i:nth-child(1){background:var(--butter)}
+.lvl[data-l="2"] i:nth-child(-n+2){background:var(--coral)}
+.lvl[data-l="3"] i{background:var(--red)}
+.tagrow{display:flex;flex-wrap:wrap;gap:5px;margin-top:auto;padding-top:8px}
+.mini{font-size:9.5px;font-weight:900;letter-spacing:.06em;background:#f4eee2;color:#6a6057;border-radius:4px;padding:3px 6px}
+.mini.g{background:#e7f2ec;color:#1f5b41}
+.hidden{display:none!important}
+/* halal */
+.hal{display:grid;gap:16px;margin-top:26px}
+@media(min-width:820px){.hal{grid-template-columns:1fr 1fr}}
+.hlist{list-style:none;padding:0;margin:0}
+.hlist li{display:flex;gap:10px;padding:10px 0;border-bottom:1px dashed #365033;font-size:14px;color:#cfc2b4}
+.hlist li:last-child{border-bottom:0}
+.hlist .x{flex:0 0 22px;height:22px;border-radius:50%;background:rgba(224,50,42,.16);color:#ff8a78;display:grid;place-items:center;font-size:11px;font-weight:900;margin-top:2px}
+.stack-badges{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sb{border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:14px;text-align:center}
+.sb b{display:block;font-family:"Arial Black",Impact,sans-serif;font-size:15px;letter-spacing:.04em}
+.sb span{font-size:11px;color:#a99c8c}
+.sb.g{border-color:rgba(46,107,76,.7);background:rgba(46,107,76,.12)}
+.sb.g b{color:#a9d8bf}
+.sb.r{background:rgba(224,50,42,.12);border-color:rgba(224,50,42,.55)}
+.sb.r b{color:#ffa48f}
+/* popup */
+.pops{display:grid;gap:16px;margin-top:26px}
+@media(min-width:820px){.pops{grid-template-columns:1fr 1fr}}
+.pop{background:#fff;color:var(--ink);border-radius:20px;overflow:hidden;border:1px solid #e6dbc9}
+.pop .hd{padding:16px 18px;background:var(--ink);color:var(--cream);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pop .hd b{font-family:"Arial Black",Impact,sans-serif;font-size:18px;letter-spacing:.02em}
+.pop .hd span{font-size:10.5px;font-weight:900;letter-spacing:.1em;border:1px solid rgba(255,255,255,.3);padding:4px 8px;border-radius:5px}
+.pop .bd{padding:16px 18px 20px}
+.pop .date{font-size:20px;font-weight:900;letter-spacing:-.02em}
+.pop .place{font-size:13.5px;color:#6a6057;margin:6px 0 14px}
+.pop ul{list-style:none;padding:0;margin:0 0 14px;font-size:13px;color:#5f564d}
+.pop ul li{padding:5px 0 5px 20px;position:relative}
+.pop ul li:before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;border-radius:50%;background:var(--red)}
+.count{display:flex;gap:8px;margin:2px 0 6px}
+.cbox{background:#f4eee2;border-radius:10px;padding:8px 0;text-align:center;flex:1}
+.cbox b{display:block;font-size:19px;font-weight:900;font-variant-numeric:tabular-nums;line-height:1.1}
+.cbox span{font-size:9.5px;letter-spacing:.1em;color:#7a7066;font-weight:800}
+.pop .note{font-size:11.5px;color:#8a8076;margin:8px 0 0}
+/* vip */
+.vip{display:grid;gap:18px;margin-top:26px}
+@media(min-width:860px){.vip{grid-template-columns:.95fr 1.05fr}}
+.vipcard{background:linear-gradient(150deg,#e0322a 0%,#b8241d 60%,#8f1a15 100%);border-radius:22px;padding:24px 22px;position:relative;overflow:hidden;box-shadow:0 20px 50px rgba(224,50,42,.3)}
+.vipcard:after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;border:26px solid rgba(255,255,255,.09);right:-70px;top:-70px}
+.vipcard .t{font-size:11px;letter-spacing:.22em;font-weight:900;opacity:.85}
+.vipcard h3{font-size:34px;margin:8px 0 6px;letter-spacing:-.03em}
+.vipcard p{font-size:13.5px;opacity:.92;margin:0}
+.vipcard .stamp{margin-top:18px;font-family:"Arial Black",Impact,sans-serif;font-size:12px;letter-spacing:.1em;border:2px dashed rgba(255,255,255,.45);border-radius:12px;padding:10px 12px;text-align:center}
+form{display:grid;gap:10px}
+label{font-size:11.5px;font-weight:900;letter-spacing:.08em;color:#b9ab9c}
+input,select,textarea{width:100%;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:11px;padding:12px 13px;color:var(--cream);font-size:15px;font-family:inherit}
+input::placeholder,textarea::placeholder{color:#8c8073}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--coral);outline-offset:1px;border-color:transparent}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#a99c8c 50%),linear-gradient(135deg,#a99c8c 50%,transparent 50%);background-position:calc(100% - 18px) 20px,calc(100% - 13px) 20px;background-size:5px 5px;background-repeat:no-repeat}
+textarea{min-height:92px;resize:vertical}
+.fine{font-size:11px;color:#8c8073;line-height:1.5}
+.two{display:grid;gap:10px}
+@media(min-width:520px){.two{grid-template-columns:1fr 1fr}}
+.msg{border-radius:12px;padding:12px 14px;font-size:13.5px;display:none}
+.msg.ok{display:block;background:rgba(46,107,76,.18);border:1px solid rgba(46,107,76,.6);color:#b6e2c9}
+.msg.err{display:block;background:rgba(224,50,42,.16);border:1px solid rgba(224,50,42,.55);color:#ffb3a6}
+.coupon{display:none;margin-top:14px;background:#f4eee2;color:var(--ink);border-radius:16px;padding:16px;border:2px dashed var(--red)}
+.coupon.show{display:block}
+.coupon .code{font-family:"Arial Black",Impact,sans-serif;font-size:26px;letter-spacing:.06em;color:var(--red-d);margin:4px 0}
+.coupon p{font-size:12px;color:#6a6057;margin:6px 0 0}
+/* partner */
+.pt{display:grid;gap:18px;margin-top:26px}
+@media(min-width:860px){.pt{grid-template-columns:1fr 1fr}}
+/* footer */
+footer{background:#0c0a07;padding:40px 0 34px;border-top:1px solid rgba(255,255,255,.08)}
+footer .cols{display:grid;gap:20px}
+@media(min-width:760px){footer .cols{grid-template-columns:1.4fr 1fr 1fr}}
+footer h4{font-size:12px;letter-spacing:.16em;color:#8c8073;margin-bottom:10px}
+footer p,footer li{font-size:12.5px;color:#8c8073}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{padding:3px 0}
+footer .big{font-family:"Arial Black",Impact,sans-serif;font-size:20px;color:#f0e6d8;letter-spacing:.03em}
+footer .big i{font-style:normal;color:var(--red)}
+.legal{margin-top:26px;padding-top:16px;border-top:1px solid rgba(255,255,255,.07);font-size:11px;color:#6b6158;line-height:1.6}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="in">
+    <a class="logo" href="#top" aria-label="CUMI OPPA home">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 4c7 0 12 5 12 12 0 4-4 6-4 9 0 3 3 3 4 2 2-1 3 0 3 2 0 2-3 4-6 4-4 0-6-3-6-5 0-1 0-2 1-3 1-2 1-3 1-4 0-3-2-4-5-4s-5 1-5 4c0 1 0 2 1 4 1 1 1 2 1 3 0 2-2 5-6 5-3 0-6-2-6-4 0-2 1-3 3-2 1 1 4 1 4-2 0-3-4-5-4-9C8 9 13 4 20 4z" fill="#e0322a"/>
+        <circle cx="16" cy="15" r="1.9" fill="#17150f"/><circle cx="24" cy="15" r="1.9" fill="#17150f"/>
+        <path d="M17 21c1.5 1.5 4.5 1.5 6 0" stroke="#17150f" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+      </svg>
+      <b>CUMI <i>OPPA</i></b>
+    </a>
+    <nav class="nav">
+      <a href="#menu" data-id="Menu" data-en="Menu">Menu</a>
+      <a href="#halal" data-id="Halal" data-en="Halal">Halal</a>
+      <a href="#popup" data-id="Pop-up" data-en="Pop-up">Pop-up</a>
+      <a href="#vip" data-id="VIP" data-en="VIP">VIP</a>
+      <a href="#partner" data-id="Kemitraan" data-en="Partner">Kemitraan</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="btn-id" class="on" type="button">ID</button>
+      <button id="btn-en" type="button">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap grid2">
+    <div>
+      <span class="eyebrow" data-id="GURITA MINI · BUMBU KOREA" data-en="BABY OCTOPUS · KOREAN FIRE">GURITA MINI · BUMBU KOREA</span>
+      <h1>
+        <span data-id="Pedas" data-en="Fire">Pedas</span>
+        <span class="l2" data-id="Nendang." data-en="That Kicks.">Nendang.</span>
+        <span data-id="Halal" data-en="Halal">Halal</span>
+        <span class="l2" data-id="Tenang." data-en="At Ease.">Tenang.</span>
+      </h1>
+      <p class="sub" data-id="Gurita mini dipanggang di atas plat panas dengan bumbu gochujang Korea, ditambah beef short plate atau paha ayam. Tanpa babi, tanpa lard, tanpa alkohol di bumbunya." data-en="Baby octopus seared on a hot plate with Korean gochujang, topped with beef short plate or chicken thigh. No pork, no lard, no alcohol in the sauce.">Gurita mini dipanggang di atas plat panas dengan bumbu gochujang Korea, ditambah beef short plate atau paha ayam. Tanpa babi, tanpa lard, tanpa alkohol di bumbunya.</p>
+      <div class="cta-row">
+        <a class="btn btn-p" href="#vip" data-id="Klaim VIP Coupon" data-en="Claim VIP Coupon">Klaim VIP Coupon</a>
+        <a class="btn btn-g" href="#menu" data-id="Lihat Menu" data-en="See the Menu">Lihat Menu</a>
+      </div>
+      <div class="badges">
+        <span class="bdg r">NO PORK</span>
+        <span class="bdg">NO LARD</span>
+        <span class="bdg g">HALAL-FRIENDLY</span>
+        <span class="bdg">JAKARTA &amp; BANDUNG</span>
+      </div>
+    </div>
+    <div class="plate" aria-hidden="true">
+      <svg viewBox="0 0 400 360">
+        <g class="steam" fill="none" stroke="#f5b93f" stroke-width="3" stroke-linecap="round" opacity=".55">
+          <path d="M150 108c-12-16 6-24-4-38"/><path d="M200 96c-12-18 8-26-2-42"/><path d="M250 108c-12-16 6-24-4-38"/>
+        </g>
+        <ellipse cx="200" cy="248" rx="168" ry="72" fill="#0d0b08"/>
+        <ellipse cx="200" cy="238" rx="158" ry="64" fill="#221e16"/>
+        <ellipse cx="200" cy="234" rx="140" ry="54" fill="#100e0a"/>
+        <g class="flame" opacity=".9">
+          <ellipse cx="200" cy="236" rx="118" ry="42" fill="#8e2318" opacity=".65"/>
+        </g>
+        <g>
+          <ellipse cx="160" cy="226" rx="40" ry="26" fill="#c9302a"/>
+          <ellipse cx="160" cy="222" rx="36" ry="21" fill="#e04a33"/>
+          <ellipse cx="228" cy="214" rx="34" ry="22" fill="#9e2b1d"/>
+          <ellipse cx="196" cy="248" rx="38" ry="20" fill="#d94430"/>
+          <ellipse cx="246" cy="246" rx="26" ry="16" fill="#b8342a"/>
+          <path d="M124 204c14-10 32-12 46-8" stroke="#f5b93f" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <circle cx="150" cy="216" r="4" fill="#ffe9bd"/><circle cx="172" cy="210" r="3.4" fill="#ffe9bd"/>
+          <circle cx="226" cy="206" r="3.6" fill="#ffe9bd"/><circle cx="240" cy="214" r="3" fill="#ffe9bd"/>
+          <circle cx="196" cy="242" r="3" fill="#ffe9bd"/>
+          <path d="M132 246c10 6 24 8 36 6M212 262c10 4 22 2 30-2" stroke="#7dd6a6" stroke-width="4" fill="none" stroke-linecap="round"/>
+        </g>
+        <g opacity=".9">
+          <rect x="286" y="196" width="34" height="14" rx="7" fill="#f0dcb8" transform="rotate(-18 303 203)"/>
+          <rect x="104" y="256" width="32" height="13" rx="6.5" fill="#f0dcb8" transform="rotate(12 120 262)"/>
+        </g>
+        <text x="200" y="336" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="13" letter-spacing="4" fill="#8a7d6e">GURITA MINI · BEEF SHORT PLATE</text>
+      </svg>
+    </div>
+  </div>
+  <div class="marq" aria-hidden="true">
+    <div class="track">
+      <span>PEDAS <b>NENDANG</b> · HALAL <b>TENANG</b> · NO PORK · NO LARD · GURITA MINI · BUMBU KOREA · </span>
+      <span>PEDAS <b>NENDANG</b> · HALAL <b>TENANG</b> · NO PORK · NO LARD · GURITA MINI · BUMBU KOREA · </span>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="sec">
+  <div class="wrap">
+    <p class="kick" data-id="Kenapa Cumi Oppa" data-en="Why Cumi Oppa">Kenapa Cumi Oppa</p>
+    <h2 data-id="Tiga alasan orang datang, dan kembali." data-en="Three reasons people come, and come back.">Tiga alasan orang datang, dan kembali.</h2>
+    <p class="desc" data-id="Bukan sekadar makanan Korea. Ini soal api, kejelasan, dan meja yang bisa diduduki semua orang." data-en="Not just Korean food. It is about fire, clarity, and a table everyone can sit at.">Bukan sekadar makanan Korea. Ini soal api, kejelasan, dan meja yang bisa diduduki semua orang.</p>
+    <div class="grid3">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 2c1 4-3 5-3 9 0 2 1 3 3 3s3-1 3-3c0-1 0-2-1-3 2 1 4 3 4 6a6 6 0 1 1-12 0c0-5 4-7 6-12z" fill="#e0322a"/></svg></div>
+        <h3 data-id="Api yang jujur" data-en="Honest fire">Api yang jujur</h3>
+        <p data-id="Dipanggang di plat panas di depan mata. Aroma gochujang yang terbakar sedikit adalah tanda kami tidak pakai shortcut." data-en="Seared on a hot plate in front of you. That faint char of gochujang is the sign we take no shortcuts.">Dipanggang di plat panas di depan mata. Aroma gochujang yang terbakar sedikit adalah tanda kami tidak pakai shortcut.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6l7-3z" fill="none" stroke="#2e6b4c" stroke-width="2"/><path d="M8.5 12.2l2.4 2.4 4.6-4.8" fill="none" stroke="#2e6b4c" stroke-width="2" stroke-linecap="round"/></svg></div>
+        <h3 data-id="Bahan yang bisa ditanya" data-en="Ingredients you can question">Bahan yang bisa ditanya</h3>
+        <p data-id="Daftar bahan dan sertifikat saus dipasang di dinding. Kami tidak minta dipercaya—silakan baca." data-en="The ingredient list and sauce certificates are on the wall. We do not ask for blind trust—read them.">Daftar bahan dan sertifikat saus dipasang di dinding. Kami tidak minta dipercaya—silakan baca.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="8" cy="8" r="3" fill="none" stroke="#f5b93f" stroke-width="2"/><circle cx="16" cy="8" r="3" fill="none" stroke="#f5b93f" stroke-width="2"/><path d="M3 20c0-3 2.5-5 5-5s5 2 5 5M11 20c0-3 2.5-5 5-5s5 2 5 5" fill="none" stroke="#f5b93f" stroke-width="2"/></svg></div>
+        <h3 data-id="Satu piring, berdua" data-en="One plate, two people">Satu piring, berdua</h3>
+        <p data-id="Porsi dibuat untuk dibagi. Tambah nasi, tambah keju, habiskan sampai nasi goreng terakhir." data-en="Portions are made to share. Add rice, add cheese, finish with fried rice in the leftover sauce.">Porsi dibuat untuk dibagi. Tambah nasi, tambah keju, habiskan sampai nasi goreng terakhir.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="sec cream" id="menu">
+  <div class="wrap">
+    <p class="kick" data-id="Menu" data-en="Menu">Menu</p>
+    <h2 data-id="Enam menu. Tidak lebih." data-en="Six dishes. No more.">Enam menu. Tidak lebih.</h2>
+    <p class="desc" data-id="Semua porsi sudah termasuk nasi. Pilih level pedas 1–3. Harga belum termasuk pajak dan service." data-en="Every portion includes rice. Choose spice level 1–3. Prices exclude tax and service.">Semua porsi sudah termasuk nasi. Pilih level pedas 1–3. Harga belum termasuk pajak dan service.</p>
+
+    <div class="filters" role="group" aria-label="Filter level pedas">
+      <button class="on" data-filter="all" type="button" data-id="Semua" data-en="All">Semua</button>
+      <button data-filter="1" type="button" data-id="Level 1 · Santai" data-en="Level 1 · Mild">Level 1 · Santai</button>
+      <button data-filter="2" type="button" data-id="Level 2 · Nendang" data-en="Level 2 · Spicy">Level 2 · Nendang</button>
+      <button data-filter="3" type="button" data-id="Level 3 · Berani?" data-en="Level 3 · Dare?">Level 3 · Berani?</button>
+    </div>
+
+    <div class="menu" id="menuGrid">
+      <!-- cards injected below via markup -->
+      <article class="mcard" data-lv="2 3">
+        <div class="art"><svg viewBox="0 0 240 120" aria-hidden="true"><ellipse cx="120" cy="66" rx="104" ry="44" fill="#2a261d"/><ellipse cx="120" cy="63" rx="94" ry="38" fill="#12100c"/><ellipse cx="100" cy="62" rx="32" ry="21" fill="#c9302a"/><ellipse cx="136" cy="56" rx="24" ry="16" fill="#8a2b20"/><ellipse cx="118" cy="76" rx="26" ry="15" fill="#d94b33"/><path d="M74 46c12-8 28-10 40-6" stroke="#f5b93f" stroke-width="3.4" fill="none" stroke-linecap="round"/><circle cx="94" cy="58" r="3" fill="#f7e7c4"/><circle cx="134" cy="54" r="3" fill="#f7e7c4"/></svg></div>
+        <div class="body">
+          <div class="top"><h3>CUMI SAPI</h3><span class="price">69K</span></div>
+          <p data-id="Gurita mini + beef short plate. Menu andalan, level 2 direkomendasikan." data-en="Baby octopus + beef short plate. The signature; level 2 recommended.">Gurita mini + beef short plate. Menu andalan, level 2 direkomendasikan.</p>
+          <span class="lvl" data-l="2"><i></i><i></i><i></i></span>
+          <div class="tagrow"><span class="mini g">INCLUDES RICE</span><span class="mini">BEEF</span></div>
+        </div>
+      </article>
+
+      <article class="mcard" data-lv="1 2">
+        <div class="art"><svg viewBox="0 0 240 120" aria-hidden="true"><ellipse cx="120" cy="66" rx="104" ry="44" fill="#2a261d"/><ellipse cx="120" cy="63" rx="94" ry="38" fill="#12100c"/><ellipse cx="98" cy="60" rx="30" ry="20" fill="#b8432f"/><ellipse cx="140" cy="66" rx="26" ry="17" fill="#e8c79a"/><rect x="128" y="52" width="30" height="11" rx="5.5" fill="#f0dcb8"/><rect x="86" y="72" width="28" height="10" rx="5" fill="#f0dcb8"/><path d="M72 44c12-6 24-6 34-2" stroke="#f5b93f" stroke-width="3.4" fill="none" stroke-linecap="round"/></svg></div>
+        <div class="body">
+          <div class="top"><h3>CUMI AYAM</h3><span class="price">59K</span></div>
+          <p data-id="Gurita mini + paha ayam fillet. Paling ringan di kantong, cocok untuk pertama kali." data-en="Baby octopus + chicken thigh fillet. The lightest on the wallet, best for a first try.">Gurita mini + paha ayam fillet. Paling ringan di kantong, cocok untuk pertama kali.</p>
+          <span class="lvl" data-l="1"><i></i><i></i><i></i></span>
+          <div class="tagrow"><span class="mini g">INCLUDES RICE</span><span class="mini">CHICKEN</span></div>
+        </div>
+      </article>
+
+      <article class="mcard" data-lv="1 2">
+        <div class="art"><svg viewBox="0 0 240 120" aria-hidden="true"><ellipse cx="120" cy="66" rx="104" ry="44" fill="#2a261d"/><ellipse cx="120" cy="63" rx="94" ry="38" fill="#12100c"/><ellipse cx="108" cy="64" rx="36" ry="23" fill="#c9302a"/><path d="M78 62c8-12 24-16 38-13 12 2 18 9 18 16 0 7-10 11-22 11-12 0-19-5-19-10" fill="#f2c94c"/><path d="M112 44c12 2 21 9 23 16" stroke="#f5b93f" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="146" cy="56" r="3" fill="#fff3d1"/></svg></div>
+        <div class="body">
+          <div class="top"><h3>CUMI KEJU</h3><span class="price">75K</span></div>
+          <p data-id="Cumi Sapi dengan mozzarella melimpah. Paling sering difoto, paling sering dipesan berdua." data-en="Cumi Sapi with a generous pour of mozzarella. Most photographed, most ordered for two.">Cumi Sapi dengan mozzarella melimpah. Paling sering difoto, paling sering dipesan berdua.</p>
+          <span class="lvl" data-l="1"><i></i><i></i><i></i></span>
+          <div class="tagrow"><span class="mini g">INCLUDES RICE</span><span class="mini">CHEESE</span></div>
+        </div>
+      </article>
+
+      <article class="mcard" data-lv="2 3">
+        <div class="art"><svg viewBox="0 0 240 120" aria-hidden="true"><ellipse cx="120" cy="66" rx="104" ry="44" fill="#2a261d"/><ellipse cx="120" cy="63" rx="94" ry="38" fill="#12100c"/><ellipse cx="100" cy="62" rx="30" ry="20" fill="#b8432f"/><rect x="118" y="52" width="34" height="12" rx="6" fill="#8d4a33" transform="rotate(-12 135 58)"/><rect x="84" y="72" width="32" height="11" rx="5.5" fill="#a55a3d" transform="rotate(8 100 77)"/><path d="M72 46c12-6 24-8 34-4" stroke="#f5b93f" stroke-width="3.4" fill="none" stroke-linecap="round"/></svg></div>
+        <div class="body">
+          <div class="top"><h3>CUMI SOSIS</h3><span class="price">62K</span></div>
+          <p data-id="Gurita mini + sosis sapi halal. Aman untuk anak, tetap pedas untuk orang tua." data-en="Baby octopus + halal beef sausage. Safe for kids, still spicy for the parents.">Gurita mini + sosis sapi halal. Aman untuk anak, tetap pedas untuk orang tua.</p>
+          <span class="lvl" data-l="2"><i></i><i></i><i></i></span>
+          <div class="tagrow"><span class="mini g">INCLUDES RICE</span><span class="mini">KID FRIENDLY</span></div>
+        </div>
+      </article>
+
+      <article class="mcard" data-lv="1 2 3">
+        <div class="art"><svg viewBox="0 0 240 120" aria-hidden="true"><ellipse cx="120" cy="66" rx="104" ry="44" fill="#2a261d"/><ellipse cx="120" cy="63" rx="94" ry="38" fill="#12100c"/><ellipse cx="112" cy="64" rx="42" ry="26" fill="#c9302a"/><ellipse cx="112" cy="60" rx="34" ry="20" fill="#e04a33"/><circle cx="98" cy="58" r="3.2" fill="#7dd6a6"/><circle cx="124" cy="66" r="3" fill="#7dd6a6"/><path d="M74 46c12-6 26-8 38-4" stroke="#f5b93f" stroke-width="3.4" fill="none" stroke-linecap="round"/></svg></div>
+        <div class="body">
+          <div class="top"><h3>CUMI ORIGINAL</h3><span class="price">59K</span></div>
+          <p data-id="Hanya gurita mini, porsi lebih besar. Untuk yang datang karena seafood, bukan karena daging." data-en="Baby octopus only, larger portion. For those who come for seafood, not meat.">Hanya gurita mini, porsi lebih besar. Untuk yang datang karena seafood, bukan karena daging.</p>
+          <span class="lvl" data-l="3"><i></i><i></i><i></i></span>
+          <div class="tagrow"><span class="mini g">INCLUDES RICE</span><span class="mini">SEAFOOD ONLY</span></div>
+        </div>
+      </article>
+
+      <article class="mcard" data-lv="2">
+        <div class="art"><svg viewBox="0 0 240 120" aria-hidden="true"><ellipse cx="120" cy="66" rx="104" ry="44" fill="#2a261d"/><ellipse cx="120" cy="63" rx="94" ry="38" fill="#12100c"/><rect x="66" y="46" width="108" height="40" rx="8" fill="#f0dcb8"/><ellipse cx="104" cy="66" rx="26" ry="15" fill="#c9302a"/><ellipse cx="140" cy="70" rx="20" ry="12" fill="#d94b33"/><path d="M84 52c10-4 22-4 30 0" stroke="#f5b93f" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="112" cy="64" r="2.6" fill="#2e6b4c"/><circle cx="136" cy="68" r="2.6" fill="#2e6b4c"/></svg></div>
+        <div class="body">
+          <div class="top"><h3>SET BERDUA</h3><span class="price">149K</span></div>
+          <p data-id="2 porsi + 2 nasi + corn cheese + 2 minuman. Rata-rata 74 ribu per orang." data-en="2 portions + 2 rice + corn cheese + 2 drinks. Around 74K per person.">2 porsi + 2 nasi + corn cheese + 2 minuman. Rata-rata 74 ribu per orang.</p>
+          <span class="lvl" data-l="2"><i></i><i></i><i></i></span>
+          <div class="tagrow"><span class="mini">FOR TWO</span><span class="mini g">BEST VALUE</span></div>
+        </div>
+      </article>
+    </div>
+    <p class="fine" style="margin-top:16px;color:#8a8076" data-id="* Harga dapat berubah. Untuk pesanan besar atau katering, hubungi kami lewat formulir kemitraan." data-en="* Prices may change. For large orders or catering, reach us through the partnership form.">* Harga dapat berubah. Untuk pesanan besar atau katering, hubungi kami lewat formulir kemitraan.</p>
+  </div>
+</section>
+
+<!-- HALAL -->
+<section class="sec dark2" id="halal">
+  <div class="wrap">
+    <p class="kick" data-id="Transparansi Halal" data-en="Halal Transparency">Transparansi Halal</p>
+    <h2 data-id="Kami tidak minta dipercaya. Kami tunjukkan." data-en="We do not ask for trust. We show it.">Kami tidak minta dipercaya. Kami tunjukkan.</h2>
+    <p class="desc" data-id="Sertifikasi halal untuk usaha kecil masih dalam proses. Sampai sertifikat terbit, kami memasang label yang bisa kami buktikan: No Pork · No Lard · Halal-Friendly." data-en="Halal certification for our scale is in progress. Until it is issued, we carry claims we can prove: No Pork · No Lard · Halal-Friendly.">Sertifikasi halal untuk usaha kecil masih dalam proses. Sampai sertifikat terbit, kami memasang label yang bisa kami buktikan: No Pork · No Lard · Halal-Friendly.</p>
+
+    <div class="hal">
+      <div>
+        <h3 style="font-size:16px;color:#ffa48f;margin-bottom:8px" data-id="Yang tidak ada di dapur kami" data-en="What is not in our kitchen">Yang tidak ada di dapur kami</h3>
+        <ul class="hlist">
+          <li><span class="x">✕</span><span data-id="Babi, dalam bentuk apa pun — daging, lemak, kaldu, sosis." data-en="Pork in any form — meat, fat, stock, sausage.">Babi, dalam bentuk apa pun — daging, lemak, kaldu, sosis.</span></li>
+          <li><span class="x">✕</span><span data-id="Lard dan minyak dari lemak babi." data-en="Lard and any fat-derived oil from pork.">Lard dan minyak dari lemak babi.</span></li>
+          <li><span class="x">✕</span><span data-id="Mirin, sake, atau alkohol memasak di bumbu kami." data-en="Mirin, sake, or cooking alcohol in our seasoning.">Mirin, sake, atau alkohol memasak di bumbu kami.</span></li>
+          <li><span class="x">✕</span><span data-id="Saus yang tidak punya daftar bahan dan sumber yang jelas." data-en="Sauces without a clear ingredient list and source.">Saus yang tidak punya daftar bahan dan sumber yang jelas.</span></li>
+        </ul>
+      </div>
+      <div class="stack-badges">
+        <div class="sb r"><b>NO PORK</b><span data-id="Dibuktikan dengan daftar bahan" data-en="Backed by ingredient lists">Dibuktikan dengan daftar bahan</span></div>
+        <div class="sb r"><b>NO LARD</b><span data-id="Minyak nabati &amp; mentega halal" data-en="Vegetable oil &amp; halal butter">Minyak nabati &amp; mentega halal</span></div>
+        <div class="sb g"><b>HALAL-FRIENDLY</b><span data-id="Bahan &amp; proses diaudit internal" data-en="Ingredients &amp; process internally audited">Bahan &amp; proses diaudit internal</span></div>
+        <div class="sb g"><b>NO ALCOHOL</b><span data-id="Tanpa mirin, tanpa sake" data-en="No mirin, no sake">Tanpa mirin, tanpa sake</span></div>
+      </div>
+    </div>
+    <p class="fine" style="margin-top:18px" data-id="Catatan: label Halal-Friendly bukan sertifikat halal. Sertifikat resmi (BPJPH) sedang kami proses melalui skema self-declare untuk usaha kecil. Sertifikat saus dan bahan tersedia untuk dilihat di kasir." data-en="Note: Halal-Friendly is not a halal certificate. Our official BPJPH certificate is being processed via the self-declare scheme for small businesses. Sauce and ingredient certificates are available at the counter.">Catatan: label Halal-Friendly bukan sertifikat halal. Sertifikat resmi (BPJPH) sedang kami proses melalui skema self-declare untuk usaha kecil. Sertifikat saus dan bahan tersedia untuk dilihat di kasir.</p>
+  </div>
+</section>
+
+<!-- POPUP -->
+<section class="sec" id="popup">
+  <div class="wrap">
+    <p class="kick" data-id="Pop-up Pilot 2027" data-en="Pop-up Pilot 2027">Pop-up Pilot 2027</p>
+    <h2 data-id="Dua kota. Delapan minggu. Satu uji rasa." data-en="Two cities. Eight weeks. One taste test.">Dua kota. Delapan minggu. Satu uji rasa.</h2>
+    <p class="desc" data-id="Kami membuka dapur sementara di Jakarta dan Bandung. Kalau dua kota ini bilang ya, kami buka permanen." data-en="We are opening a temporary kitchen in Jakarta and Bandung. If these two cities say yes, we stay.">Kami membuka dapur sementara di Jakarta dan Bandung. Kalau dua kota ini bilang ya, kami buka permanen.</p>
+
+    <div class="pops">
+      <div class="pop">
+        <div class="hd"><b>JAKARTA</b><span data-id="PILOT 1" data-en="PILOT 1">PILOT 1</span></div>
+        <div class="bd">
+          <p class="date">5 Feb – 1 Mar 2027</p>
+          <p class="place" data-id="Kota Kasablanka, Lantai Ground — area kuliner" data-en="Kota Kasablanka, Ground Floor — dining area">Kota Kasablanka, Lantai Ground — area kuliner</p>
+          <ul>
+            <li data-id="Senin–Minggu, 10.00–22.00 WIB" data-en="Mon–Sun, 10:00–22:00 WIB">Senin–Minggu, 10.00–22.00 WIB</li>
+            <li data-id="25 hari operasional" data-en="25 operating days">25 hari operasional</li>
+            <li data-id="Kapasitas 24 kursi + bar" data-en="24 seats + bar">Kapasitas 24 kursi + bar</li>
+          </ul>
+          <div class="count" data-countdown="2027-02-05T10:00:00+07:00" aria-live="off">
+            <div class="cbox"><b>--</b><span data-id="HARI" data-en="DAYS">HARI</span></div>
+            <div class="cbox"><b>--</b><span data-id="JAM" data-en="HRS">JAM</span></div>
+            <div class="cbox"><b>--</b><span data-id="MNT" data-en="MIN">MNT</span></div>
+            <div class="cbox"><b>--</b><span data-id="DTK" data-en="SEC">DTK</span></div>
+          </div>
+          <p class="note" data-id="Menuju hari pembukaan" data-en="Until opening day">Menuju hari pembukaan</p>
+        </div>
+      </div>
+
+      <div class="pop">
+        <div class="hd"><b>BANDUNG</b><span data-id="PILOT 2" data-en="PILOT 2">PILOT 2</span></div>
+        <div class="bd">
+          <p class="date">20 Mar – 16 Apr 2027</p>
+          <p class="place" data-id="Paris Van Java, Resort Level — dekat food court" data-en="Paris Van Java, Resort Level — near the food court">Paris Van Java, Resort Level — dekat food court</p>
+          <ul>
+            <li data-id="Senin–Minggu, 10.00–22.00 WIB" data-en="Mon–Sun, 10:00–22:00 WIB">Senin–Minggu, 10.00–22.00 WIB</li>
+            <li data-id="28 hari operasional" data-en="28 operating days">28 hari operasional</li>
+            <li data-id="Kapasitas 18 kursi + standing bar" data-en="18 seats + standing bar">Kapasitas 18 kursi + standing bar</li>
+          </ul>
+          <div class="count" data-countdown="2027-03-20T10:00:00+07:00" aria-live="off">
+            <div class="cbox"><b>--</b><span data-id="HARI" data-en="DAYS">HARI</span></div>
+            <div class="cbox"><b>--</b><span data-id="JAM" data-en="HRS">JAM</span></div>
+            <div class="cbox"><b>--</b><span data-id="MNT" data-en="MIN">MNT</span></div>
+            <div class="cbox"><b>--</b><span data-id="DTK" data-en="SEC">DTK</span></div>
+          </div>
+          <p class="note" data-id="Menuju hari pembukaan" data-en="Until opening day">Menuju hari pembukaan</p>
+        </div>
+      </div>
+    </div>
+    <p class="fine" style="margin-top:14px" data-id="Jadwal dan lokasi bersifat indikatif dan dapat berubah sesuai perizinan mal. Pengumuman final dikirim ke pemegang VIP coupon lebih dulu." data-en="Dates and locations are indicative and subject to mall permits. Final announcements go to VIP coupon holders first.">Jadwal dan lokasi bersifat indikatif dan dapat berubah sesuai perizinan mal. Pengumuman final dikirim ke pemegang VIP coupon lebih dulu.</p>
+  </div>
+</section>
+
+<!-- VIP -->
+<section class="sec cream" id="vip">
+  <div class="wrap">
+    <p class="kick" data-id="VIP Coupon" data-en="VIP Coupon">VIP Coupon</p>
+    <h2 data-id="Datang lebih awal, bayar lebih sedikit." data-en="Come early, pay less.">Datang lebih awal, bayar lebih sedikit.</h2>
+    <div class="vip">
+      <div class="vipcard">
+        <p class="t">CUMI OPPA · VIP</p>
+        <h3>20% OFF</h3>
+        <p data-id="Berlaku di hari pembukaan Jakarta &amp; Bandung. Khusus 500 orang pertama. Satu kupon per orang." data-en="Valid on opening days in Jakarta &amp; Bandung. First 500 people only. One coupon per person.">Berlaku di hari pembukaan Jakarta &amp; Bandung. Khusus 500 orang pertama. Satu kupon per orang.</p>
+        <div class="stamp" data-id="PEDAS NENDANG · HALAL TENANG" data-en="PEDAS NENDANG · HALAL TENANG">PEDAS NENDANG · HALAL TENANG</div>
+      </div>
+
+      <div>
+        <form id="vipForm" novalidate>
+          <div class="two">
+            <div><label for="vname" data-id="NAMA" data-en="NAME">NAMA</label><input id="vname" name="name" type="text" autocomplete="name" placeholder="Nama kamu" data-ph-id="Nama kamu" data-ph-en="Your name"></div>
+            <div><label for="vwa" data-id="WHATSAPP" data-en="WHATSAPP">WHATSAPP</label><input id="vwa" name="wa" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xx xxxx xxxx" data-ph-id="08xx xxxx xxxx" data-ph-en="08xx xxxx xxxx"></div>
+          </div>
+          <div><label for="vcity" data-id="KOTA" data-en="CITY">KOTA</label>
+            <select id="vcity" name="city">
+              <option value="jakarta" data-id="Jakarta — 5 Feb 2027" data-en="Jakarta — 5 Feb 2027">Jakarta — 5 Feb 2027</option>
+              <option value="bandung" data-id="Bandung — 20 Mar 2027" data-en="Bandung — 20 Mar 2027">Bandung — 20 Mar 2027</option>
+            </select>
+          </div>
+          <label for="vlevel" data-id="LEVEL PEDAS FAVORIT" data-en="FAVOURITE SPICE LEVEL">LEVEL PEDAS FAVORIT</label>
+          <select id="vlevel" name="level">
+            <option value="1">Level 1 · Santai</option>
+            <option value="2" selected>Level 2 · Nendang</option>
+            <option value="3">Level 3 · Berani?</option>
+          </select>
+          <button class="btn btn-p" type="submit" style="margin-top:6px" data-id="Kirim &amp; dapatkan kode" data-en="Send &amp; get my code">Kirim &amp; dapatkan kode</button>
+          <p class="fine" data-id="Dengan mengirim, kamu setuju dihubungi lewat WhatsApp soal pembukaan pop-up. Data tidak dijual." data-en="By submitting you agree to be contacted on WhatsApp about the pop-up opening. We do not sell data.">Dengan mengirim, kamu setuju dihubungi lewat WhatsApp soal pembukaan pop-up. Data tidak dijual.</p>
+          <div class="msg" id="vipMsg" role="status"></div>
+        </form>
+        <div class="coupon" id="coupon" role="status" aria-live="polite">
+          <p style="margin:0;font-size:11px;letter-spacing:.16em;font-weight:900;color:#8a8076" data-id="KODE VIP KAMU" data-en="YOUR VIP CODE">KODE VIP KAMU</p>
+          <div class="code" id="couponCode">OPPA-0000</div>
+          <p data-id="Tunjukkan kode ini di kasir saat hari pembukaan. Simpan tangkapan layar — kode ini juga dikirim ke WhatsApp kamu (simulasi)." data-en="Show this code at the counter on opening day. Save a screenshot — it is also sent to your WhatsApp (simulated).">Tunjukkan kode ini di kasir saat hari pembukaan. Simpan tangkapan layar — kode ini juga dikirim ke WhatsApp kamu (simulasi).</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PARTNER -->
+<section class="sec" id="partner">
+  <div class="wrap">
+    <p class="kick" data-id="Kemitraan" data-en="Partnership">Kemitraan</p>
+    <h2 data-id="Punya tempat, atau ingin bawa brand ini?" data-en="Have a space, or want to bring this brand?">Punya tempat, atau ingin bawa brand ini?</h2>
+    <p class="desc" data-id="Kami mencari partner mal, pemasok gurita dan daging halal, serta operator F&amp;B untuk ekspansi 2027–2028." data-en="We are looking for mall partners, halal octopus and meat suppliers, and F&amp;B operators for 2027–2028 expansion.">Kami mencari partner mal, pemasok gurita dan daging halal, serta operator F&amp;B untuk ekspansi 2027–2028.</p>
+
+    <div class="pt">
+      <div class="card" style="background:rgba(255,255,255,.04)">
+        <h3 style="font-size:16px;margin-bottom:10px" data-id="Yang kami cari" data-en="What we look for">Yang kami cari</h3>
+        <ul class="hlist" style="border:0">
+          <li><span class="x" style="background:rgba(245,185,63,.18);color:#f5b93f">01</span><span data-id="Pemasok gurita mini (baby octopus) skala konsisten, 300–800 kg/bulan." data-en="Baby octopus suppliers with consistent sizing, 300–800 kg/month.">Pemasok gurita mini (baby octopus) skala konsisten, 300–800 kg/bulan.</span></li>
+          <li><span class="x" style="background:rgba(245,185,63,.18);color:#f5b93f">02</span><span data-id="Produsen saus gochujang halal &amp; bersertifikat BPOM untuk OEM." data-en="Halal, BPOM-certified gochujang producers for OEM.">Produsen saus gochujang halal &amp; bersertifikat BPOM untuk OEM.</span></li>
+          <li><span class="x" style="background:rgba(245,185,63,.18);color:#f5b93f">03</span><span data-id="Manajemen mal dengan slot pop-up 18–24 m² di Jakarta/Bandung." data-en="Mall management with 18–24 sqm pop-up slots in Jakarta/Bandung.">Manajemen mal dengan slot pop-up 18–24 m² di Jakarta/Bandung.</span></li>
+          <li><span class="x" style="background:rgba(245,185,63,.18);color:#f5b93f">04</span><span data-id="Operator F&amp;B lokal untuk lisensi wilayah." data-en="Local F&amp;B operators for territory licensing.">Operator F&amp;B lokal untuk lisensi wilayah.</span></li>
+        </ul>
+      </div>
+
+      <div>
+        <form id="ptForm" novalidate>
+          <div class="two">
+            <div><label for="pco" data-id="PERUSAHAAN" data-en="COMPANY">PERUSAHAAN</label><input id="pco" type="text" placeholder="PT / Mall / Brand" data-ph-id="PT / Mall / Brand" data-ph-en="PT / Mall / Brand"></div>
+            <div><label for="pname" data-id="NAMA" data-en="NAME">NAMA</label><input id="pname" type="text" placeholder="Nama lengkap" data-ph-id="Nama lengkap" data-ph-en="Full name"></div>
+          </div>
+          <div class="two">
+            <div><label for="pemail" data-id="EMAIL" data-en="EMAIL">EMAIL</label><input id="pemail" type="email" inputmode="email" placeholder="nama@perusahaan.com" data-ph-id="nama@perusahaan.com" data-ph-en="name@company.com"></div>
+            <div><label for="ptype" data-id="JENIS" data-en="TYPE">JENIS</label>
+              <select id="ptype">
+                <option data-id="Pemasok bahan" data-en="Ingredient supplier">Pemasok bahan</option>
+                <option data-id="Saus / OEM" data-en="Sauce / OEM">Saus / OEM</option>
+                <option data-id="Mal / Properti" data-en="Mall / Property">Mal / Properti</option>
+                <option data-id="Operator / Investor" data-en="Operator / Investor">Operator / Investor</option>
+              </select>
+            </div>
+          </div>
+          <label for="pmsg" data-id="PESAN" data-en="MESSAGE">PESAN</label>
+          <textarea id="pmsg" placeholder="Ceritakan singkat: lokasi, kapasitas, atau produk." data-ph-id="Ceritakan singkat: lokasi, kapasitas, atau produk." data-ph-en="Briefly: location, capacity, or product."></textarea>
+          <button class="btn btn-p" type="submit" data-id="Kirim pesan" data-en="Send message">Kirim pesan</button>
+          <div class="msg" id="ptMsg" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <p class="big">CUMI <i>OPPA</i></p>
+        <p style="margin:8px 0 0" data-id="Gurita mini, bumbu Korea, tanpa babi. Dibuat untuk meja yang lebih ramai." data-en="Baby octopus, Korean fire, no pork. Made for a fuller table.">Gurita mini, bumbu Korea, tanpa babi. Dibuat untuk meja yang lebih ramai.</p>
+      </div>
+      <div>
+        <h4 data-id="JELAJAHI" data-en="EXPLORE">JELAJAHI</h4>
+        <ul>
+          <li><a href="#menu" data-id="Menu" data-en="Menu">Menu</a></li>
+          <li><a href="#halal" data-id="Transparansi Halal" data-en="Halal transparency">Transparansi Halal</a></li>
+          <li><a href="#popup" data-id="Jadwal Pop-up" data-en="Pop-up schedule">Jadwal Pop-up</a></li>
+          <li><a href="#partner" data-id="Kemitraan" data-en="Partnership">Kemitraan</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-id="HUBUNGI" data-en="CONTACT">HUBUNGI</h4>
+        <ul>
+          <li>hello@cumioppa.id</li>
+          <li>+62 811 0000 000</li>
+          <li>Instagram · TikTok · @cumioppa.id</li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal" data-id="Halaman ini adalah purwarupa (mock-up) untuk presentasi brand. Formulir tidak mengirim data ke server mana pun — isian hanya diproses di peramban kamu. Tanggal, lokasi, dan harga bersifat indikatif. Label Halal-Friendly bukan sertifikat halal BPJPH." data-en="This page is a prototype for brand presentation. Forms do not send data to any server — input is processed only in your browser. Dates, locations and prices are indicative. Halal-Friendly is not a BPJPH halal certificate.">Halaman ini adalah purwarupa (mock-up) untuk presentasi brand. Formulir tidak mengirim data ke server mana pun — isian hanya diproses di peramban kamu. Tanggal, lokasi, dan harga bersifat indikatif. Label Halal-Friendly bukan sertifikat halal BPJPH.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- i18n ---------- */
+  var current = 'id';
+  function applyLang(lang){
+    current = lang;
+    document.documentElement.lang = lang;
+    document.getElementById('btn-id').classList.toggle('on', lang==='id');
+    document.getElementById('btn-en').classList.toggle('on', lang==='en');
+    var nodes = document.querySelectorAll('[data-id][data-en]');
+    for (var i=0;i<nodes.length;i++){
+      var el = nodes[i];
+      var txt = el.getAttribute('data-'+lang);
+      if (txt === null) continue;
+      if (el.tagName === 'OPTION' || el.tagName === 'BUTTON' || el.tagName === 'A' || el.tagName === 'SPAN' || el.tagName === 'LI' || el.tagName === 'P' || el.tagName === 'DIV' || el.tagName === 'H1' || el.tagName === 'H2' || el.tagName === 'H3' || el.tagName === 'H4' || el.tagName === 'LABEL' || el.tagName === 'B' || el.tagName === 'SMALL' || el.tagName === 'I' || el.tagName === 'STRONG') {
+        el.innerHTML = txt;
+      }
+    }
+    var phs = document.querySelectorAll('[data-ph-id][data-ph-en]');
+    for (var j=0;j<phs.length;j++){
+      phs[j].setAttribute('placeholder', phs[j].getAttribute('data-ph-'+lang));
+    }
+    try{ localStorage.setItem('cumioppa_lang', lang); }catch(e){}
+  }
+  document.getElementById('btn-id').addEventListener('click', function(){ applyLang('id'); });
+  document.getElementById('btn-en').addEventListener('click', function(){ applyLang('en'); });
+
+  /* ---------- menu filter ---------- */
+  var fbtns = document.querySelectorAll('.filters button');
+  var cards = document.querySelectorAll('#menuGrid .mcard');
+  for (var f=0; f<fbtns.length; f++){
+    fbtns[f].addEventListener('click', function(){
+      for (var k=0;k<fbtns.length;k++) fbtns[k].classList.remove('on');
+      this.classList.add('on');
+      var lv = this.getAttribute('data-filter');
+      for (var c=0;c<cards.length;c++){
+        var ok = (lv === 'all') || (cards[c].getAttribute('data-lv').split(' ').indexOf(lv) > -1);
+        cards[c].classList.toggle('hidden', !ok);
+      }
+    });
+  }
+
+  /* ---------- countdown ---------- */
+  function pad(n){ return (n<10?'0':'')+n; }
+  function tick(){
+    var boxes = document.querySelectorAll('[data-countdown]');
+    for (var i=0;i<boxes.length;i++){
+      var target = new Date(boxes[i].getAttribute('data-countdown')).getTime();
+      var diff = target - Date.now();
+      if (isNaN(target)) continue;
+      if (diff < 0) diff = 0;
+      var d = Math.floor(diff/86400000);
+      var h = Math.floor(diff%86400000/3600000);
+      var m = Math.floor(diff%3600000/60000);
+      var s = Math.floor(diff%60000/1000);
+      var b = boxes[i].querySelectorAll('b');
+      if (b.length === 4){ b[0].textContent = d; b[1].textContent = pad(h); b[2].textContent = pad(m); b[3].textContent = pad(s); }
+    }
+  }
+  tick();
+  setInterval(tick, 1000);
+
+  /* ---------- helpers ---------- */
+  function setMsg(el, text, ok){
+    el.textContent = text;
+    el.className = 'msg ' + (ok ? 'ok' : 'err');
+  }
+  function validPhone(v){ return /^[0-9+\-\s()]{8,20}$/.test(v); }
+
+  /* ---------- VIP form (mock) ---------- */
+  var vip = document.getElementById('vipForm');
+  var vipMsg = document.getElementById('vipMsg');
+  var coupon = document.getElementById('coupon');
+  var couponCode = document.getElementById('couponCode');
+  var T = {
+    req: { id:'Nama dan nomor WhatsApp wajib diisi.', en:'Name and WhatsApp number are required.' },
+    phone: { id:'Nomor WhatsApp belum benar. Contoh: 0812 3456 7890', en:'That WhatsApp number looks wrong. Example: 0812 3456 7890' },
+    ok: { id:'Berhasil. Kode VIP kamu sudah dibuat di bawah.', en:'Done. Your VIP code is ready below.' }
+  };
+  function t(k){ return T[k][current]; }
+
+  vip.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('vname').value.trim();
+    var wa = document.getElementById('vwa').value.trim();
+    coupon.classList.remove('show');
+    if (!name || !wa){ setMsg(vipMsg, t('req'), false); return; }
+    if (!validPhone(wa)){ setMsg(vipMsg, t('phone'), false); return; }
+    var alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+    var code = 'OPPA-';
+    for (var i=0;i<4;i++){ code += alphabet.charAt(Math.floor(Math.random()*alphabet.length)); }
+    code += '-';
+    for (var j=0;j<2;j++){ code += alphabet.charAt(Math.floor(Math.random()*alphabet.length)); }
+    couponCode.textContent = code;
+    coupon.classList.add('show');
+    setMsg(vipMsg, t('ok'), true);
+    try{
+      localStorage.setItem('cumioppa_vip', JSON.stringify({code:code, name:name, city:document.getElementById('vcity').value, level:document.getElementById('vlevel').value}));
+    }catch(err){}
+  });
+
+  /* ---------- Partner form (mock) ---------- */
+  var pt = document.getElementById('ptForm');
+  var ptMsg = document.getElementById('ptMsg');
+  var PT = {
+    req: { id:'Perusahaan, nama, dan email wajib diisi.', en:'Company, name and email are required.' },
+    email: { id:'Alamat email belum benar.', en:'That email address looks wrong.' },
+    ok: { id:'Terkirim. Tim kami akan membalas dalam 3 hari kerja (simulasi).', en:'Sent. Our team will reply within 3 working days (simulated).' }
+  };
+  function pt_(k){ return PT[k][current]; }
+  pt.addEventListener('submit', function(e){
+    e.preventDefault();
+    var co = document.getElementById('pco').value.trim();
+    var nm = document.getElementById('pname').value.trim();
+    var em = document.getElementById('pemail').value.trim();
+    if (!co || !nm || !em){ setMsg(ptMsg, pt_('req'), false); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){ setMsg(ptMsg, pt_('email'), false); return; }
+    setMsg(ptMsg, pt_('ok'), true);
+    pt.reset();
+  });
+
+  /* ---------- restore ---------- */
+  try{
+    var saved = localStorage.getItem('cumioppa_lang');
+    if (saved === 'en') applyLang('en');
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>쭈꾸미 인도네시아 팝업 파일럿 사업기획서 | 한국·인도네시아 시장조사</title>
+<style>
+:root{
+  --ink:#1c1916; --muted:#6d645d; --line:#e7ded2; --bg:#fbf8f2; --card:#ffffff;
+  --red:#d92f24; --red2:#f2564a; --green:#2f6b4f; --gold:#d99a2b; --dark:#221e1b;
+  --chip:#f4efe5;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:56px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.68;font-size:16px;
+  font-family:-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",Roboto,"Helvetica Neue",Arial,sans-serif;
+  word-break:keep-all;overflow-wrap:break-word}
+img,svg{max-width:100%}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+a{color:var(--red)}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:60;background:rgba(251,248,242,.95);backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid var(--line)}
+.topbar .inner{display:flex;align-items:center;gap:10px;max-width:960px;margin:0 auto;padding:9px 14px}
+.brandmark{font-weight:900;font-size:13.5px;letter-spacing:.03em;white-space:nowrap;color:var(--dark)}
+.brandmark span{color:var(--red)}
+.navchips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding:2px 0}
+.navchips::-webkit-scrollbar{display:none}
+.navchips a{flex:0 0 auto;font-size:12.5px;color:#5f5650;text-decoration:none;border:1px solid var(--line);background:#fff;padding:5px 10px;border-radius:999px;white-space:nowrap}
+.navchips a:active{background:var(--chip)}
+/* hero */
+.hero{background:radial-gradient(120% 90% at 10% 0%,#3a1b16 0%,#221e1b 55%,#17140f 100%);color:#fdf7ee;padding:34px 0 26px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-60px;top:-40px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle at 40% 40%,rgba(242,86,74,.55),rgba(242,86,74,0) 70%)}
+.hero .kicker{font-size:12.5px;letter-spacing:.18em;color:#f0b7a4;font-weight:700;margin:0 0 10px}
+.hero h1{font-size:clamp(26px,6.4vw,42px);line-height:1.22;margin:0 0 12px;font-weight:900;letter-spacing:-.015em}
+.hero h1 em{font-style:normal;color:#ff8a72}
+.hero p.lead{font-size:15px;color:#d9cec2;margin:0 0 18px;max-width:46em}
+.meta{display:flex;flex-wrap:wrap;gap:8px;font-size:12.5px;color:#c9bcae}
+.meta b{color:#fff;font-weight:700}
+.pill{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:4px 10px;background:rgba(255,255,255,.06)}
+/* sections */
+section{padding:30px 0 6px}
+.sec-no{font-size:12px;letter-spacing:.16em;font-weight:800;color:var(--red);margin:0 0 6px}
+h2{font-size:clamp(21px,4.6vw,28px);line-height:1.3;margin:0 0 14px;font-weight:900;letter-spacing:-.01em}
+h3{font-size:clamp(17px,3.9vw,20px);margin:26px 0 10px;font-weight:800;line-height:1.4}
+h4{font-size:15.5px;margin:18px 0 6px;font-weight:800}
+p{margin:0 0 12px}
+.small{font-size:13.5px;color:var(--muted)}
+.tiny{font-size:12px;color:var(--muted);line-height:1.6}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 16px;margin:14px 0;box-shadow:0 1px 0 rgba(28,25,22,.03)}
+.card.tight{padding:13px 14px}
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:1fr 1fr}
+.g3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:700px){.g2,.g3{grid-template-columns:1fr}}
+/* stat */
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 14px}
+.stat .k{font-size:12px;color:var(--muted);margin:0 0 4px;letter-spacing:.02em}
+.stat .v{font-size:clamp(19px,4.6vw,23px);font-weight:900;letter-spacing:-.02em;line-height:1.2;margin:0}
+.stat .v small{font-size:12px;font-weight:700;color:var(--muted);margin-left:3px}
+.stat .n{font-size:11.5px;color:var(--muted);margin-top:4px;line-height:1.45}
+ul,ol{margin:0 0 12px;padding-left:20px}
+li{margin:5px 0}
+.callout{border-left:4px solid var(--gold);background:#fdf6e6;border-radius:0 12px 12px 0;padding:12px 14px;margin:14px 0;font-size:14.5px}
+.callout.red{border-color:var(--red);background:#fdeeec}
+.callout.green{border-color:var(--green);background:#eef6f1}
+.callout b{font-weight:800}
+.tag{display:inline-block;font-size:11.5px;font-weight:700;border-radius:6px;padding:2px 7px;background:var(--chip);color:#5b524b;margin:0 4px 4px 0}
+.tag.r{background:#fdeaea;color:#b31f16}
+.tag.g{background:#e7f2ec;color:#225c43}
+.tag.y{background:#fdf3dd;color:#8a6414}
+/* table */
+.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:14px;background:#fff;margin:12px 0}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:#f6f1e7;font-size:12px;letter-spacing:.03em;color:#5d544d;font-weight:800;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.sum td{background:#faf6ee;font-weight:800}
+tr.total td{background:#221e1b;color:#fff;font-weight:800;border-bottom:0}
+@media(max-width:680px){
+  table.stack{min-width:0}
+  .stack thead{display:none}
+  .stack tbody tr{display:block;border-bottom:1px solid var(--line);padding:6px 0}
+  .stack tbody tr:last-child{border-bottom:0}
+  .stack td{display:flex;gap:12px;justify-content:space-between;border:0;padding:5px 12px;font-size:13.5px}
+  .stack td::before{content:attr(data-label);color:var(--muted);font-size:12px;font-weight:700;flex:0 0 38%}
+  .stack td.num{text-align:right}
+  .stack tr.total td{background:#221e1b}
+  .stack tr.total td::before{color:#c9bcae}
+  .stack tr.sum td{background:#faf6ee}
+}
+/* chart frame */
+.chart{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 10px 6px;margin:12px 0}
+.chart figcaption{font-size:12.5px;color:var(--muted);padding:6px 6px 4px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:var(--muted);padding:2px 6px 6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+/* timeline */
+.tl{position:relative;margin:14px 0 6px;padding-left:0}
+.tl-row{display:grid;grid-template-columns:74px 1fr;gap:10px;align-items:start;margin-bottom:9px}
+.tl-w{font-size:12px;font-weight:800;color:var(--muted);padding-top:8px;white-space:nowrap}
+.tl-b{background:#fff;border:1px solid var(--line);border-radius:11px;padding:9px 12px;font-size:13.8px}
+.tl-b b{display:block;font-size:14px;margin-bottom:2px}
+/* checklist */
+.chk{list-style:none;padding:0;margin:10px 0}
+.chk li{position:relative;padding:0 0 0 26px;margin:8px 0;font-size:14.4px}
+.chk li:before{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border:1.6px solid #c9bbab;border-radius:4px}
+.chk li b{font-weight:800}
+/* misc */
+.kpi-row{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:720px){.kpi-row{grid-template-columns:repeat(4,1fr)}}
+.foot{padding:28px 0 50px;color:var(--muted);font-size:12.5px}
+.foot ol{padding-left:18px}
+.foot li{margin:6px 0}
+hr.sep{border:0;border-top:1px dashed var(--line);margin:22px 0}
+.mono{font-variant-numeric:tabular-nums}
+.badge-line{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.badge{font-size:12px;font-weight:800;padding:5px 10px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+.badge.g{background:#e7f2ec;border-color:#c9e2d4;color:#1f5b41}
+.badge.r{background:#fdeaea;border-color:#f6cdc8;color:#a91f16}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="inner">
+    <div class="brandmark">쭈꾸미 <span>ID</span> 파일럿</div>
+    <nav class="navchips">
+      <a href="#s0">요약</a>
+      <a href="#s1">한국 시장</a>
+      <a href="#s2">인도네시아</a>
+      <a href="#s3">할랄 현지화</a>
+      <a href="#s4">팝업 실행</a>
+      <a href="#s5">비용</a>
+      <a href="#s6">KPI·로드맵</a>
+      <a href="#s7">출처</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">BUSINESS PLAN · 2026.12</p>
+    <h1>한국 쭈꾸미를 인도네시아 <em>팝업</em>에서 검증하고,<br>할랄 브랜드로 세운다</h1>
+    <p class="lead">국내 쭈꾸미 시장의 가격·원가·프랜차이즈 구조를 벤치마크하고, 자카르타·반둥 몰 팝업 4~8주 파일럿의 입지·비용·인허가를 실제 시세로 계산했습니다. 돼지고기 없이(No Pork · No Lard) 우삼겹·닭다리살로 전환하는 현지화가 이 사업의 핵심 변수입니다.</p>
+    <div class="meta">
+      <span class="pill">기준 환율 <b>1 KRW = 13.96 IDR</b> (2026-12-04)</span>
+      <span class="pill">참고 <b>USD 1 = Rp 18,410</b></span>
+      <span class="pill">작성 <b>2026-12-07</b></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- 0 요약 -->
+<section id="s0">
+  <p class="sec-no">00 · EXECUTIVE SUMMARY</p>
+  <h2>한 장 요약</h2>
+
+  <div class="kpi-row">
+    <div class="stat"><p class="k">한국 냉동 주꾸미 수입(12개월)</p><p class="v">$198.1M<small>/6.96kg당</small></p><p class="n">베트남 84% · 태국 12% (HS 0307523000)</p></div>
+    <div class="stat"><p class="k">국내 쭈꾸미 1인분</p><p class="v">₩12,000–18,000</p><p class="n">서울·수도권 실측 6곳 (2026)</p></div>
+    <div class="stat"><p class="k">인도네시아 K-푸드 수출</p><p class="v">$258M</p><p class="n">2025년 / 2026년 1~9월 $170M(-10%)</p></div>
+    <div class="stat"><p class="k">팝업 파일럿 예산</p><p class="v">₩2,600만<span>~6,400만</span></p><p class="n">반둥 4주 / 자카르타 8주 추정</p></div>
+  </div>
+
+  <div class="card">
+    <h3 style="margin-top:4px">결론 세 줄</h3>
+    <ol>
+      <li><b>제품은 검증된 카테고리다.</b> 한국에서 쭈꾸미볶음은 1인 1.2~1.8만 원대의 성숙한 외식 카테고리고, 2026년 들어 불향·직화·우삼겹 조합(쭈삼·쭈차)으로 객단가를 올리는 브랜드가 늘고 있다. 인도네시아는 매운맛 선호(Gen Z 68%)와 해산물 소비가 이미 크고, 현지에서 문어·주꾸미 원물이 값싸게 잡힌다.</li>
+      <li><b>병목은 맛이 아니라 '할랄 신뢰'와 '원가'다.</b> 쭈삼의 삼겹살을 우삼겹·닭다리살로 바꾸는 것은 쉽다. 어려운 것은 간장·고추장·맛술·소시지 케이싱에 남은 알코올·돼지 유래 성분을 없애고, 그 사실을 매장에서 증명하는 일이다. 소스는 한국 완제품 수입보다 <b>현지 OEM</b>이 원가·할랄·물류에서 유리하다.</li>
+      <li><b>파일럿은 이익 사업이 아니라 '증거 수집'이다.</b> 4~8주 팝업은 부스·기기 등 일회성 투자 때문에 회계상 손실이 정상이다. 파일럿의 목적은 ①일 판매량 ②재방문율 ③실제 원가율 ④할랄 문의 대응 데이터를 얻어, 정식 1호점 투자(₩8,000만~1.2억)를 결정하는 것이다.</li>
+    </ol>
+  </div>
+
+  <div class="callout red">
+    <b>가장 먼저 확인할 것 — 법인 구조.</b> 외국인이 인도네시아에서 식당(KBLI 56101)을 직접 운영하려면 PT PMA가 필요한데, 2026년 규정상 <b>납입자본 Rp 25억</b>과 <b>도시(군/시)당 Rp 100억 초과 투자계획</b> 요건이 붙습니다. 팝업·1호점 단계에서는 <b>현지 PT와 브랜드 라이선스/운영 대행 계약</b>이 현실적입니다. (근거: BKPM 규정 5/2025 제26조)
+  </div>
+</section>
+
+<hr class="sep">
+
+<!-- 1 한국 시장 -->
+<section id="s1">
+  <p class="sec-no">01 · KOREA MARKET</p>
+  <h2>한국 쭈꾸미 시장: 성숙한 카테고리, 올라가는 객단가</h2>
+
+  <h3>1-1. 시장 구조 — 네 갈래로 나뉜다</h3>
+  <div class="grid g2">
+    <div class="card tight"><h4 style="margin-top:0">① 용두동식 원조형</h4><p class="small" style="margin:0">숯불에 볶아내는 서울 용두동·제기동 골목 상권. 1인 1.2~1.6만 원, 반찬 구성 단순, 회전 빠름. 브랜드화보다 '동네 맛집' 신뢰가 자산.</p></div>
+    <div class="card tight"><h4 style="margin-top:0">② 철판·쭈삼 확장형</h4><p class="small" style="margin:0">철판에 쭈꾸미+삼겹살·차돌·우삼겹을 얹고 가장자리에 계란찜·치즈를 두는 구성. 1인 1.6~2.3만 원. 객단가와 테이블 단가를 동시에 올리는 주류.</p></div>
+    <div class="card tight"><h4 style="margin-top:0">③ 불향·직화 프리미엄형</h4><p class="small" style="margin:0">직화 향을 전면에 내세우고 양지면·볶음밥 마무리로 세트화. 프랜차이즈 본사가 '쭈꾸미 하나로 월 1억' 같은 수익성 마케팅을 하는 영역.</p></div>
+    <div class="card tight"><h4 style="margin-top:0">④ RMR·밀키트·소스형</h4><p class="small" style="margin:0">냉동 볶음·밀키트·고추장 소스로 가정·B2B 침투. 외식 브랜드의 매출 변동성을 상쇄하는 축이자, 해외 진출 시 가장 먼저 수출되는 형태(소스 스틱·RMR).</p></div>
+  </div>
+
+  <h3>1-2. 실제 가격 — 1인분 1.2~1.8만 원, 세트는 2만 원대</h3>
+  <p class="small">2026년 하반기 공개 메뉴판·방문 후기 기준 실측값. 배달·지역에 따라 차이가 있으며, 아래는 매장 식사 기준입니다.</p>
+
+  <div class="tblwrap">
+  <table class="stack">
+    <thead><tr><th>매장 / 유형</th><th class="num">쭈꾸미볶음 1인</th><th class="num">쭈삼·철판 1인</th><th>구성 특징</th></tr></thead>
+    <tbody>
+      <tr><td data-label="매장">임오네쭈꾸미 (서울 제기동)</td><td data-label="쭈꾸미볶음" class="num">₩12,000</td><td data-label="쭈삼·철판" class="num">삼겹 160g +₩9,000</td><td data-label="특징">골목형 원조, 카레 소스 곁들임</td></tr>
+      <tr><td data-label="매장">쭈꾸미킹 (서울 쌍문)</td><td data-label="쭈꾸미볶음" class="num">₩13,000</td><td data-label="쭈삼·철판" class="num">₩15,000–16,000</td><td data-label="특징">피자·코다리 세트 확장</td></tr>
+      <tr><td data-label="매장">조아죽네쭈꾸미 (서울 상봉)</td><td data-label="쭈꾸미볶음" class="num">₩14,900</td><td data-label="쭈삼·철판" class="num">₩16,900</td><td data-label="특징">점심 쭈빔밥 ₩8,900 (유입용)</td></tr>
+      <tr><td data-label="매장">상도쭈꾸미 (서울 동작)</td><td data-label="쭈꾸미볶음" class="num">₩15,000</td><td data-label="쭈삼·철판" class="num">₩18,000 / 세트 ₩23,000</td><td data-label="특징">샐러드·묵사발·치즈폰듀 세트</td></tr>
+      <tr><td data-label="매장">용두동홍초쭈꾸미 (경기 행신)</td><td data-label="쭈꾸미볶음" class="num">₩16,000</td><td data-label="쭈삼·철판" class="num">₩17,000 / 쭈차 ₩18,000</td><td data-label="특징">차돌·새우·오징어 변형 메뉴</td></tr>
+      <tr><td data-label="매장">직화싸롱 (서울 여의도)</td><td data-label="쭈꾸미볶음" class="num">₩13,000</td><td data-label="쭈삼·철판" class="num">₩16,000 (철판 우삼겹)</td><td data-label="특징">직화·철판 2축, 점심 수요 강함</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="tiny">→ 시사점: <b>1인분 가격대는 4년째 1.2~1.8만 원 구간에 고정</b>되어 있고, 대신 고기·치즈·세트를 붙여 객단가를 올린다. 인도네시아에서는 이 '붙이는 구조'를 처음부터 세트로 설계하는 편이 가격 저항을 낮춘다.</p>
+
+  <h3>1-3. 프랜차이즈 벤치마크 — 91개점 신생 강자 vs 40% 폐점 브랜드</h3>
+  <p class="small">2025년 정보공개서 기준(오픈데스크·창업비용 집계). 가맹점 수가 10곳 미만이면 매출 수치는 몇 개 점포에 좌우되므로 참고용입니다.</p>
+
+  <div class="tblwrap">
+  <table class="stack">
+    <thead><tr><th>브랜드</th><th class="num">가맹점</th><th class="num">점당 연매출</th><th class="num">창업비용(인테리어 제외)</th><th class="num">폐점률</th></tr></thead>
+    <tbody>
+      <tr><td data-label="브랜드">쭈꾸미협동조합</td><td data-label="가맹점" class="num">91</td><td data-label="연매출" class="num">미공개</td><td data-label="창업비용" class="num">₩1,320만</td><td data-label="폐점률" class="num">0%</td></tr>
+      <tr><td data-label="브랜드">진돗가비불쭈꾸미</td><td data-label="가맹점" class="num">38 (+17)</td><td data-label="연매출" class="num">₩10–12억</td><td data-label="창업비용" class="num">₩1.5–1.7억</td><td data-label="폐점률" class="num">4.8%</td></tr>
+      <tr><td data-label="브랜드">쭈꾸미도사</td><td data-label="가맹점" class="num">32 (-3)</td><td data-label="연매출" class="num">₩3.5–3.9억</td><td data-label="창업비용" class="num">₩6,200–6,900만</td><td data-label="폐점률" class="num">14.3%</td></tr>
+      <tr><td data-label="브랜드">바보형제쭈꾸미</td><td data-label="가맹점" class="num">22</td><td data-label="연매출" class="num">₩2.2–2.5억</td><td data-label="창업비용" class="num">₩1.5–1.7억</td><td data-label="폐점률" class="num">0%</td></tr>
+      <tr><td data-label="브랜드">아그집쭈꾸미</td><td data-label="가맹점" class="num">12 (-2)</td><td data-label="연매출" class="num">₩4.1–4.6억</td><td data-label="창업비용" class="num">₩8,100–9,000만</td><td data-label="폐점률" class="num">14.3%</td></tr>
+      <tr><td data-label="브랜드">쭈꾸미본색</td><td data-label="가맹점" class="num">6 (-4)</td><td data-label="연매출" class="num">₩3.7–4.2억</td><td data-label="창업비용" class="num">₩7,100–7,900만</td><td data-label="폐점률" class="num">40%</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="tiny">한식 프랜차이즈 전체 중위값: 점당 연매출 ₩3.5억, 가맹 부담금 ₩8,900만, 폐점률 18.2%. 쭈꾸미 업종은 <b>매출 편차가 매우 크고(2.2억~12억), 상위 브랜드만 폐점률이 낮은</b> 전형적 양극화 구조입니다.</p>
+
+  <div class="grid g2">
+    <div class="callout green" style="margin-top:6px"><b>강점</b><br>· 조리 표준화가 쉬움(양념+철판+볶음밥)<br>· 해산물이라 할랄 이슈가 원물 자체에는 없음<br>· 1인 1.2~1.5만 원대의 '가성비 매운 요리' 포지션<br>· 소스·RMR로 확장 가능(수출 1순위 형태)</div>
+    <div class="callout red" style="margin-top:6px"><b>포화·구조 리스크</b><br>· 국내 점포 수 감소 브랜드 다수(32→29, 10→6)<br>· 원물 가격이 수입 단가·환율에 그대로 노출<br>· 매운맛 단일 축은 유행 민감<br>· 삼겹살·차돌 의존 → 해외에서는 즉시 원가·할랄 문제</div>
+  </div>
+
+  <h3>1-4. 원물과 원가 구조 — 원물 가격이 1년 새 14~23% 내렸다</h3>
+
+  <figure class="chart">
+    <svg viewBox="0 0 640 250" role="img" aria-label="냉동 주꾸미 수입 단가 전년 대비">
+      <g font-family="sans-serif" font-size="10" fill="#8a8078">
+        <line x1="70" y1="30" x2="70" y2="200" stroke="#e7ded2"/><line x1="70" y1="200" x2="620" y2="200" stroke="#e7ded2"/>
+        <text x="58" y="34" text-anchor="end">8.0</text><text x="58" y="77" text-anchor="end">6.0</text><text x="58" y="120" text-anchor="end">4.0</text><text x="58" y="163" text-anchor="end">2.0</text><text x="58" y="203" text-anchor="end">0</text>
+        <text x="58" y="216" font-size="9">$/kg</text>
+      </g>
+      <!-- vietnam -->
+      <rect x="140" y="71" width="70" height="129" rx="6" fill="#c9bbab"/>
+      <rect x="222" y="89" width="70" height="111" rx="6" fill="#d92f24"/>
+      <text x="175" y="62" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="800" fill="#6d645d">6.06</text>
+      <text x="257" y="80" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="800" fill="#d92f24">5.21</text>
+      <text x="216" y="220" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="800" fill="#221e1b">베트남</text>
+      <text x="216" y="236" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#2f6b4f">-14.0%</text>
+      <!-- thailand -->
+      <rect x="390" y="46" width="70" height="154" rx="6" fill="#c9bbab"/>
+      <rect x="472" y="82" width="70" height="118" rx="6" fill="#d92f24"/>
+      <text x="425" y="37" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="800" fill="#6d645d">7.26</text>
+      <text x="507" y="73" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="800" fill="#d92f24">5.57</text>
+      <text x="466" y="220" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="800" fill="#221e1b">태국</text>
+      <text x="466" y="236" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#2f6b4f">-23.3%</text>
+      <!-- legend -->
+      <rect x="90" y="18" width="10" height="10" rx="2" fill="#c9bbab"/><text x="106" y="27" font-family="sans-serif" font-size="10" fill="#6d645d">2025.05</text>
+      <rect x="160" y="18" width="10" height="10" rx="2" fill="#d92f24"/><text x="176" y="27" font-family="sans-serif" font-size="10" fill="#6d645d">2026.05</text>
+    </svg>
+    <figcaption>냉동 주꾸미 수입 단가(달러/kg, 대표 신고 기준) 1년 전 대비. 베트남 6.06 → 5.21, 태국 7.26 → 5.57. 12개월 전체 평균은 $6.96/kg. 출처: 유니언포씨(2026-06) · 관세청·SEACHING.</figcaption>
+  </figure>
+
+  <div class="grid g2">
+    <div class="card tight">
+      <h4 style="margin-top:0">수입 구조 (최근 12개월)</h4>
+      <ul class="small" style="margin:0">
+        <li>수입액 <b>$198.1M</b>, 평균 단가 <b>$6.96/kg</b> (CIF)</li>
+        <li>베트남 <b>84%</b>($166.4M) · 태국 12% · 중국 2% · 인도네시아 1%</li>
+        <li>2026년 1~5월 8,968톤, 전년比 <b>-11.2%</b> (물량 감소)</li>
+        <li>2026년 5월 냉동 주꾸미 단가: 베트남 <b>$5.21</b>(-14.0%), 태국 <b>$5.57</b>(-23.3%) — 원가에 유리한 구간</li>
+        <li>기본관세 20%, FTA 최저 0%(베트남)</li>
+      </ul>
+    </div>
+    <div class="card tight">
+      <h4 style="margin-top:0">1인분(날것 150g) 원가 시뮬레이션</h4>
+      <div class="tblwrap" style="margin:6px 0 0;border:0">
+        <table style="min-width:0;font-size:13px">
+          <tbody>
+            <tr><td>주꾸미 150g @₩10,400/kg</td><td class="num">₩1,560</td></tr>
+            <tr><td>삼겹살 80g @₩13,000/kg</td><td class="num">₩1,040</td></tr>
+            <tr><td>양념·채수·떡·야채</td><td class="num">₩1,700</td></tr>
+            <tr><td>쌈·반찬·밥·소모품</td><td class="num">₩1,900</td></tr>
+            <tr class="sum"><td>합계 (판가 ₩15,000 대비)</td><td class="num">₩6,200 · 41%</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+  <p class="tiny">국내 원가율 38~45%가 표준. 원물 단가가 내려온 지금이 재고·계약 단가를 잡기 좋은 시점입니다. 인도네시아에서는 <b>원물을 현지에서 조달하면 이 비중을 크게 낮출 수 있지만</b>(3장 참조), 소스·치즈·소시지 등 부자재는 수입 의존이라 물류·관세가 원가를 밀어 올립니다.</p>
+</section>
+
+<hr class="sep">
+
+<!-- 2 인도네시아 -->
+<section id="s2">
+  <p class="sec-no">02 · INDONESIA MARKET</p>
+  <h2>인도네시아: K-푸드는 이미 '대중 취향', 매운맛은 기본값</h2>
+
+  <h3>2-1. 수요 신호 — 숫자로 확인되는 것</h3>
+  <div class="grid g3">
+    <div class="stat"><p class="k">Gen Z 매운맛 선호</p><p class="v">68%</p><p class="n">Jakpat 2024.12, 1,155명</p></div>
+    <div class="stat"><p class="k">SNS로 음식 탐색</p><p class="v">73%</p><p class="n">Gen Z, 바이럴 메뉴 85%가 1년 내 시도</p></div>
+    <div class="stat"><p class="k">할랄 K-푸드 팝업 방문</p><p class="v">50만 명</p><p class="n">K-Halal Universe, Kota Kasablanka 10일(2026.7)</p></div>
+  </div>
+  <ul class="small">
+    <li><b>K-푸드 수출:</b> 2025년 $258M → 2026년 1~9월 $170M(전년 동기 -10%). 성장 정체의 원인으로 현지 생산 확대와 비관세 장벽(할랄·라벨링)이 지목됨.</li>
+    <li><b>할랄 한식의 실체:</b> 2026년 2월 반둥 BIFHEX 한국관이 <b>15.6백만 달러</b> 계약 실적. '할랄 한식'은 이미 별도 카테고리로 자리 잡았음.</li>
+    <li><b>유통 채널:</b> 롯데마트가 자카르타 요리하다 키친 매장 8개 점포를 <b>전량 할랄 인증</b>으로 운영. K-푸드 전문 편의점(K3 Mart)은 주말 3,000명 방문.</li>
+    <li><b>해산물:</b> 1인당 수산물 소비 58.76kg(2024, 기존 지표) / 가구 소비 기준 25.31kg. 문어·오징어·주꾸미는 인도네시아의 <b>5대 수출 수산물</b>($874M, 전체 14.7%)일 만큼 공급 기반이 두텁다.</li>
+  </ul>
+
+  <h3>2-2. 경쟁 환경 — '한국식 BBQ'는 이미 9.9만 루피아가 기준선</h3>
+  <div class="tblwrap">
+  <table class="stack">
+    <thead><tr><th>경쟁군</th><th class="num">가격대(1인)</th><th>포지션</th><th>우리와의 관계</th></tr></thead>
+    <tbody>
+      <tr><td data-label="경쟁군">한식 BBQ AYCE (Mansae·Wangja·Bulgogi YAA·Pochajjang)</td><td data-label="가격" class="num">Rp 79,000–149,000</td><td data-label="포지션">무한리필·군침 도는 가성비</td><td data-label="관계">가격 기준선. 단품·세트로 '질'로 승부해야 함</td></tr>
+      <tr><td data-label="경쟁군">캐주얼 한식 (Warung Korea Pop 등)</td><td data-label="가격" class="num">Rp 50,000–75,000</td><td data-label="포지션">분식·덮밥·떡볶이</td><td data-label="관계">직접 경쟁. 우리 1인분은 이 구간 상단</td></tr>
+      <tr><td data-label="경쟁군">현지 해산물·시푸드 (gurita saus tiram, cumi pedas)</td><td data-label="가격" class="num">Rp 35,000–90,000</td><td data-label="포지션">문어·오징어 요리 대중화</td><td data-label="관계">원물 친숙도는 우호적, '한국 양념'이 차별점</td></tr>
+      <tr><td data-label="경쟁군">프리미엄 한식 (Jiwon Galbi·Hwaro 등)</td><td data-label="가격" class="num">Rp 250,000+</td><td data-label="포지션">한국인·상류층</td><td data-label="관계">타깃 아님(레퍼런스로만)</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <figure class="chart">
+    <svg viewBox="0 0 640 300" role="img" aria-label="가격·경험 포지셔닝 맵">
+      <rect x="50" y="20" width="560" height="230" fill="#fdfbf6" stroke="#e7ded2"/>
+      <line x1="330" y1="20" x2="330" y2="250" stroke="#e7ded2" stroke-dasharray="4 4"/>
+      <line x1="50" y1="135" x2="610" y2="135" stroke="#e7ded2" stroke-dasharray="4 4"/>
+      <g font-family="sans-serif" font-size="10" fill="#8a8078">
+        <text x="56" y="34">경험·재미 높음</text><text x="56" y="244">가격 낮음</text><text x="604" y="34" text-anchor="end">가격 높음</text>
+      </g>
+      <g font-family="sans-serif" font-size="11" fill="#221e1b">
+        <circle cx="150" cy="205" r="6" fill="#b9ac9c"/><text x="162" y="209">현지 warung seafood</text>
+        <circle cx="250" cy="178" r="6" fill="#b9ac9c"/><text x="262" y="182">캐주얼 한식 (50–75k)</text>
+        <circle cx="345" cy="205" r="6" fill="#b9ac9c"/><text x="357" y="209">한식 AYCE (99k)</text>
+        <circle cx="455" cy="150" r="6" fill="#b9ac9c"/><text x="467" y="154">프리미엄 BBQ</text>
+        <circle cx="330" cy="92" r="11" fill="#d92f24"/><circle cx="330" cy="92" r="19" fill="none" stroke="#d92f24" stroke-dasharray="3 4"/>
+        <text x="330" y="60" text-anchor="middle" font-weight="800" fill="#d92f24">CUMI OPPA (목표)</text>
+      </g>
+    </svg>
+    <figcaption>가로 = 1인 객단가, 세로 = 경험·콘텐츠성. 목표는 'AYCE보다 조금 싸고, 캐주얼 한식보다 훨씬 재미있는' 빈 칸.</figcaption>
+  </figure>
+</section>
+
+<!-- 3 할랄 -->
+<section id="s3">
+  <p class="sec-no">03 · HALAL LOCALIZATION</p>
+  <h2>할랄 현지화: 돼지를 빼는 것보다 '증명'이 어렵다</h2>
+
+  <h3>3-1. 규제 현실 — 의무화는 연기됐지만, 시장은 이미 할랄로 재편됐다</h3>
+  <ul class="small">
+    <li><b>중·대기업 식품·음료: 2024년 10월 18일부터 할랄 인증 의무</b>가 이미 시행 중입니다. 연기된 것은 영세·소기업 대상입니다.</li>
+    <li>원래 2026년 10월 18일 예정이던 수입식품·영세업체 의무화는 <b>PP 40/2026으로 2028년 10월 17일까지 2년 연기</b>됐습니다. 다만 소비자 인식과 대형 유통(롯데마트 등)의 입점 기준은 이미 할랄이 기본값입니다.</li>
+    <li><b>BPJPH 무료 쿼터(SEHATI)</b>: 2026년 영세·소기업 135만 건 무료 인증 쿼터 운영. 요건을 갖춘 자체 선언(self-declare)은 사실상 무료~수십만 루피아.</li>
+    <li><b>정규 인증(regular)</b>은 LPH 현장실사·감사가 붙어 대행 기준 <b>Rp 1,850만</b> 선부터. 제품 수·원료 수·공장 수에 따라 올라갑니다.</li>
+  </ul>
+  <div class="callout">
+    <b>파일럿 단계의 정답:</b> 매장에서 파는 즉석 조리음식(<i>pangan siap saji</i>)은 BPOM 등록 대상이 아닙니다. 그래서 파일럿은 ①<b>No Pork · No Lard</b> ②원료·소스 인증서 매장 비치 ③할랄 로고 대신 '할랄 프렌들리' 표현으로 시작하고, 정식 매장 전에 <b>자체 선언 인증</b>을 받는 2단계가 합리적입니다.
+  </div>
+
+  <h3>3-2. 단백질 전환 — 삼겹살을 무엇으로 바꿀 것인가</h3>
+  <div class="tblwrap">
+  <table class="stack">
+    <thead><tr><th>한국 원형</th><th>인도네시아 대체</th><th class="num">원물 단가(추정)</th><th>메뉴명 제안 / 비고</th></tr></thead>
+    <tbody>
+      <tr><td data-label="한국 원형">쭈삼(삼겹살)</td><td data-label="대체">우삼겹(beef short plate)</td><td data-label="단가" class="num">Rp 110,000–140,000/kg</td><td data-label="메뉴">CUMI SAPI — 가장 한국적인 맛, 원가 부담 큼</td></tr>
+      <tr><td data-label="한국 원형">쭈삼(삼겹살)</td><td data-label="대체">닭다리살(닭정육)</td><td data-label="단가" class="num">Rp 38,000–48,000/kg</td><td data-label="메뉴">CUMI AYAM — 원가·할랄 모두 최적, 대중 메뉴</td></tr>
+      <tr><td data-label="한국 원형">치즈 추가</td><td data-label="대체">모차렐라(할랄 렌넷)</td><td data-label="단가" class="num">Rp 90,000–130,000/kg</td><td data-label="메뉴">CUMI KEJU — SNS 사진용, 객단가 상승</td></tr>
+      <tr><td data-label="한국 원형">소시지 사리</td><td data-label="대체">비프/치킨 할랄 소시지</td><td data-label="단가" class="num">Rp 75,000–95,000/kg</td><td data-label="메뉴">CUMI SOSIS — 아이 동반·가족 단위</td></tr>
+      <tr><td data-label="한국 원형">차돌박이</td><td data-label="대체">우삼겹 얇은 슬라이스</td><td data-label="단가" class="num">Rp 130,000/kg+</td><td data-label="메뉴">프리미엄 세트 전용(원가 높아 비중 축소)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="tiny">단가는 2026년 자카르타·반둥 도매 시세 범위를 보수적으로 잡은 <b>추정치</b>입니다. 실제 계약 단가는 벤더·수량·냉동/냉장 여부에 따라 크게 달라지므로 3개 벤더 견적 비교가 필요합니다.</p>
+
+  <h3>3-3. 숨은 함정 — 소스와 부자재의 알코올·돼지 유래 성분</h3>
+  <div class="tblwrap">
+  <table class="stack">
+    <thead><tr><th>성분</th><th>무엇이 문제인가</th><th>대응</th></tr></thead>
+    <tbody>
+      <tr><td data-label="성분">미림·맛술·청주</td><td data-label="문제">조미용 알코올(에탄올) 함유</td><td data-label="대응">배·사과 농축액 + 다시마 우린 물 + 설탕으로 대체. 완제품은 알코올 표기 확인</td></tr>
+      <tr><td data-label="성분">양조간장</td><td data-label="문제">발효 과정에서 극미량 알코올 발생 가능</td><td data-label="대응">할랄 인증 양조간장 사용 또는 코코넛 아미노산 소스로 부분 대체</td></tr>
+      <tr><td data-label="성분">고추장</td><td data-label="문제">제조사가 발효 촉진용 알코올을 넣는 경우 있음</td><td data-label="대응">MUI/BPJPH 인증 제품만 사용(국내 유통 중인 인증 고추장 다수)</td></tr>
+      <tr><td data-label="성분">식초</td><td data-label="문제">알코올 유래라는 오해</td><td data-label="대응">초산으로 전환된 식초는 통상 허용. 단, 성분표·인증서로 확인</td></tr>
+      <tr><td data-label="성분">치즈·버터</td><td data-label="문제">동물성 렌넷, 유지방 유래 유화제</td><td data-label="대응">미생물 렌넷·할랄 인증 유제품으로 한정</td></tr>
+      <tr><td data-label="성분">소시지·햄</td><td data-label="문제">돼지 케이싱, 비할랄 육가공 라인</td><td data-label="대응">할랄 인증 비프/치킨 소시지, 별도 보관·조리 도구</td></tr>
+      <tr><td data-label="성분">멸치·다시마 액젓</td><td data-label="문제">대체로 허용되나 제조사 혼용 라인</td><td data-label="대응">원산지·인증서 확인, 어류 유래는 무방</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="grid g2">
+    <div class="callout green"><b>원물은 유리하다</b><br>문어·주꾸미 같은 두족류는 이슬람 율법상 해산물로 별도 도살 의식이 필요 없습니다. 즉 <b>주꾸미 자체는 할랄 이슈가 없고</b>, 문제는 양념·부자재·조리도구 교차오염뿐입니다.</div>
+    <div class="callout red"><b>표현 리스크</b><br>'Halal'이라고 쓰려면 인증이 필요합니다. 인증 전에는 <b>“No Pork · No Lard · Halal-Friendly”</b>로 표기하고, 인증서를 매장에 붙이는 것이 안전합니다. 무인증 'Halal' 표기는 단속·신뢰 훼손 리스크입니다.</div>
+  </div>
+
+  <h3>3-4. 원물 조달 — 수입 대신 현지, 원가를 절반으로</h3>
+  <figure class="chart">
+    <svg viewBox="0 0 640 200" role="img" aria-label="주꾸미 원물 조달 단가 비교">
+      <g font-family="sans-serif" font-size="11">
+        <text x="0" y="30" fill="#221e1b">한국 수입(냉동, CIF)</text>
+        <rect x="170" y="16" width="400" height="22" rx="5" fill="#d92f24"/>
+        <text x="578" y="32" fill="#d92f24" font-weight="800">$6.96/kg ≈ Rp 128,000</text>
+        <text x="0" y="90" fill="#221e1b">현지 냉동(수출용 등급)</text>
+        <rect x="170" y="76" width="290" height="22" rx="5" fill="#d99a2b"/>
+        <text x="468" y="92" fill="#8a6414" font-weight="800">Rp 100,000–110,000/kg</text>
+        <text x="0" y="150" fill="#221e1b">현지 소형(수집상→공장)</text>
+        <rect x="170" y="136" width="110" height="22" rx="5" fill="#2f6b4f"/>
+        <text x="288" y="152" fill="#225c43" font-weight="800">Rp 32,000–47,000/kg</text>
+      </g>
+      <line x1="170" y1="176" x2="620" y2="176" stroke="#e7ded2"/>
+      <text x="170" y="192" font-family="sans-serif" font-size="9.5" fill="#8a8078">소형 등급은 0.3–0.5kg 크기 기준. 주꾸미 규격(마리당 30–80g)은 별도 확인 필요.</text>
+    </svg>
+    <figcaption>마카사르 파오테레 어시장 수집상 가격·수출용 냉동가·한국 수입 CIF 단가 비교. 크기 등급이 달라 1:1 비교는 불가하며, ‘규격 재현성’이 현지 조달의 최대 확인 과제입니다.</figcaption>
+  </figure>
+  <p class="small">인도네시아는 문어·오징어·주꾸미를 연 <b>$874M</b> 규모로 수출하는 나라입니다(전체 수산물 수출의 14.7%). 즉 원물이 없는 시장이 아니라, <b>한국식 쭈꾸미 규격(작은 통주꾸미)을 안정적으로 모을 수 있는지를 검증</b>하면 원가가 크게 내려갑니다. 반대로 현지 소형 등급은 크기 편차가 커서, 파일럿에서 <b>손질·규격 선별 공정</b>을 반드시 테스트해야 합니다.</p>
+
+  <h3>3-5. 소스 — 수입 vs 현지 OEM</h3>
+  <div class="tblwrap">
+  <table class="stack">
+    <thead><tr><th>구분</th><th>한국 생산·수입</th><th>인도네시아 OEM</th></tr></thead>
+    <tbody>
+      <tr><td data-label="구분">초기 비용</td><td data-label="한국 수입">낮음(완제품 소량 수입)</td><td data-label="현지 OEM">중간(레시피 이관·시생산)</td></tr>
+      <tr><td data-label="구분">원가</td><td data-label="한국 수입">물류·관세·콜드체인 포함 높음</td><td data-label="현지 OEM">낮음, 대량일수록 유리</td></tr>
+      <tr><td data-label="구분">할랄·BPOM</td><td data-label="한국 수입">ML 등록(제품당 PNBP Rp 200~500만, 3~6개월) + 원료 인증</td><td data-label="현지 OEM">공장 인증 활용, MD 등록으로 단축</td></tr>
+      <tr><td data-label="구분">리스크</td><td data-label="한국 수입">리드타임·환율·통관</td><td data-label="현지 OEM">맛 재현성·레시피 유출</td></tr>
+      <tr><td data-label="구분">권고</td><td data-label="한국 수입" colspan="2">파일럿은 <b>한국 소스 소량 수입 + 현지 인증 고추장 혼합</b>으로 시작하고, 동시에 OEM 2곳 샘플 테스트 → 정식 매장 전환 시 현지 OEM으로 이관</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="tiny">참고: 인도네시아에는 이미 할랄·BPOM 인증을 갖춘 한국식 소스 OEM이 존재합니다(수카부미 소재 자바슈퍼푸드 등 고추장·소스 OEM, CJ·기코만·대상 등 현지 생산 인증 고추장 유통). 즉 ‘소스 때문에 진입 불가’는 아닙니다.</p>
+</section>
+
+<hr class="sep">
+
+<!-- 4 팝업 실행 -->
+<section id="s4">
+  <p class="sec-no">04 · POP-UP PILOT</p>
+  <h2>팝업 파일럿 실행계획</h2>
+
+  <h3>4-1. 입지 후보와 임대 시세</h3>
+  <div class="tblwrap">
+  <table class="stack">
+    <thead><tr><th>후보</th><th>성격</th><th class="num">월 임대(추정)</th><th>판단</th></tr></thead>
+    <tbody>
+      <tr><td data-label="후보">Grand Indonesia (자카르타)</td><td data-label="성격">최상급, 관광·MZ 유동</td><td data-label="임대" class="num">Rp 15M/10㎡~ (예시 시세), F&amp;B 20~30㎡ Rp 30M+</td><td data-label="판단">브랜드 노출 최고, 비용·심사 최고</td></tr>
+      <tr><td data-label="후보">Kota Kasablanka (자카르타)</td><td data-label="성격">K-할랄 팝업 50만 명 검증된 곳</td><td data-label="임대" class="num">Rp 25–45M/20㎡</td><td data-label="판단">1순위. 할랄 K-푸드 수요가 실증됨</td></tr>
+      <tr><td data-label="후보">PIK Avenue / PIK (자카르타)</td><td data-label="성격">한인·중상류 밀집</td><td data-label="임대" class="num">Rp 20–40M/20㎡</td><td data-label="판단">맛 검증엔 유리, ‘현지 대중’ 검증엔 불리</td></tr>
+      <tr><td data-label="후보">Paris Van Java (반둥)</td><td data-label="성격">프리미엄 리조트형, 연 1,500만 방문</td><td data-label="임대" class="num">Rp 700–900천/㎡/월 + 매출 8~10%</td><td data-label="판단">20~25㎡ 기준 Rp 14–22M. 비용 대비 효율 최고</td></tr>
+      <tr><td data-label="후보">일반 몰 키오스크(예: MOI·Artha Gading)</td><td data-label="성격">중급 몰</td><td data-label="임대" class="num">6㎡ 연 Rp 23.5M / 16㎡ 연 Rp 129M</td><td data-label="판단">월 2~10M. 저예산 테스트용</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="tiny">임대료는 공개 매물·시세 안내 기준 <b>추정 범위</b>입니다. 실제 계약은 ①보증금 1~3개월 ②서비스차지(임대의 10% 내외) ③전기·수도 별도 ④매출 연동 임대료(8~10%)가 붙습니다. PVJ는 일 방문 2~3만 명(주말 5만), 연 1,500만 명으로 알려져 있습니다.</p>
+
+  <div class="callout red">
+    <b>몰 주방 규칙 — 계약 전 반드시 확인.</b> 인도네시아 몰은 안전상 <b>테넌트 개별 LPG 용기 반입을 금지</b>하고 중앙 배관 가스 또는 전기(인덕션)만 허용하는 경우가 많습니다. 또 부스별 전력 상한(예: 1개 포인트 2A)이 정해져 있어, 철판 2~3대를 동시에 돌리려면 <b>증설 승인</b>이 별도입니다. 후드·그리스 필터·덕트 도면 승인도 계약 조건입니다.
+  </div>
+
+  <h3>4-2. 8주 실행 타임라인</h3>
+  <div class="tl">
+    <div class="tl-row"><div class="tl-w">D-56~D-42</div><div class="tl-b"><b>파트너 확정</b>현지 PT(또는 몰 추천 파트너)와 라이선스·운영대행 조건 합의, 몰 1차 미팅·LOI</div></div>
+    <div class="tl-row"><div class="tl-w">D-42~D-28</div><div class="tl-b"><b>메뉴·원가 확정</b>현지 원물 3개 벤더 샘플, 소스 OEM 2곳 테스트, 메뉴 6종·판가 확정</div></div>
+    <div class="tl-row"><div class="tl-w">D-35~D-21</div><div class="tl-b"><b>계약·인허가</b>임대차 계약·보증금, NIB/KBLI 56101 확인, SLHS 신청, SPPL, 시공 도면 승인</div></div>
+    <div class="tl-row"><div class="tl-w">D-28~D-10</div><div class="tl-b"><b>부스 시공</b>모듈러 목공·간판·조명, 후드·전기 증설, 기기 반입·시운전</div></div>
+    <div class="tl-row"><div class="tl-w">D-14~D-7</div><div class="tl-b"><b>인력·교육</b>3~5명 채용, 조리 SOP·할랄 취급 교육, POS·배달앱 세팅</div></div>
+    <div class="tl-row"><div class="tl-w">D-7~D-1</div><div class="tl-b"><b>사전 마케팅</b>인플루언서 10~20명 시식, 오픈 D-3 티저, 사전 VIP 쿠폰 배포</div></div>
+    <div class="tl-row"><div class="tl-w">D1~D28/56</div><div class="tl-b"><b>운영·측정</b>일 판매·원가·재방문·대기시간 일별 기록, 2주차 중간 점검으로 메뉴·가격 조정</div></div>
+    <div class="tl-row"><div class="tl-w">D+3~D+14</div><div class="tl-b"><b>철수·정산</b>철거·자산 보관, 손익 확정, 고객 인터뷰 20건, 1호점 후보 상권 3곳 리포트</div></div>
+  </div>
+
+  <h3>4-3. 준비 체크리스트</h3>
+  <div class="grid g2">
+    <div class="card tight">
+      <h4 style="margin-top:0">법인·계약</h4>
+      <ul class="chk" style="margin:0">
+        <li>현지 PT와 <b>브랜드 라이선스 + 운영대행</b> 계약(지분·수수료·종료 조건)</li>
+        <li>PT PMA 직접 운영 시 Rp 25억 납입자본·Rp 100억 투자계획 요건 검토</li>
+        <li>몰 임대차: 보증금·서비스차지·매출연동·철수 조건</li>
+        <li>상표 출원(인도네시아 DGIP) — 최소 브랜드명·로고</li>
+      </ul>
+    </div>
+    <div class="card tight">
+      <h4 style="margin-top:0">인허가</h4>
+      <ul class="chk" style="margin:0">
+        <li>NIB + KBLI 56101(음식점) / 56102(이동식)</li>
+        <li>SLHS 위생인증(보건소 검사·식품취급자 교육)</li>
+        <li>Sertifikat Standar(관광부 표준 인증)</li>
+        <li>SPPL(환경) · 몰 도면·소방 승인</li>
+        <li>BPOM: 즉석조리는 제외 / 포장 소스 판매 시 ML</li>
+        <li>할랄: 파일럿은 No Pork·No Lard → 정식 전 자체선언</li>
+      </ul>
+    </div>
+    <div class="card tight">
+      <h4 style="margin-top:0">운영</h4>
+      <ul class="chk" style="margin:0">
+        <li>원물 벤더 2곳(주 벤더+백업), 주 2회 입고</li>
+        <li>소스: 수입 소량 + 현지 인증 고추장 혼합</li>
+        <li>인덕션 출력·전력 상한 확인, 철판 온도 SOP</li>
+        <li>POS·QRIS 결제, GoFood/GrabFood 입점 여부</li>
+        <li>할랄 문의 응대 스크립트(인니어·영어)</li>
+      </ul>
+    </div>
+    <div class="card tight">
+      <h4 style="margin-top:0">사람·마케팅</h4>
+      <ul class="chk" style="margin:0">
+        <li>점장 1명(한국어 가능 우대), 조리 2명, 홀 1~2명</li>
+        <li>BPJS(건강·고용) 가입, 최저임금(반둥 Rp 4,737,678 / 자카르타 Rp 5,729,876) 준수</li>
+        <li>인플루언서 10~20명(팔로워 1만~10만 중심)</li>
+        <li>메뉴판 인니어·영어 병기, 사진 촬영 가이드</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<!-- 5 비용 -->
+<section id="s5">
+  <p class="sec-no">05 · BUDGET</p>
+  <h2>팝업 파일럿 예산: 3가지 시나리오</h2>
+
+  <div class="grid g3">
+    <div class="card tight" style="border-top:4px solid #2f6b4f">
+      <p class="tiny" style="margin:0">C · 린 테스트</p>
+      <p style="font-size:23px;font-weight:900;margin:2px 0">Rp 113M</p>
+      <p class="tiny" style="margin:0">약 ₩810만 · 4주<br>기존 할랄 한식당/클라우드키친 코너 임차. 부스 신축 없음.</p>
+    </div>
+    <div class="card tight" style="border-top:4px solid #d99a2b">
+      <p class="tiny" style="margin:0">A · 보수적 (반둥 PVJ)</p>
+      <p style="font-size:23px;font-weight:900;margin:2px 0">Rp 369M</p>
+      <p class="tiny" style="margin:0">약 ₩2,640만 · 15㎡ · 4주 영업<br>모듈러 부스 + 중고/임대 기기</p>
+    </div>
+    <div class="card tight" style="border-top:4px solid #d92f24">
+      <p class="tiny" style="margin:0">B · 표준 (자카르타)</p>
+      <p style="font-size:23px;font-weight:900;margin:2px 0">Rp 897M</p>
+      <p class="tiny" style="margin:0">약 ₩6,420만 · 24㎡ · 8주 영업<br>후드·덕트 포함 신축, 기기 신품</p>
+    </div>
+  </div>
+
+  <figure class="chart">
+    <svg viewBox="0 0 640 180" role="img" aria-label="시나리오별 예산 비교">
+      <g font-family="sans-serif" font-size="12" fill="#221e1b">
+        <text x="0" y="40">C 린</text><rect x="90" y="24" width="70" height="26" rx="5" fill="#2f6b4f"/><text x="168" y="43" font-weight="800">Rp 113M</text>
+        <text x="0" y="100">A 반둥</text><rect x="90" y="84" width="228" height="26" rx="5" fill="#d99a2b"/><text x="326" y="103" font-weight="800">Rp 369M</text>
+        <text x="0" y="160">B 자카르타</text><rect x="90" y="144" width="470" height="26" rx="5" fill="#d92f24"/><text x="566" y="163" font-weight="800">Rp 897M</text>
+      </g>
+      <line x1="90" y1="176" x2="620" y2="176" stroke="#e7ded2"/>
+    </svg>
+    <figcaption>총예산(예비비 포함). 규모 차이는 대부분 ①부스 시공 ②임대 기간 ③8주 운영 인건비에서 발생합니다.</figcaption>
+  </figure>
+
+  <h3>5-1. A 시나리오 상세 — 반둥, 15㎡, 4주 영업</h3>
+  <div class="tblwrap">
+  <table class="stack">
+    <thead><tr><th>항목</th><th class="num">IDR</th><th class="num">KRW</th><th>산출 근거</th></tr></thead>
+    <tbody>
+      <tr><td data-label="항목">부스 임차 + 보증금</td><td data-label="IDR" class="num">28,100,000</td><td data-label="KRW" class="num">₩2,010,000</td><td data-label="근거">Rp 750천/㎡ × 15㎡ × 1.5개월 + 보증 1개월</td></tr>
+      <tr><td data-label="항목">서비스차지·전기·수도</td><td data-label="IDR" class="num">6,000,000</td><td data-label="KRW" class="num">₩430,000</td><td data-label="근거">임대의 10% + 사용량</td></tr>
+      <tr><td data-label="항목">부스 시공</td><td data-label="IDR" class="num">85,000,000</td><td data-label="KRW" class="num">₩6,090,000</td><td data-label="근거">모듈러 목공·간판·조명·전기 (후드 최소)</td></tr>
+      <tr><td data-label="항목">주방기기</td><td data-label="IDR" class="num">55,000,000</td><td data-label="KRW" class="num">₩3,940,000</td><td data-label="근거">인덕션·철판·냉장·워셔·POS (중고+임대 혼합)</td></tr>
+      <tr><td data-label="항목">초도 식자재·포장</td><td data-label="IDR" class="num">22,000,000</td><td data-label="KRW" class="num">₩1,580,000</td><td data-label="근거">4주 판매량의 1.5주분 + 포장재</td></tr>
+      <tr><td data-label="항목">인력 3명 × 2개월</td><td data-label="IDR" class="num">34,200,000</td><td data-label="KRW" class="num">₩2,450,000</td><td data-label="근거">UMK 반둥 Rp 4.74M + 부담금 20% ≈ 5.7M/명</td></tr>
+      <tr><td data-label="항목">인허가·파트너 수수료</td><td data-label="IDR" class="num">18,000,000</td><td data-label="KRW" class="num">₩1,290,000</td><td data-label="근거">NIB·SLHS·SPPL·계약·회계 대행</td></tr>
+      <tr><td data-label="항목">할랄·BPOM(소스)</td><td data-label="IDR" class="num">12,000,000</td><td data-label="KRW" class="num">₩860,000</td><td data-label="근거">자체선언 보조 + 원료 인증서 검증</td></tr>
+      <tr><td data-label="항목">마케팅</td><td data-label="IDR" class="num">30,000,000</td><td data-label="KRW" class="num">₩2,150,000</td><td data-label="근거">인플루언서 10명·오픈 이벤트·메뉴판</td></tr>
+      <tr><td data-label="항목">출장(항공·숙박)</td><td data-label="IDR" class="num">45,000,000</td><td data-label="KRW" class="num">₩3,220,000</td><td data-label="근거">한국 인력 2명 × 12일</td></tr>
+      <tr class="sum"><td data-label="항목">소계</td><td data-label="IDR" class="num">335,300,000</td><td data-label="KRW" class="num">₩24,020,000</td><td data-label="근거"></td></tr>
+      <tr><td data-label="항목">예비비 10%</td><td data-label="IDR" class="num">33,500,000</td><td data-label="KRW" class="num">₩2,400,000</td><td data-label="근거">공사 지연·환율·추가 인허가</td></tr>
+      <tr class="total"><td data-label="항목">합계</td><td data-label="IDR" class="num">368,800,000</td><td data-label="KRW" class="num">₩26,420,000</td><td data-label="근거"></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="tiny">KRW 환산은 1 KRW = 13.96 IDR 기준. 2026년 평균 환율은 12.26으로, 원화 환산액은 환율에 따라 ±10% 이상 달라질 수 있습니다.</p>
+
+  <h3>5-2. B 시나리오 상세 — 자카르타, 24㎡, 8주 영업</h3>
+  <div class="tblwrap">
+  <table class="stack">
+    <thead><tr><th>항목</th><th class="num">IDR</th><th class="num">KRW</th><th>산출 근거</th></tr></thead>
+    <tbody>
+      <tr><td data-label="항목">부스 임차 + 보증금</td><td data-label="IDR" class="num">112,500,000</td><td data-label="KRW" class="num">₩8,060,000</td><td data-label="근거">Rp 30M/월 × 2.75개월 + 보증 1개월</td></tr>
+      <tr><td data-label="항목">서비스차지·전기·수도</td><td data-label="IDR" class="num">15,000,000</td><td data-label="KRW" class="num">₩1,070,000</td><td data-label="근거">고출력 철판·냉동 사용</td></tr>
+      <tr><td data-label="항목">부스 시공(후드·덕트)</td><td data-label="IDR" class="num">210,000,000</td><td data-label="KRW" class="num">₩15,040,000</td><td data-label="근거">몰 소방·덕트 기준 충족, 24㎡</td></tr>
+      <tr><td data-label="항목">주방기기(신품)</td><td data-label="IDR" class="num">95,000,000</td><td data-label="KRW" class="num">₩6,800,000</td><td data-label="근거">인덕션·철판·후드·냉동·POS·CCTV</td></tr>
+      <tr><td data-label="항목">초도 식자재·포장</td><td data-label="IDR" class="num">40,000,000</td><td data-label="KRW" class="num">₩2,860,000</td><td data-label="근거">8주 판매량의 1.5주분</td></tr>
+      <tr><td data-label="항목">인력 5명 × 3개월</td><td data-label="IDR" class="num">103,500,000</td><td data-label="KRW" class="num">₩7,410,000</td><td data-label="근거">UMP 자카르타 Rp 5.73M + 20% ≈ 6.9M/명</td></tr>
+      <tr><td data-label="항목">인허가·법률</td><td data-label="IDR" class="num">35,000,000</td><td data-label="KRW" class="num">₩2,510,000</td><td data-label="근거">NIB·SLHS·표준인증·SPPL·계약 검토</td></tr>
+      <tr><td data-label="항목">BPOM ML(4 SKU)·할랄</td><td data-label="IDR" class="num">45,000,000</td><td data-label="KRW" class="num">₩3,220,000</td><td data-label="근거">제품당 PNBP Rp 2~5M + 대행·시험</td></tr>
+      <tr><td data-label="항목">마케팅</td><td data-label="IDR" class="num">75,000,000</td><td data-label="KRW" class="num">₩5,370,000</td><td data-label="근거">인플루언서 20명·SNS 광고·오프라인</td></tr>
+      <tr><td data-label="항목">출장(항공·숙박)</td><td data-label="IDR" class="num">70,000,000</td><td data-label="KRW" class="num">₩5,010,000</td><td data-label="근거">한국 인력 2명 × 3주 + 중간 점검</td></tr>
+      <tr class="sum"><td data-label="항목">소계</td><td data-label="IDR" class="num">801,000,000</td><td data-label="KRW" class="num">₩57,350,000</td><td data-label="근거"></td></tr>
+      <tr><td data-label="항목">예비비 12%</td><td data-label="IDR" class="num">96,100,000</td><td data-label="KRW" class="num">₩6,880,000</td><td data-label="근거">8주 운영 변수·추가 마케팅</td></tr>
+      <tr class="total"><td data-label="항목">합계</td><td data-label="IDR" class="num">897,100,000</td><td data-label="KRW" class="num">₩64,230,000</td><td data-label="근거"></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h3>5-3. 손익 시뮬레이션 — 파일럿은 손실이 정상이다</h3>
+  <div class="tblwrap">
+  <table class="stack">
+    <thead><tr><th>구분</th><th class="num">A · 반둥 4주</th><th class="num">B · 자카르타 8주</th><th>가정</th></tr></thead>
+    <tbody>
+      <tr><td data-label="구분">일 판매 인원(인)</td><td data-label="A" class="num">110</td><td data-label="B" class="num">165</td><td data-label="가정">몰 유동 1만~3만/일의 0.5~1% 전환</td></tr>
+      <tr><td data-label="구분">객단가</td><td data-label="A" class="num">Rp 79,000</td><td data-label="B" class="num">Rp 79,000</td><td data-label="가정">1인분 평균 Rp 69,000 + 음료·사이드</td></tr>
+      <tr><td data-label="구분">매출</td><td data-label="A" class="num">Rp 243M</td><td data-label="B" class="num">Rp 730M</td><td data-label="가정">28일 / 56일</td></tr>
+      <tr><td data-label="구분">식자재 원가(38%)</td><td data-label="A" class="num">92M</td><td data-label="B" class="num">277M</td><td data-label="가정">현지 원물 + 인증 소스</td></tr>
+      <tr><td data-label="구분">임차·서비스</td><td data-label="A" class="num">23M</td><td data-label="B" class="num">98M</td><td data-label="가정"></td></tr>
+      <tr><td data-label="구분">인건비</td><td data-label="A" class="num">34M</td><td data-label="B" class="num">104M</td><td data-label="가정"></td></tr>
+      <tr><td data-label="구분">마케팅</td><td data-label="A" class="num">30M</td><td data-label="B" class="num">75M</td><td data-label="가정">파일럿은 마케팅비 성격</td></tr>
+      <tr><td data-label="구분">기타(배달·소모품)</td><td data-label="A" class="num">10M</td><td data-label="B" class="num">15M</td><td data-label="가정"></td></tr>
+      <tr class="sum"><td data-label="구분">영업이익</td><td data-label="A" class="num">+54M</td><td data-label="B" class="num">+162M</td><td data-label="가정">영업이익률 22%</td></tr>
+      <tr><td data-label="구분">일회성 투자</td><td data-label="A" class="num">−215M</td><td data-label="B" class="num">−455M</td><td data-label="가정">시공·기기·인허가·출장</td></tr>
+      <tr class="total"><td data-label="구분">파일럿 순손익</td><td data-label="A" class="num">−161M</td><td data-label="B" class="num">−293M</td><td data-label="가정">잔존가치 반영 전(보수적)</td></tr>
+      <tr><td data-label="구분">손익분기 일매출</td><td data-label="A" class="num">Rp 5.6M</td><td data-label="B" class="num">Rp 8.4M</td><td data-label="가정">공헌이익률 62% 기준 ≈ 70인 / 122인</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="callout">
+    <b>읽는 법:</b> 두 시나리오 모두 파일럿 자체는 적자입니다(−161M / −293M). 부스·기기는 다음 팝업이나 1호점에 재사용되므로 <b>일회성 투자의 40%를 잔존가치로 인정</b>하면 실질 검증 비용은 <b>A 약 Rp 75M(₩540만), B 약 Rp 111M(₩800만)</b>입니다. 즉 “원화 500~800만 원으로 4~8주 시장 검증을 산다”가 이 계획의 실제 단가입니다.</div>
+
+  <h3>5-4. 정식 1호점 참고 손익 (20평·40석, 추정)</h3>
+  <div class="tblwrap">
+  <table class="stack">
+    <thead><tr><th>항목</th><th class="num">월 금액</th><th>비고</th></tr></thead>
+    <tbody>
+      <tr><td data-label="항목">월매출</td><td data-label="금액" class="num">Rp 500M</td><td data-label="비고">일 180인 × Rp 95,000 × 30일</td></tr>
+      <tr><td data-label="항목">식자재</td><td data-label="금액" class="num">175M (35%)</td><td data-label="비고">규모의 경제·현지 소스 전환</td></tr>
+      <tr><td data-label="항목">임차</td><td data-label="금액" class="num">60M</td><td data-label="비고">몰 내 60㎡ 기준</td></tr>
+      <tr><td data-label="항목">인건비</td><td data-label="금액" class="num">95M</td><td data-label="비고">8명 + 점장</td></tr>
+      <tr><td data-label="항목">기타</td><td data-label="금액" class="num">40M</td><td data-label="비고">배달 수수료·마케팅·감가</td></tr>
+      <tr class="total"><td data-label="항목">EBITDA</td><td data-label="금액" class="num">130M (26%)</td><td data-label="비고">Capex Rp 1.4~2.0B → 회수 11~15개월</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="tiny">정식 매장 수치는 <b>가정 기반 추정</b>입니다. 실제 투자 결정 전에는 ①상권별 임대 견적 2~3건 ②현지 시공사 견적 ③3개월 실판매 데이터가 필요합니다.</p>
+</section>
+
+<hr class="sep">
+
+<!-- 6 KPI -->
+<section id="s6">
+  <p class="sec-no">06 · KPI &amp; ROADMAP</p>
+  <h2>무엇을 재고, 언제 결정할 것인가</h2>
+
+  <h3>6-1. 파일럿 KPI</h3>
+  <div class="tblwrap">
+  <table class="stack">
+    <thead><tr><th>지표</th><th class="num">목표</th><th>측정</th><th>미달 시 액션</th></tr></thead>
+    <tbody>
+      <tr><td data-label="지표">일 판매량</td><td data-label="목표" class="num">110인 이상</td><td data-label="측정">POS 일별</td><td data-label="액션">점심 세트·배달 채널 추가</td></tr>
+      <tr><td data-label="지표">객단가</td><td data-label="목표" class="num">Rp 79,000</td><td data-label="측정">POS</td><td data-label="액션">세트 구성·음료 업셀</td></tr>
+      <tr><td data-label="지표">원가율</td><td data-label="목표" class="num">40% 이하</td><td data-label="측정">주간 재고 실사</td><td data-label="액션">원물 벤더 교체·1인분 중량 조정</td></tr>
+      <tr><td data-label="지표">재방문율</td><td data-label="목표" class="num">20% 이상</td><td data-label="측정">QR 멤버십·쿠폰 사용</td><td data-label="액션">단골 쿠폰·점심 정기권</td></tr>
+      <tr><td data-label="지표">3주차 매출 유지</td><td data-label="목표" class="num">1주차의 80% 이상</td><td data-label="측정">주차별 매출</td><td data-label="액션">신메뉴·이벤트 재투입</td></tr>
+      <tr><td data-label="지표">SNS UGC</td><td data-label="목표" class="num">300건</td><td data-label="측정">해시태그·태그 알림</td><td data-label="액션">포토 스팟·리뷰 이벤트</td></tr>
+      <tr><td data-label="지표">할랄 문의 응대율</td><td data-label="목표" class="num">100%</td><td data-label="측정">응대 로그</td><td data-label="액션">성분표·인증서 매장 비치</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="callout green">
+    <b>Go / No-Go 게이트 (4주차 판단)</b><br>
+    <b>Go:</b> 3주 연속 일 90인 이상 + 원가율 42% 이하 + 재방문 15% 이상 + 1호점 후보 상권 3곳 확보<br>
+    <b>조건부 Go:</b> 판매량은 충족하나 원가율 초과 → 소스 현지화·원물 규격 재협상 후 2차 팝업<br>
+    <b>No-Go:</b> 3주차 매출이 1주차의 60% 미만이거나, 할랄 관련 불만이 반복될 경우
+  </div>
+
+  <h3>6-2. 로드맵</h3>
+  <div class="grid g2">
+    <div class="card"><span class="tag r">PHASE 0 · 8주</span><h4>준비</h4><p class="small" style="margin:0">파트너 PT 선정, 상표 출원, 원물·소스 벤더 3곳 비교, 메뉴 6종 확정, 몰 2곳 LOI.</p></div>
+    <div class="card"><span class="tag y">PHASE 1 · 4~8주</span><h4>팝업 파일럿</h4><p class="small" style="margin:0">반둥(저비용) 또는 자카르타(고노출) 1곳. KPI 측정, 고객 인터뷰 20건, 손익 확정.</p></div>
+    <div class="card"><span class="tag g">PHASE 2 · 4~6개월</span><h4>정식 1호점</h4><p class="small" style="margin:0">자카르타 상권 1곳, 20평 40석. 할랄 자체선언 인증 완료, 소스 현지 OEM 전환, 배달앱 3종 입점.</p></div>
+    <div class="card"><span class="tag">PHASE 3 · 12~24개월</span><h4>확장</h4><p class="small" style="margin:0">2~3호점(반둥·수라바야), 마스터 프랜차이즈 또는 PT PMA 전환 검토, RMR·소스 리테일 라인 추가.</p></div>
+  </div>
+
+  <h3>6-3. 리스크 표</h3>
+  <div class="tblwrap">
+  <table class="stack">
+    <thead><tr><th>리스크</th><th>영향</th><th>대응</th></tr></thead>
+    <tbody>
+      <tr><td data-label="리스크">원물 규격 불안정</td><td data-label="영향">맛·원가 편차</td><td data-label="대응">벤더 2곳, 규격 등급 계약서 명시, 주 2회 입고</td></tr>
+      <tr><td data-label="리스크">할랄 오해·불만</td><td data-label="영향">평판 급락</td><td data-label="대응">성분표·인증서 매장 비치, 조리도구 분리, 인증 전 'Halal' 표기 금지</td></tr>
+      <tr><td data-label="리스크">몰 계약 조건</td><td data-label="영향">비용 초과</td><td data-label="대응">보증금·서비스차지·매출연동·철수 조항 서면 확인</td></tr>
+      <tr><td data-label="리스크">환율</td><td data-label="영향">원화 환산 손익</td><td data-label="대응">예산 10~12% 예비비, IDR 수입·지출 매칭</td></tr>
+      <tr><td data-label="리스크">현지 파트너 리스크</td><td data-label="영향">브랜드 통제 상실</td><td data-label="대응">상표 선출원, 라이선스 계약에 품질·종료 조항</td></tr>
+      <tr><td data-label="리스크">경쟁사 가격</td><td data-label="영향">객단가 압박</td><td data-label="대응">AYCE와 정면 비교 피하고 '단품·세트·경험'으로 차별</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<hr class="sep">
+
+<!-- 7 출처 -->
+<section id="s7">
+  <p class="sec-no">07 · SOURCES</p>
+  <h2>출처와 가정</h2>
+  <div class="card">
+    <h4 style="margin-top:0">확인된 시세·통계</h4>
+    <ul class="small">
+      <li>프랜차이즈 가맹점·매출·창업비용: 오픈데스크(opendesk.kr) 브랜드별 2025 정보공개서, franchise.manuz.com 한식 2,005개 브랜드 집계</li>
+      <li>주꾸미 수입: SEACHING HS 0307523000(최근 12개월 $198.1M·$6.96/kg), 유니언포씨 월별 수입 동향, 단가수첩 2025.10~2026.09 분석</li>
+      <li>한국 메뉴 가격: 다이닝코드·리얼코리안이츠·방문 후기(2026)</li>
+      <li>인도네시아 K-푸드: aT 자카르타 지사 인터뷰(아시아경제 2026-11-02), BIFHEX 2026(트리뷴), K-Halal Universe 팝업(데티크 2026-08-08), 롯데마트 리뉴얼(조선비즈 2026-08-30)</li>
+      <li>소비 성향: Jakpat 2024.12 Gen Z 1,155명(수아라·라다르), 콤파스 2026-10</li>
+      <li>수산물: 해양수산부 PDSPKP 2025-2029 계획(수출 $874M, 소비 58.76kg), 마카사르 파오테레 어시장 연구(2023·2025)</li>
+      <li>임대: 할로니아가 자카르타 몰 시세 가이드, Occupi PVJ 임대 분석, 공개 매물(MOI·Artha Gading·ITC Cempaka Mas)</li>
+      <li>임금: 자바바라트 주지사 결정 561.7/Kep.862-Kesra/2025(반둥 Rp 4,737,678), UMP DKI 2026 Rp 5,729,876</li>
+      <li>할랄: BPJPH·PP 40/2026 해설(izinberes), 정규 인증 대행 Rp 1,850만, SEHATI 135만 쿼터</li>
+      <li>BPOM: Balai POM Batam 서비스 기준(SMKPO 20일, 리스크별 SLA), ML PNBP Rp 200~500만, 3~6개월</li>
+      <li>법인: BKPM 규정 5/2025 제26조(납입자본 Rp 25억, F&amp;B 투자 Rp 100억/2자리 KBLI/시·군)</li>
+      <li>환율: 2026-12-04 KRW/IDR 13.96, USD/IDR 18,410</li>
+    </ul>
+    <h4>추정치로 표시한 항목</h4>
+    <ul class="small" style="margin-bottom:0">
+      <li>몰별 실제 F&amp;B 팝업 임대료(공개 시세·매물 기반 범위 추정)</li>
+      <li>부스 시공비·기기 단가(자카르타 시공사 공개 견적 범위 기반)</li>
+      <li>일 방문객·전환율·객단가·원가율(국내 벤치마크와 현지 시세로 구성한 가정)</li>
+      <li>현지 원물·육류 도매 단가(어시장 연구·소매 시세 기반 범위)</li>
+    </ul>
+  </div>
+  <p class="tiny">본 문서는 의사결정용 조사·기획 자료입니다. 계약·투자 전에는 ①몰 관리사무소 공식 견적 ②현지 회계·법무 검토 ③원물 벤더 실제 샘플 테스트를 거쳐 수치를 확정하십시오.</p>
+</section>
+
+</main>
+</body>
+</html>
