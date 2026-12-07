@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-default-lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>CUMI OPPA 브랜드 컨셉북 | 인도네시아 쭈꾸미 브랜드</title>
+<title data-i="1">CUMI OPPA 브랜드 컨셉북 | 인도네시아 쭈꾸미 브랜드</title>
 <style>
 :root{
   --ink:#1b1a17;--muted:#6d645d;--line:#e6ddd1;--bg:#fbf7ef;--card:#fff;
@@ -102,6 +102,14 @@ tr.sum td{background:#faf5ea;font-weight:800}
 .foot{padding:30px 0 52px;font-size:12.5px;color:var(--muted)}
 hr.sep{border:0;border-top:1px dashed var(--line);margin:24px 0}
 .big-quote{font-size:clamp(20px,4.8vw,28px);font-weight:900;line-height:1.35;letter-spacing:-.02em;margin:6px 0 10px}
+/* language switcher */
+.langsw{display:flex;align-items:center;gap:2px;flex:0 0 auto;margin-left:auto;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:2px}
+.langsw button{border:0;background:transparent;color:#e6dbcd;font:inherit;font-size:12px;font-weight:800;line-height:1.1;padding:6px 8px;border-radius:999px;cursor:pointer;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.langsw button .full{display:none}
+.langsw button .code{display:inline;font-size:11.5px;letter-spacing:.06em}
+.langsw button[aria-pressed="true"]{background:var(--red);color:#fff}
+@media(min-width:700px){.langsw button .code{display:none}.langsw button .full{display:inline}}
+.topbar .navchips{flex:1 1 auto;min-width:0}
 </style>
 </head>
 <body>
@@ -110,9 +118,14 @@ hr.sep{border:0;border-top:1px dashed var(--line);margin:24px 0}
   <div class="inner">
     <div class="bm">CUMI <b>OPPA</b></div>
     <nav class="navchips">
-      <a href="#s1">전략</a><a href="#s2">스토리</a><a href="#s3">언어</a><a href="#s4">비주얼</a>
-      <a href="#s5">메뉴</a><a href="#s6">패키징</a><a href="#s7">부스</a><a href="#s8">운영</a><a href="#s9">확장</a>
+      <a data-i="2" href="#s1">전략</a><a data-i="3" href="#s2">스토리</a><a data-i="4" href="#s3">언어</a><a data-i="5" href="#s4">비주얼</a>
+      <a data-i="6" href="#s5">메뉴</a><a data-i="7" href="#s6">패키징</a><a data-i="8" href="#s7">부스</a><a data-i="9" href="#s8">운영</a><a data-i="10" href="#s9">확장</a>
     </nav>
+    <div class="langsw" role="group" aria-label="Language / 언어" data-noi18n>
+      <button type="button" data-lang="ko" aria-pressed="true" aria-label="한국어 (KR)" title="한국어 (KR)"><span class="full">한국어</span><span class="code">KR</span></button>
+      <button type="button" data-lang="id" aria-pressed="false" aria-label="Bahasa Indonesia (ID)" title="Bahasa Indonesia (ID)"><span class="full">Bahasa Indonesia</span><span class="code">ID</span></button>
+      <button type="button" data-lang="en" aria-pressed="false" aria-label="English (EN)" title="English (EN)"><span class="full">English</span><span class="code">EN</span></button>
+    </div>
   </div>
 </div>
 
@@ -121,10 +134,10 @@ hr.sep{border:0;border-top:1px dashed var(--line);margin:24px 0}
   <div class="wrap inner">
     <p class="kicker">BRAND CONCEPT BOOK · v1.0</p>
     <h1>CUMI<br>OPPA</h1>
-    <p class="sub">한국의 불향 쭈꾸미를, 자카르타의 밤에 맞춘다.<br>돼지고기 없이, 알코올 없이, 그래도 맵고 맛있게.</p>
+    <p data-i="11" class="sub">한국의 불향 쭈꾸미를, 자카르타의 밤에 맞춘다.<br>돼지고기 없이, 알코올 없이, 그래도 맵고 맛있게.</p>
 
     <div class="logobox" style="margin:22px 0 0;padding:18px 12px">
-      <svg viewBox="0 0 300 120" role="img" aria-label="CUMI OPPA 로고">
+      <svg data-i-aria-label="a1" viewBox="0 0 300 120" role="img" aria-label="CUMI OPPA 로고">
         <g transform="translate(14,16)">
           <path d="M40 8c14 0 25 10 25 23 0 9-8 12-8 20 0 5 5 6 9 4 3-1 6 0 6 4 0 5-7 9-14 9-8 0-13-5-13-11 0-3 1-5 3-8 2-3 3-5 3-8 0-6-5-8-11-8s-11 2-11 8c0 3 1 5 3 8 2 3 3 5 3 8 0 6-5 11-13 11-7 0-14-4-14-9 0-4 3-5 6-4 4 2 9 1 9-4 0-8-8-11-8-20C15 18 26 8 40 8z" fill="#e0322a"/>
           <circle cx="31" cy="30" r="3.4" fill="#17150f"/><circle cx="49" cy="30" r="3.4" fill="#17150f"/>
@@ -148,53 +161,53 @@ hr.sep{border:0;border-top:1px dashed var(--line);margin:24px 0}
 <!-- 1 전략 -->
 <section id="s1">
   <p class="sec-no">01 · STRATEGY</p>
-  <h2>브랜드 한 줄 정의</h2>
-  <p class="big-quote">“한국 골목의 화끈한 불맛을,<br>할랄 걱정 없이 먹는 곳.”</p>
-  <p class="lead">CUMI OPPA는 <b>‘매운 해산물 + 고기 + 쌀’</b>이라는 한국식 조합을, 인도네시아 무슬림 고객이 안심하고 주문할 수 있는 형태로 다시 짠 캐주얼 다이닝 브랜드입니다. 쭈꾸미(주꾸미)라는 낯선 원물을 ‘cumi’라는 익숙한 단어와 ‘oppa’라는 K-컬처 코드로 번역해, 설명 없이도 궁금하게 만드는 것이 핵심입니다.</p>
+  <h2 data-i="12">브랜드 한 줄 정의</h2>
+  <p data-i="13" class="big-quote">“한국 골목의 화끈한 불맛을,<br>할랄 걱정 없이 먹는 곳.”</p>
+  <p data-i="14" class="lead">CUMI OPPA는 <b>‘매운 해산물 + 고기 + 쌀’</b>이라는 한국식 조합을, 인도네시아 무슬림 고객이 안심하고 주문할 수 있는 형태로 다시 짠 캐주얼 다이닝 브랜드입니다. 쭈꾸미(주꾸미)라는 낯선 원물을 ‘cumi’라는 익숙한 단어와 ‘oppa’라는 K-컬처 코드로 번역해, 설명 없이도 궁금하게 만드는 것이 핵심입니다.</p>
 
   <div class="grid g2">
     <div class="card">
-      <h4 style="margin-top:0">타깃</h4>
+      <h4 data-i="15" style="margin-top:0">타깃</h4>
       <ul class="small" style="margin:0">
-        <li><b>1차</b> 18~34세 자카르타·반둥 몰 방문객. K-드라마·K-팝 친숙, 매운 음식 선호(Gen Z 68%)</li>
-        <li><b>2차</b> 친구·연인 2~4인 소그룹 (공유형 메뉴가 잘 맞는 단위)</li>
-        <li><b>3차</b> 가족 외식·직장 점심 (비매운맛·밥 메뉴로 진입)</li>
+        <li data-i="16"><b>1차</b> 18~34세 자카르타·반둥 몰 방문객. K-드라마·K-팝 친숙, 매운 음식 선호(Gen Z 68%)</li>
+        <li data-i="17"><b>2차</b> 친구·연인 2~4인 소그룹 (공유형 메뉴가 잘 맞는 단위)</li>
+        <li data-i="18"><b>3차</b> 가족 외식·직장 점심 (비매운맛·밥 메뉴로 진입)</li>
       </ul>
     </div>
     <div class="card">
-      <h4 style="margin-top:0">포지셔닝</h4>
+      <h4 data-i="19" style="margin-top:0">포지셔닝</h4>
       <ul class="small" style="margin:0">
-        <li>가격: 1인 <b>Rp 70,000~90,000</b> (AYCE Rp 99,000보다 조금 낮게)</li>
-        <li>경험: AYCE의 ‘무한함’ 대신 <b>‘불향·비주얼·인증’</b></li>
-        <li>신뢰: No Pork·No Lard를 <b>매장에서 증명</b></li>
-        <li>채널: 몰 팝업 → 정식 매장 → 배달앱·리테일 소스</li>
+        <li data-i="20">가격: 1인 <b>Rp 70,000~90,000</b> (AYCE Rp 99,000보다 조금 낮게)</li>
+        <li data-i="21">경험: AYCE의 ‘무한함’ 대신 <b>‘불향·비주얼·인증’</b></li>
+        <li data-i="22">신뢰: No Pork·No Lard를 <b>매장에서 증명</b></li>
+        <li data-i="23">채널: 몰 팝업 → 정식 매장 → 배달앱·리테일 소스</li>
       </ul>
     </div>
   </div>
 
-  <h3>왜 이 이름인가</h3>
+  <h3 data-i="24">왜 이 이름인가</h3>
   <div class="tblwrap">
   <table class="stack">
-    <thead><tr><th>요소</th><th>의미</th><th>전략적 이유</th></tr></thead>
+    <thead><tr><th data-i="25">요소</th><th data-i="26">의미</th><th data-i="27">전략적 이유</th></tr></thead>
     <tbody>
-      <tr><td data-label="요소">CUMI</td><td data-label="의미">인도네시아어로 오징어. 일상에서 ‘매운 해산물’을 뜻하는 가장 익숙한 단어</td><td data-label="이유">‘주꾸미’를 설명하는 대신, 이미 팔리는 카테고리(삼발 쿠미·쿠미 고렝)에 올라탄다</td></tr>
-      <tr><td data-label="요소">OPPA</td><td data-label="의미">한국어 ‘오빠’. K-콘텐츠로 이미 대중화된 호칭</td><td data-label="이유">한국 브랜드임을 한 단어로 전달. 발음·기억·해시태그 모두 쉬움</td></tr>
-      <tr><td data-label="요소">결합</td><td data-label="의미">“오빠가 차려준 매운 요리”라는 다정한 뉘앙스</td><td data-label="이유">MZ가 SNS에 올리기 좋은 ‘캐릭터성’ 확보</td></tr>
+      <tr><td data-label="요소">CUMI</td><td data-i="28" data-label="의미">인도네시아어로 오징어. 일상에서 ‘매운 해산물’을 뜻하는 가장 익숙한 단어</td><td data-i="29" data-label="이유">‘주꾸미’를 설명하는 대신, 이미 팔리는 카테고리(삼발 쿠미·쿠미 고렝)에 올라탄다</td></tr>
+      <tr><td data-label="요소">OPPA</td><td data-i="30" data-label="의미">한국어 ‘오빠’. K-콘텐츠로 이미 대중화된 호칭</td><td data-i="31" data-label="이유">한국 브랜드임을 한 단어로 전달. 발음·기억·해시태그 모두 쉬움</td></tr>
+      <tr><td data-i="32" data-label="요소">결합</td><td data-i="33" data-label="의미">“오빠가 차려준 매운 요리”라는 다정한 뉘앙스</td><td data-i="34" data-label="이유">MZ가 SNS에 올리기 좋은 ‘캐릭터성’ 확보</td></tr>
     </tbody>
   </table>
   </div>
 
-  <div class="callout red">
+  <div data-i="35" class="callout red">
     <b>반드시 짚어야 할 언어 리스크:</b> 인도네시아어에서 <b>cumi = 오징어</b>, <b>gurita = 문어</b>입니다. 우리 제품은 주꾸미(작은 문어)인데 이름은 cumi를 씁니다. 그래서 ①메뉴 설명에 반드시 <b>“Gurita mini (baby octopus)”</b>를 병기하고 ②매장에 원물 실물 또는 사진을 크게 걸어 ③오징어 링을 기대한 고객의 실망을 방지해야 합니다. 이 한 줄이 브랜드 신뢰를 지키는 장치입니다.
   </div>
 
-  <h4>대안 이름 (상표 검색 결과에 따라 교체 가능)</h4>
+  <h4 data-i="36">대안 이름 (상표 검색 결과에 따라 교체 가능)</h4>
   <div class="grid g3">
-    <div class="card" style="margin:0"><span class="tag r">1순위</span><b>CUMI OPPA</b><p class="tiny" style="margin:4px 0 0">설명력·기억·SNS성 최고. ‘oppa’의 연령감 리스크는 톤으로 상쇄.</p></div>
-    <div class="card" style="margin:0"><span class="tag">2순위</span><b>GURITA OPPA</b><p class="tiny" style="margin:4px 0 0">원물에 정확. 다만 ‘gurita’는 대중적으로 덜 팔리는 단어.</p></div>
-    <div class="card" style="margin:0"><span class="tag">3순위</span><b>TENTAKEL</b><p class="tiny" style="margin:4px 0 0">디자인 브랜드 느낌. 한국 정체성은 약해짐.</p></div>
+    <div class="card" style="margin:0"><span data-i="37" class="tag r">1순위</span><b>CUMI OPPA</b><p data-i="38" class="tiny" style="margin:4px 0 0">설명력·기억·SNS성 최고. ‘oppa’의 연령감 리스크는 톤으로 상쇄.</p></div>
+    <div class="card" style="margin:0"><span data-i="39" class="tag">2순위</span><b>GURITA OPPA</b><p data-i="40" class="tiny" style="margin:4px 0 0">원물에 정확. 다만 ‘gurita’는 대중적으로 덜 팔리는 단어.</p></div>
+    <div class="card" style="margin:0"><span data-i="41" class="tag">3순위</span><b>TENTAKEL</b><p data-i="42" class="tiny" style="margin:4px 0 0">디자인 브랜드 느낌. 한국 정체성은 약해짐.</p></div>
   </div>
-  <p class="tiny">※ 인도네시아 상표는 DGIP(디렉토라트 젠드릭)에 출원합니다. 파일럿 전 3개 후보를 검색하고, 1개를 선출원하십시오. 유사 상표가 있으면 2순위로 즉시 전환합니다.</p>
+  <p data-i="43" class="tiny">※ 인도네시아 상표는 DGIP(디렉토라트 젠드릭)에 출원합니다. 파일럿 전 3개 후보를 검색하고, 1개를 선출원하십시오. 유사 상표가 있으면 2순위로 즉시 전환합니다.</p>
 </section>
 
 <hr class="sep">
@@ -202,17 +215,17 @@ hr.sep{border:0;border-top:1px dashed var(--line);margin:24px 0}
 <!-- 2 스토리 -->
 <section id="s2">
   <p class="sec-no">02 · STORY</p>
-  <h2>브랜드 스토리</h2>
+  <h2 data-i="44">브랜드 스토리</h2>
   <div class="dark">
-    <h3>“불 앞에서, 사람은 솔직해진다.”</h3>
-    <p class="small">서울 동대문 골목의 쭈꾸미집은 늘 시끄럽다. 숯불에 양념이 타는 냄새, 철판 위에서 톡톡 튀는 작은 문어, 마지막에 밥을 볶아 눌린 밥알까지 긁어 먹는 사람들. 그 골목의 규칙은 단 하나다. <b>빨리, 뜨겁게, 여럿이.</b></p>
-    <p class="small">CUMI OPPA는 그 규칙을 자카르타로 가져왔다. 다만 하나를 바꿨다. 우리는 돼지고기를 쓰지 않는다. 대신 우삼겹과 닭다리살, 치즈를 얹는다. 양념의 알코올을 걷어내고, 인증된 고추장으로 매운맛을 세운다. 맛을 타협한 게 아니라, <b>더 많은 사람이 같은 테이블에 앉을 수 있게</b> 바꾼 것이다.</p>
-    <p class="small" style="margin-bottom:0">그래서 우리의 식당은 늘 이렇게 시작한다. “<b>Pedas-nya nendang, halalnya tenang.</b>” 맵기는 확실하게, 걱정은 없게.</p>
+    <h3 data-i="45">“불 앞에서, 사람은 솔직해진다.”</h3>
+    <p data-i="46" class="small">서울 동대문 골목의 쭈꾸미집은 늘 시끄럽다. 숯불에 양념이 타는 냄새, 철판 위에서 톡톡 튀는 작은 문어, 마지막에 밥을 볶아 눌린 밥알까지 긁어 먹는 사람들. 그 골목의 규칙은 단 하나다. <b>빨리, 뜨겁게, 여럿이.</b></p>
+    <p data-i="47" class="small">CUMI OPPA는 그 규칙을 자카르타로 가져왔다. 다만 하나를 바꿨다. 우리는 돼지고기를 쓰지 않는다. 대신 우삼겹과 닭다리살, 치즈를 얹는다. 양념의 알코올을 걷어내고, 인증된 고추장으로 매운맛을 세운다. 맛을 타협한 게 아니라, <b>더 많은 사람이 같은 테이블에 앉을 수 있게</b> 바꾼 것이다.</p>
+    <p data-i="48" class="small" style="margin-bottom:0">그래서 우리의 식당은 늘 이렇게 시작한다. “<b>Pedas-nya nendang, halalnya tenang.</b>” 맵기는 확실하게, 걱정은 없게.</p>
   </div>
   <div class="grid g3">
-    <div class="card" style="margin:0"><h4 style="margin-top:0">핵심 가치 1</h4><p class="small" style="margin:0"><b>Berani</b> — 맵기는 정직하게. 3단계로 숨기지 않고 보여준다.</p></div>
-    <div class="card" style="margin:0"><h4 style="margin-top:0">핵심 가치 2</h4><p class="small" style="margin:0"><b>Tenang</b> — 원료와 인증을 매장에 걸어둔다. 물어보기 전에 보이게.</p></div>
-    <div class="card" style="margin:0"><h4 style="margin-top:0">핵심 가치 3</h4><p class="small" style="margin:0"><b>Bersama</b> — 혼자보다 같이. 나눠 먹는 철판 하나가 테이블의 중심.</p></div>
+    <div class="card" style="margin:0"><h4 data-i="49" style="margin-top:0">핵심 가치 1</h4><p data-i="50" class="small" style="margin:0"><b>Berani</b> — 맵기는 정직하게. 3단계로 숨기지 않고 보여준다.</p></div>
+    <div class="card" style="margin:0"><h4 data-i="51" style="margin-top:0">핵심 가치 2</h4><p data-i="52" class="small" style="margin:0"><b>Tenang</b> — 원료와 인증을 매장에 걸어둔다. 물어보기 전에 보이게.</p></div>
+    <div class="card" style="margin:0"><h4 data-i="53" style="margin-top:0">핵심 가치 3</h4><p data-i="54" class="small" style="margin:0"><b>Bersama</b> — 혼자보다 같이. 나눠 먹는 철판 하나가 테이블의 중심.</p></div>
   </div>
 </section>
 
@@ -221,53 +234,53 @@ hr.sep{border:0;border-top:1px dashed var(--line);margin:24px 0}
 <!-- 3 언어 -->
 <section id="s3">
   <p class="sec-no">03 · VOICE</p>
-  <h2>슬로건과 말투</h2>
+  <h2 data-i="55">슬로건과 말투</h2>
 
   <div class="card">
     <p class="tiny" style="margin:0 0 4px">PRIMARY SLOGAN</p>
     <p class="big-quote" style="color:var(--red);margin:0 0 6px">Pedas Nendang,<br>Halal Tenang.</p>
-    <p class="small" style="margin:0">“맵기는 확실하게, 할랄은 편안하게.” 인도네시아어로 자연스럽게 운율이 맞고(넨당-트낭), 두 단어만으로 제품과 신뢰를 동시에 말합니다.</p>
+    <p data-i="56" class="small" style="margin:0">“맵기는 확실하게, 할랄은 편안하게.” 인도네시아어로 자연스럽게 운율이 맞고(넨당-트낭), 두 단어만으로 제품과 신뢰를 동시에 말합니다.</p>
   </div>
 
   <div class="grid g2">
     <div class="card">
-      <h4 style="margin-top:0">서브 카피</h4>
+      <h4 data-i="57" style="margin-top:0">서브 카피</h4>
       <ul class="small" style="margin:0">
-        <li><b>영문</b> — Korean fire. Halal heart.</li>
-        <li><b>인니어</b> — Gurita mini, bumbu Korea, tanpa babi.</li>
-        <li><b>오픈 한정</b> — Cuma di sini, cuma sekarang. (여기서만, 지금만)</li>
-        <li><b>도전 유도</b> — Level 3? Berani?</li>
+        <li data-i="58"><b>영문</b> — Korean fire. Halal heart.</li>
+        <li data-i="59"><b>인니어</b> — Gurita mini, bumbu Korea, tanpa babi.</li>
+        <li data-i="60"><b>오픈 한정</b> — Cuma di sini, cuma sekarang. (여기서만, 지금만)</li>
+        <li data-i="61"><b>도전 유도</b> — Level 3? Berani?</li>
       </ul>
     </div>
     <div class="card">
-      <h4 style="margin-top:0">해시태그</h4>
+      <h4 data-i="62" style="margin-top:0">해시태그</h4>
       <p class="small" style="margin:0">#CumiOppa #PedasNendang #HalalTenang #GuritaMini #KulinerKorea #JakartaFoodie #BandungEats</p>
     </div>
   </div>
 
-  <h3>톤 앤 보이스</h3>
+  <h3 data-i="63">톤 앤 보이스</h3>
   <div class="tblwrap">
   <table class="stack">
-    <thead><tr><th>상황</th><th>이렇게 말한다</th><th>이렇게 말하지 않는다</th></tr></thead>
+    <thead><tr><th data-i="64">상황</th><th data-i="65">이렇게 말한다</th><th data-i="66">이렇게 말하지 않는다</th></tr></thead>
     <tbody>
-      <tr><td data-label="상황">매운맛 안내</td><td data-label="한다">“Level 1 santai, Level 2 nendang, Level 3 berani. Pilih yang jujur.”</td><td data-label="안한다">“무조건 매운 게 맛있다”</td></tr>
-      <tr><td data-label="상황">할랄 문의</td><td data-label="한다">“Tanpa babi, tanpa lard. Ini daftar bahan dan sertifikatnya.”</td><td data-label="안한다">“Halal kok.” (근거 없는 단정)</td></tr>
-      <tr><td data-label="상황">주문 유도</td><td data-label="한다">“Buat berdua? Satu porsi cukup, tambah nasi satu.”</td><td data-label="안한다">“많이 시키세요”</td></tr>
-      <tr><td data-label="상황">SNS</td><td data-label="한다">짧게, 이모지 2개 이하, 사진 1장에 문장 1개</td><td data-label="안한다">설명 과다·번역투</td></tr>
+      <tr><td data-i="67" data-label="상황">매운맛 안내</td><td data-label="한다">“Level 1 santai, Level 2 nendang, Level 3 berani. Pilih yang jujur.”</td><td data-i="68" data-label="안한다">“무조건 매운 게 맛있다”</td></tr>
+      <tr><td data-i="69" data-label="상황">할랄 문의</td><td data-label="한다">“Tanpa babi, tanpa lard. Ini daftar bahan dan sertifikatnya.”</td><td data-i="70" data-label="안한다">“Halal kok.” (근거 없는 단정)</td></tr>
+      <tr><td data-i="71" data-label="상황">주문 유도</td><td data-label="한다">“Buat berdua? Satu porsi cukup, tambah nasi satu.”</td><td data-i="72" data-label="안한다">“많이 시키세요”</td></tr>
+      <tr><td data-label="상황">SNS</td><td data-i="73" data-label="한다">짧게, 이모지 2개 이하, 사진 1장에 문장 1개</td><td data-i="74" data-label="안한다">설명 과다·번역투</td></tr>
     </tbody>
   </table>
   </div>
-  <p class="tiny">인니어는 <b>‘-nya’, ‘sudah’, ‘banget’</b> 같은 구어가 자연스럽습니다. 번역기 문장은 즉시 티가 나므로, 원어민 카피라이터 1명의 감수(팝업 기준 Rp 3~5M)를 예산에 넣으십시오.</p>
+  <p data-i="75" class="tiny">인니어는 <b>‘-nya’, ‘sudah’, ‘banget’</b> 같은 구어가 자연스럽습니다. 번역기 문장은 즉시 티가 나므로, 원어민 카피라이터 1명의 감수(팝업 기준 Rp 3~5M)를 예산에 넣으십시오.</p>
 </section>
 
 <!-- 4 비주얼 -->
 <section id="s4">
   <p class="sec-no">04 · VISUAL IDENTITY</p>
-  <h2>비주얼 아이덴티티</h2>
+  <h2 data-i="76">비주얼 아이덴티티</h2>
 
-  <h3>4-1. 심볼 — 문어 다리로 만든 불꽃</h3>
+  <h3 data-i="77">4-1. 심볼 — 문어 다리로 만든 불꽃</h3>
   <div class="logobox">
-    <svg viewBox="0 0 340 200" role="img" aria-label="심볼 구성">
+    <svg data-i-aria-label="a2" viewBox="0 0 340 200" role="img" aria-label="심볼 구성">
       <g transform="translate(24,34)">
         <circle cx="70" cy="70" r="66" fill="none" stroke="#3a3229" stroke-width="1" stroke-dasharray="3 4"/>
         <path d="M70 14c19 0 34 14 34 31 0 12-11 16-11 27 0 7 7 8 12 6 4-2 8 0 8 5 0 7-10 12-19 12-11 0-18-7-18-15 0-4 1-7 4-11 3-4 4-7 4-11 0-8-7-11-15-11s-15 3-15 11c0 4 1 7 4 11 3 4 4 7 4 11 0 8-7 15-18 15-9 0-19-5-19-12 0-5 4-7 8-5 5 2 12 1 12-6 0-11-11-15-11-27C36 28 51 14 70 14z" fill="#e0322a"/>
@@ -277,63 +290,63 @@ hr.sep{border:0;border-top:1px dashed var(--line);margin:24px 0}
         <path d="M34 118c-4 4-5 9-3 14M106 118c4 4 5 9 3 14" stroke="#f5b93f" stroke-width="3" fill="none" stroke-linecap="round"/>
       </g>
       <g font-family="Arial, sans-serif" font-size="10.5" fill="#9a8f82">
-        <text x="210" y="52">● 다리 8개 = 문어(원물) 표현</text>
-        <text x="210" y="76">● 위로 허리는 끝 = 불꽃(직화)</text>
-        <text x="210" y="100">● 노란 선 = 철판의 열기</text>
-        <text x="210" y="124">● 단순 도형 = 작은 사이즈에서도</text>
-        <text x="210" y="140">   간판·패키지·스티커 모두 대응</text>
+        <text data-i="78" x="210" y="52">● 다리 8개 = 문어(원물) 표현</text>
+        <text data-i="79" x="210" y="76">● 위로 허리는 끝 = 불꽃(직화)</text>
+        <text data-i="80" x="210" y="100">● 노란 선 = 철판의 열기</text>
+        <text data-i="81" x="210" y="124">● 단순 도형 = 작은 사이즈에서도</text>
+        <text data-i="82" x="210" y="140">   간판·패키지·스티커 모두 대응</text>
       </g>
     </svg>
   </div>
 
   <div class="grid g2">
     <div class="card">
-      <h4 style="margin-top:0">로고 사용 규칙</h4>
+      <h4 data-i="83" style="margin-top:0">로고 사용 규칙</h4>
       <ul class="small" style="margin:0">
-        <li>최소 크기: 인쇄 18mm / 디지털 96px(가로)</li>
-        <li>보호공간: 심볼 높이의 50% 이상 비우기</li>
-        <li>기본형: 다크 배경 + 레드 심볼 / 라이트 배경 + 다크 워드마크</li>
-        <li>금지: 기울이기, 그림자, 그라데이션, 심볼과 분리 사용</li>
+        <li data-i="84">최소 크기: 인쇄 18mm / 디지털 96px(가로)</li>
+        <li data-i="85">보호공간: 심볼 높이의 50% 이상 비우기</li>
+        <li data-i="86">기본형: 다크 배경 + 레드 심볼 / 라이트 배경 + 다크 워드마크</li>
+        <li data-i="87">금지: 기울이기, 그림자, 그라데이션, 심볼과 분리 사용</li>
       </ul>
     </div>
     <div class="card">
-      <h4 style="margin-top:0">보조 그래픽</h4>
+      <h4 data-i="88" style="margin-top:0">보조 그래픽</h4>
       <ul class="small" style="margin:0">
-        <li><b>철판 그리드</b>: 45° 사선 패턴, 배경 모서리에만</li>
-        <li><b>스탬프</b>: “NO PORK · NO LARD” 원형 도장, 패키지 상단</li>
-        <li><b>넘버</b>: Level 1·2·3을 큰 숫자로</li>
-        <li><b>컷아웃 사진</b>: 철판 클로즈업 + 김(스팀) 강조</li>
+        <li data-i="89"><b>철판 그리드</b>: 45° 사선 패턴, 배경 모서리에만</li>
+        <li data-i="90"><b>스탬프</b>: “NO PORK · NO LARD” 원형 도장, 패키지 상단</li>
+        <li data-i="91"><b>넘버</b>: Level 1·2·3을 큰 숫자로</li>
+        <li data-i="92"><b>컷아웃 사진</b>: 철판 클로즈업 + 김(스팀) 강조</li>
       </ul>
     </div>
   </div>
 
-  <h3>4-2. 컬러</h3>
+  <h3 data-i="93">4-2. 컬러</h3>
   <div class="sw-grid">
-    <div class="sw"><div class="chip" style="background:#e0322a"></div><div class="info"><b>Gochujang Red</b><code>#E0322A</code><br>주조색 · 로고·가격·CTA</div></div>
-    <div class="sw"><div class="chip" style="background:#17150f"></div><div class="info"><b>Charcoal</b><code>#17150F</code><br>배경·타이포 · 30%</div></div>
-    <div class="sw"><div class="chip" style="background:#faf6ec;border-bottom:1px solid #e6ddd1"></div><div class="info"><b>Rice White</b><code>#FAF6EC</code><br>여백 · 매장 바탕</div></div>
-    <div class="sw"><div class="chip" style="background:#2e6b4c"></div><div class="info"><b>Perilla Green</b><code>#2E6B4C</code><br>할랄·신뢰 배지</div></div>
-    <div class="sw"><div class="chip" style="background:#f5b93f"></div><div class="info"><b>Butter Flame</b><code>#F5B93F</code><br>포인트 · 불꽃·Level 3</div></div>
-    <div class="sw"><div class="chip" style="background:#ff6b4a"></div><div class="info"><b>Sambal Coral</b><code>#FF6B4A</code><br>SNS 전용 · 그래픽 강조</div></div>
+    <div class="sw"><div class="chip" style="background:#e0322a"></div><div data-i="94" class="info"><b>Gochujang Red</b><code>#E0322A</code><br>주조색 · 로고·가격·CTA</div></div>
+    <div class="sw"><div class="chip" style="background:#17150f"></div><div data-i="95" class="info"><b>Charcoal</b><code>#17150F</code><br>배경·타이포 · 30%</div></div>
+    <div class="sw"><div class="chip" style="background:#faf6ec;border-bottom:1px solid #e6ddd1"></div><div data-i="96" class="info"><b>Rice White</b><code>#FAF6EC</code><br>여백 · 매장 바탕</div></div>
+    <div class="sw"><div class="chip" style="background:#2e6b4c"></div><div data-i="97" class="info"><b>Perilla Green</b><code>#2E6B4C</code><br>할랄·신뢰 배지</div></div>
+    <div class="sw"><div class="chip" style="background:#f5b93f"></div><div data-i="98" class="info"><b>Butter Flame</b><code>#F5B93F</code><br>포인트 · 불꽃·Level 3</div></div>
+    <div class="sw"><div class="chip" style="background:#ff6b4a"></div><div data-i="99" class="info"><b>Sambal Coral</b><code>#FF6B4A</code><br>SNS 전용 · 그래픽 강조</div></div>
   </div>
-  <p class="tiny">배합 비율: Red 40 : Charcoal 30 : Rice 20 : Green/Butter 10. 초록은 <b>“할랄·안심”에만</b> 사용해 색으로 의미를 구분합니다. 빨강이 많아 피로해지지 않도록, 넓은 면은 반드시 Rice White로 쉬게 합니다.</p>
+  <p data-i="100" class="tiny">배합 비율: Red 40 : Charcoal 30 : Rice 20 : Green/Butter 10. 초록은 <b>“할랄·안심”에만</b> 사용해 색으로 의미를 구분합니다. 빨강이 많아 피로해지지 않도록, 넓은 면은 반드시 Rice White로 쉬게 합니다.</p>
 
-  <h3>4-3. 타이포그래피</h3>
+  <h3 data-i="101">4-3. 타이포그래피</h3>
   <div class="card">
-    <div class="type-row"><div class="type-l">DISPLAY / 영문·인니어</div><div style="font-weight:900;font-size:clamp(26px,6vw,40px);line-height:1.1;letter-spacing:-.03em">Archivo Black</div><div class="type-s">굵고 각진 산세리프. 간판·가격·슬로건 전용. (대체: Arial Black, Impact)</div></div>
-    <div class="type-row"><div class="type-l">BODY / 영문·인니어</div><div style="font-weight:600;font-size:20px">Plus Jakarta Sans</div><div class="type-s">자카르타시가 의뢰해 만든 인도네시아산 서체. 현지 정서와 도시성에 동시에 맞음. (대체: system-ui)</div></div>
-    <div class="type-row"><div class="type-l">KOREAN / 한글</div><div style="font-weight:800;font-size:22px">Black Han Sans · Pretendard</div><div class="type-s">한국어 병기용. 메뉴판 하단에만 작게 사용해 ‘진짜 한국’ 신호로 활용.</div></div>
+    <div class="type-row"><div data-i="102" class="type-l">DISPLAY / 영문·인니어</div><div style="font-weight:900;font-size:clamp(26px,6vw,40px);line-height:1.1;letter-spacing:-.03em">Archivo Black</div><div data-i="103" class="type-s">굵고 각진 산세리프. 간판·가격·슬로건 전용. (대체: Arial Black, Impact)</div></div>
+    <div class="type-row"><div data-i="104" class="type-l">BODY / 영문·인니어</div><div style="font-weight:600;font-size:20px">Plus Jakarta Sans</div><div data-i="105" class="type-s">자카르타시가 의뢰해 만든 인도네시아산 서체. 현지 정서와 도시성에 동시에 맞음. (대체: system-ui)</div></div>
+    <div class="type-row"><div data-i="106" class="type-l">KOREAN / 한글</div><div style="font-weight:800;font-size:22px">Black Han Sans · Pretendard</div><div data-i="107" class="type-s">한국어 병기용. 메뉴판 하단에만 작게 사용해 ‘진짜 한국’ 신호로 활용.</div></div>
   </div>
 
   <div class="tblwrap">
   <table class="stack">
-    <thead><tr><th>역할</th><th class="num">크기(모바일/데스크톱)</th><th>굵기</th><th>용도</th></tr></thead>
+    <thead><tr><th data-i="108">역할</th><th data-i="109" class="num">크기(모바일/데스크톱)</th><th data-i="110">굵기</th><th data-i="111">용도</th></tr></thead>
     <tbody>
-      <tr><td data-label="역할">Display</td><td data-label="크기" class="num">44 / 72</td><td data-label="굵기">900</td><td data-label="용도">간판, 슬로건, 포스터 숫자</td></tr>
-      <tr><td data-label="역할">H1</td><td data-label="크기" class="num">28 / 40</td><td data-label="굵기">900</td><td data-label="용도">메뉴명, 섹션 제목</td></tr>
-      <tr><td data-label="역할">H2</td><td data-label="크기" class="num">20 / 24</td><td data-label="굵기">800</td><td data-label="용도">소제목</td></tr>
-      <tr><td data-label="역할">Body</td><td data-label="크기" class="num">16 / 16</td><td data-label="굵기">400–600</td><td data-label="용도">설명, 성분표</td></tr>
-      <tr><td data-label="역할">Caption</td><td data-label="크기" class="num">12 / 12</td><td data-label="굵기">700</td><td data-label="용도">할랄 고지, 원산지</td></tr>
+      <tr><td data-label="역할">Display</td><td data-label="크기" class="num">44 / 72</td><td data-label="굵기">900</td><td data-i="112" data-label="용도">간판, 슬로건, 포스터 숫자</td></tr>
+      <tr><td data-label="역할">H1</td><td data-label="크기" class="num">28 / 40</td><td data-label="굵기">900</td><td data-i="113" data-label="용도">메뉴명, 섹션 제목</td></tr>
+      <tr><td data-label="역할">H2</td><td data-label="크기" class="num">20 / 24</td><td data-label="굵기">800</td><td data-i="114" data-label="용도">소제목</td></tr>
+      <tr><td data-label="역할">Body</td><td data-label="크기" class="num">16 / 16</td><td data-label="굵기">400–600</td><td data-i="115" data-label="용도">설명, 성분표</td></tr>
+      <tr><td data-label="역할">Caption</td><td data-label="크기" class="num">12 / 12</td><td data-label="굵기">700</td><td data-i="116" data-label="용도">할랄 고지, 원산지</td></tr>
     </tbody>
   </table>
   </div>
@@ -344,47 +357,47 @@ hr.sep{border:0;border-top:1px dashed var(--line);margin:24px 0}
 <!-- 5 메뉴 -->
 <section id="s5">
   <p class="sec-no">05 · MENU</p>
-  <h2>시그니처 메뉴 구성</h2>
-  <p class="lead">원칙은 세 가지입니다. ①<b>단백질을 고를 수 있게</b> ②<b>매운맛을 3단계로 정직하게</b> ③<b>마지막 볶음밥까지 세트로</b>. 메뉴 수는 6종 이하로 유지합니다. 팝업에서 메뉴가 많으면 원가·교육·대기시간이 동시에 무너집니다.</p>
+  <h2 data-i="117">시그니처 메뉴 구성</h2>
+  <p data-i="118" class="lead">원칙은 세 가지입니다. ①<b>단백질을 고를 수 있게</b> ②<b>매운맛을 3단계로 정직하게</b> ③<b>마지막 볶음밥까지 세트로</b>. 메뉴 수는 6종 이하로 유지합니다. 팝업에서 메뉴가 많으면 원가·교육·대기시간이 동시에 무너집니다.</p>
 
   <div class="grid g2">
     <div class="menu-card">
       <div class="art"><svg viewBox="0 0 200 110"><ellipse cx="100" cy="62" rx="86" ry="38" fill="#2a2620"/><ellipse cx="100" cy="60" rx="78" ry="33" fill="#15130f"/><g><ellipse cx="82" cy="58" rx="26" ry="18" fill="#c9302a"/><ellipse cx="114" cy="52" rx="20" ry="14" fill="#8a2b20"/><ellipse cx="98" cy="70" rx="22" ry="13" fill="#d94b33"/><path d="M60 44c10-8 24-10 34-6" stroke="#f5b93f" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="78" cy="54" r="3" fill="#f7e7c4"/><circle cx="112" cy="50" r="3" fill="#f7e7c4"/><circle cx="98" cy="68" r="2.6" fill="#f7e7c4"/></g><circle cx="52" cy="30" r="7" fill="none" stroke="#2e6b4c" stroke-width="2"/></svg></div>
-      <div class="body"><h4>CUMI SAPI</h4><p class="price">Rp 69,000</p><p>우삼겹 + 주꾸미. 우리의 기본값이자 시그니처.<br><span class="tiny">Gurita mini &amp; beef short plate, bumbu gochujang.</span></p></div>
+      <div class="body"><h4>CUMI SAPI</h4><p class="price">Rp 69,000</p><p data-i="119">우삼겹 + 주꾸미. 우리의 기본값이자 시그니처.<br><span class="tiny">Gurita mini &amp; beef short plate, bumbu gochujang.</span></p></div>
     </div>
     <div class="menu-card">
       <div class="art"><svg viewBox="0 0 200 110"><ellipse cx="100" cy="62" rx="86" ry="38" fill="#2a2620"/><ellipse cx="100" cy="60" rx="78" ry="33" fill="#15130f"/><g><ellipse cx="80" cy="56" rx="26" ry="17" fill="#b8432f"/><ellipse cx="116" cy="60" rx="22" ry="15" fill="#e8c79a"/><rect x="104" y="46" width="26" height="10" rx="5" fill="#f0dcb8"/><rect x="70" y="66" width="24" height="9" rx="4" fill="#f0dcb8"/><path d="M56 40c12-6 24-6 34-2" stroke="#f5b93f" stroke-width="3" fill="none" stroke-linecap="round"/></g><circle cx="150" cy="32" r="7" fill="none" stroke="#2e6b4c" stroke-width="2"/></svg></div>
-      <div class="body"><h4>CUMI AYAM</h4><p class="price">Rp 59,000</p><p>닭다리살 + 주꾸미. 원가·할랄 모두 가장 안전한 대중 메뉴.<br><span class="tiny">Gurita mini &amp; paha ayam fillet.</span></p></div>
+      <div class="body"><h4>CUMI AYAM</h4><p class="price">Rp 59,000</p><p data-i="120">닭다리살 + 주꾸미. 원가·할랄 모두 가장 안전한 대중 메뉴.<br><span class="tiny">Gurita mini &amp; paha ayam fillet.</span></p></div>
     </div>
     <div class="menu-card">
       <div class="art"><svg viewBox="0 0 200 110"><ellipse cx="100" cy="62" rx="86" ry="38" fill="#2a2620"/><ellipse cx="100" cy="60" rx="78" ry="33" fill="#15130f"/><g><ellipse cx="88" cy="58" rx="30" ry="20" fill="#c9302a"/><path d="M64 56c6-10 20-14 32-12 10 2 16 8 16 14 0 6-8 10-18 10-10 0-16-4-16-9" fill="#f2c94c"/><path d="M92 40c10 2 18 8 20 14" stroke="#f5b93f" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="120" cy="52" r="2.6" fill="#fff3d1"/></g></svg></div>
-      <div class="body"><h4>CUMI KEJU</h4><p class="price">Rp 75,000</p><p>모차렐라 폭포. 사진·영상에서 가장 잘 팔리는 한 접시.<br><span class="tiny">Mozzarella melimpah, level 1 direkomendasikan.</span></p></div>
+      <div class="body"><h4>CUMI KEJU</h4><p class="price">Rp 75,000</p><p data-i="121">모차렐라 폭포. 사진·영상에서 가장 잘 팔리는 한 접시.<br><span class="tiny">Mozzarella melimpah, level 1 direkomendasikan.</span></p></div>
     </div>
     <div class="menu-card">
       <div class="art"><svg viewBox="0 0 200 110"><ellipse cx="100" cy="62" rx="86" ry="38" fill="#2a2620"/><ellipse cx="100" cy="60" rx="78" ry="33" fill="#15130f"/><g><ellipse cx="84" cy="58" rx="26" ry="17" fill="#b8432f"/><rect x="98" y="48" width="30" height="11" rx="5.5" fill="#8d4a33" transform="rotate(-12 113 53)"/><rect x="70" y="66" width="28" height="10" rx="5" fill="#a55a3d" transform="rotate(8 84 71)"/><path d="M58 42c10-6 22-8 32-4" stroke="#f5b93f" stroke-width="3" fill="none" stroke-linecap="round"/></g></svg></div>
-      <div class="body"><h4>CUMI SOSIS</h4><p class="price">Rp 62,000</p><p>할랄 비프 소시지. 아이·가족 단위의 진입 메뉴.<br><span class="tiny">Sosis sapi halal, cocok untuk anak.</span></p></div>
+      <div class="body"><h4>CUMI SOSIS</h4><p class="price">Rp 62,000</p><p data-i="122">할랄 비프 소시지. 아이·가족 단위의 진입 메뉴.<br><span class="tiny">Sosis sapi halal, cocok untuk anak.</span></p></div>
     </div>
   </div>
 
-  <h3>전체 메뉴표 (판가·원가)</h3>
+  <h3 data-i="123">전체 메뉴표 (판가·원가)</h3>
   <div class="tblwrap">
   <table class="stack">
-    <thead><tr><th>메뉴</th><th class="num">판가</th><th class="num">원가(추정)</th><th class="num">원가율</th><th>구성</th></tr></thead>
+    <thead><tr><th data-i="124">메뉴</th><th data-i="125" class="num">판가</th><th data-i="126" class="num">원가(추정)</th><th data-i="127" class="num">원가율</th><th data-i="128">구성</th></tr></thead>
     <tbody>
-      <tr><td data-label="메뉴">CUMI SAPI</td><td data-label="판가" class="num">Rp 69,000</td><td data-label="원가" class="num">Rp 25,800</td><td data-label="원가율" class="num">37%</td><td data-label="구성">주꾸미 150g·우삼겹 80g·양념·떡·야채·밥</td></tr>
-      <tr><td data-label="메뉴">CUMI AYAM</td><td data-label="판가" class="num">Rp 59,000</td><td data-label="원가" class="num">Rp 18,600</td><td data-label="원가율" class="num">32%</td><td data-label="구성">주꾸미 150g·닭다리 100g</td></tr>
-      <tr><td data-label="메뉴">CUMI KEJU</td><td data-label="판가" class="num">Rp 75,000</td><td data-label="원가" class="num">Rp 32,400</td><td data-label="원가율" class="num">43%</td><td data-label="구성">CUMI SAPI + 모차렐라 60g</td></tr>
-      <tr><td data-label="메뉴">CUMI SOSIS</td><td data-label="판가" class="num">Rp 62,000</td><td data-label="원가" class="num">Rp 21,500</td><td data-label="원가율" class="num">35%</td><td data-label="구성">주꾸미 150g·비프 소시지 80g</td></tr>
-      <tr><td data-label="메뉴">CUMI ORIGINAL</td><td data-label="판가" class="num">Rp 59,000</td><td data-label="원가" class="num">Rp 16,400</td><td data-label="원가율" class="num">28%</td><td data-label="구성">주꾸미 180g만 (해산물 선호층)</td></tr>
-      <tr><td data-label="메뉴">CUMI BIBIMBAP (점심)</td><td data-label="판가" class="num">Rp 45,000</td><td data-label="원가" class="num">Rp 16,200</td><td data-label="원가율" class="num">36%</td><td data-label="구성">1인 그릇, 점심 회전용</td></tr>
-      <tr class="sum"><td data-label="메뉴">SET BERDUA (2인)</td><td data-label="판가" class="num">Rp 149,000</td><td data-label="원가" class="num">Rp 58,000–65,000</td><td data-label="원가율" class="num">39–44%</td><td data-label="구성">1인분 2 + 밥 2 + 옥수수치즈 + 음료 2</td></tr>
-      <tr><td data-label="메뉴">사이드</td><td data-label="판가" class="num">Rp 8,000–29,000</td><td data-label="원가" class="num">—</td><td data-label="원가율" class="num">25–35%</td><td data-label="구성">밥·볶음밥·떡볶이·옥수수치즈</td></tr>
+      <tr><td data-label="메뉴">CUMI SAPI</td><td data-label="판가" class="num">Rp 69,000</td><td data-label="원가" class="num">Rp 25,800</td><td data-label="원가율" class="num">37%</td><td data-i="129" data-label="구성">주꾸미 150g·우삼겹 80g·양념·떡·야채·밥</td></tr>
+      <tr><td data-label="메뉴">CUMI AYAM</td><td data-label="판가" class="num">Rp 59,000</td><td data-label="원가" class="num">Rp 18,600</td><td data-label="원가율" class="num">32%</td><td data-i="130" data-label="구성">주꾸미 150g·닭다리 100g</td></tr>
+      <tr><td data-label="메뉴">CUMI KEJU</td><td data-label="판가" class="num">Rp 75,000</td><td data-label="원가" class="num">Rp 32,400</td><td data-label="원가율" class="num">43%</td><td data-i="131" data-label="구성">CUMI SAPI + 모차렐라 60g</td></tr>
+      <tr><td data-label="메뉴">CUMI SOSIS</td><td data-label="판가" class="num">Rp 62,000</td><td data-label="원가" class="num">Rp 21,500</td><td data-label="원가율" class="num">35%</td><td data-i="132" data-label="구성">주꾸미 150g·비프 소시지 80g</td></tr>
+      <tr><td data-label="메뉴">CUMI ORIGINAL</td><td data-label="판가" class="num">Rp 59,000</td><td data-label="원가" class="num">Rp 16,400</td><td data-label="원가율" class="num">28%</td><td data-i="133" data-label="구성">주꾸미 180g만 (해산물 선호층)</td></tr>
+      <tr><td data-i="134" data-label="메뉴">CUMI BIBIMBAP (점심)</td><td data-label="판가" class="num">Rp 45,000</td><td data-label="원가" class="num">Rp 16,200</td><td data-label="원가율" class="num">36%</td><td data-i="135" data-label="구성">1인 그릇, 점심 회전용</td></tr>
+      <tr class="sum"><td data-i="136" data-label="메뉴">SET BERDUA (2인)</td><td data-label="판가" class="num">Rp 149,000</td><td data-label="원가" class="num">Rp 58,000–65,000</td><td data-label="원가율" class="num">39–44%</td><td data-i="137" data-label="구성">1인분 2 + 밥 2 + 옥수수치즈 + 음료 2</td></tr>
+      <tr><td data-i="138" data-label="메뉴">사이드</td><td data-label="판가" class="num">Rp 8,000–29,000</td><td data-label="원가" class="num">—</td><td data-label="원가율" class="num">25–35%</td><td data-i="139" data-label="구성">밥·볶음밥·떡볶이·옥수수치즈</td></tr>
     </tbody>
   </table>
   </div>
-  <p class="tiny">원가는 현지 소형 주꾸미 Rp 48,000/kg(손질 후), 우삼겹 Rp 120,000/kg, 닭다리 Rp 42,000/kg, 모차렐라 Rp 110,000/kg 기준 <b>추정</b>입니다. 파일럿 2주차에 실측 원가로 교체하십시오.</p>
+  <p data-i="140" class="tiny">원가는 현지 소형 주꾸미 Rp 48,000/kg(손질 후), 우삼겹 Rp 120,000/kg, 닭다리 Rp 42,000/kg, 모차렐라 Rp 110,000/kg 기준 <b>추정</b>입니다. 파일럿 2주차에 실측 원가로 교체하십시오.</p>
 
-  <div class="callout green">
+  <div data-i="141" class="callout green">
     <b>매운맛 3단계 설계</b><br>
     <b>Level 1 “Santai”</b> 고추장 50% + 간장 · 아이·가족·할랄 신규 고객<br>
     <b>Level 2 “Nendang”</b> 기본값 · 청양 비율 상승<br>
@@ -392,7 +405,7 @@ hr.sep{border:0;border-top:1px dashed var(--line);margin:24px 0}
     모든 단계에서 <b>옥수수치즈 또는 코코넛 밀크</b>를 무료 곁들임으로 제공해 이탈을 막습니다.
   </div>
 
-  <div class="callout red">
+  <div data-i="142" class="callout red">
     <b>가격의 심리적 장벽:</b> 주변 AYCE가 Rp 99,000이라 ‘2인 15만’이 비싸게 느껴질 수 있습니다. 그래서 세트는 <b>“2인 Rp 149,000, 1인당 7.4만”</b>으로 표기하고, 메뉴판 첫 칸에 세트를 배치합니다. 단품은 비교 기준을 만들기 위해 남겨둡니다.
   </div>
 </section>
@@ -402,10 +415,10 @@ hr.sep{border:0;border-top:1px dashed var(--line);margin:24px 0}
 <!-- 6 패키징 -->
 <section id="s6">
   <p class="sec-no">06 · PACKAGING</p>
-  <h2>패키징 · 굿즈</h2>
+  <h2 data-i="143">패키징 · 굿즈</h2>
   <div class="grid g2">
     <div class="card">
-      <svg viewBox="0 0 260 180" role="img" aria-label="테이크아웃 박스">
+      <svg data-i-aria-label="a3" viewBox="0 0 260 180" role="img" aria-label="테이크아웃 박스">
         <polygon points="40,60 130,30 220,60 130,92" fill="#f2ece0"/>
         <polygon points="40,60 130,92 130,150 40,118" fill="#e0322a"/>
         <polygon points="220,60 130,92 130,150 220,118" fill="#c02720"/>
@@ -413,11 +426,11 @@ hr.sep{border:0;border-top:1px dashed var(--line);margin:24px 0}
         <text x="152" y="130" font-family="Arial Black, sans-serif" font-size="13" fill="#faf6ec">CUMI</text>
         <text x="152" y="145" font-family="Arial Black, sans-serif" font-size="13" fill="#f5b93f">OPPA</text>
         <text x="46" y="100" font-family="Arial, sans-serif" font-size="5.5" fill="#f9d8d2" letter-spacing="1">NO PORK · NO LARD</text>
-        <text x="58" y="172" font-family="Arial, sans-serif" font-size="9" fill="#6d645d">Takeaway box · kraft + 1색 인쇄로 원가 절감</text>
+        <text data-i="144" x="58" y="172" font-family="Arial, sans-serif" font-size="9" fill="#6d645d">Takeaway box · kraft + 1색 인쇄로 원가 절감</text>
       </svg>
     </div>
     <div class="card">
-      <svg viewBox="0 0 260 180" role="img" aria-label="스티커 시트">
+      <svg data-i-aria-label="a4" viewBox="0 0 260 180" role="img" aria-label="스티커 시트">
         <rect x="20" y="20" width="220" height="140" rx="12" fill="#faf6ec" stroke="#e6ddd1"/>
         <circle cx="66" cy="62" r="26" fill="#e0322a"/><text x="66" y="58" text-anchor="middle" font-family="Arial" font-size="7" fill="#fff">NO PORK</text><text x="66" y="68" text-anchor="middle" font-family="Arial" font-size="7" fill="#fff">NO LARD</text>
         <circle cx="140" cy="62" r="26" fill="#2e6b4c"/><text x="140" y="59" text-anchor="middle" font-family="Arial" font-size="7" fill="#fff">HALAL</text><text x="140" y="69" text-anchor="middle" font-family="Arial" font-size="7" fill="#fff">FRIENDLY</text>
@@ -429,12 +442,12 @@ hr.sep{border:0;border-top:1px dashed var(--line);margin:24px 0}
     </div>
   </div>
   <ul class="small">
-    <li><b>테이크아웃 박스</b>: 크라프트 + 1색(레드) 인쇄. 전면 3분의 2는 비워 사진이 예뻐야 합니다.</li>
-    <li><b>컵</b>: 16oz 투명컵 + 원형 스티커. 음료보다 ‘사진 소품’ 역할이 큽니다.</li>
-    <li><b>스티커</b>: NO PORK · NO LARD · HALAL-FRIENDLY · Level 표기. 고객이 노트북에 붙이는 것이 목표.</li>
-    <li><b>봉투</b>: 무지 크라프트 + 레드 스탬프. 원가 최소화, 사진은 스티커로 해결.</li>
+    <li data-i="145"><b>테이크아웃 박스</b>: 크라프트 + 1색(레드) 인쇄. 전면 3분의 2는 비워 사진이 예뻐야 합니다.</li>
+    <li data-i="146"><b>컵</b>: 16oz 투명컵 + 원형 스티커. 음료보다 ‘사진 소품’ 역할이 큽니다.</li>
+    <li data-i="147"><b>스티커</b>: NO PORK · NO LARD · HALAL-FRIENDLY · Level 표기. 고객이 노트북에 붙이는 것이 목표.</li>
+    <li data-i="148"><b>봉투</b>: 무지 크라프트 + 레드 스탬프. 원가 최소화, 사진은 스티커로 해결.</li>
   </ul>
-  <p class="tiny">인도네시아는 테이크아웃·배달 비중이 높습니다. 박스는 <b>전자레인지 사용 가능 PP 소재</b>를 권장하고, 김 빠짐 구멍을 넣어 눅눅함을 줄입니다.</p>
+  <p data-i="149" class="tiny">인도네시아는 테이크아웃·배달 비중이 높습니다. 박스는 <b>전자레인지 사용 가능 PP 소재</b>를 권장하고, 김 빠짐 구멍을 넣어 눅눅함을 줄입니다.</p>
 </section>
 
 <hr class="sep">
@@ -442,48 +455,48 @@ hr.sep{border:0;border-top:1px dashed var(--line);margin:24px 0}
 <!-- 7 부스 -->
 <section id="s7">
   <p class="sec-no">07 · POP-UP BOOTH</p>
-  <h2>팝업 부스 컨셉 — 18㎡ 키오스크</h2>
+  <h2 data-i="150">팝업 부스 컨셉 — 18㎡ 키오스크</h2>
   <div class="card">
-    <svg viewBox="0 0 640 340" role="img" aria-label="부스 평면도">
+    <svg data-i-aria-label="a5" viewBox="0 0 640 340" role="img" aria-label="부스 평면도">
       <rect x="40" y="40" width="560" height="230" rx="6" fill="#faf6ec" stroke="#17150f" stroke-width="2"/>
       <rect x="40" y="40" width="560" height="46" fill="#17150f"/>
       <text x="320" y="70" text-anchor="middle" font-family="Arial Black" font-size="17" fill="#faf6ec">CUMI OPPA</text>
       <text x="320" y="82" text-anchor="middle" font-family="Arial" font-size="6.5" fill="#9a8f82" letter-spacing="2">GURITA MINI · BUMBU KOREA · NO PORK</text>
       <rect x="60" y="100" width="300" height="34" rx="4" fill="#e0322a"/>
       <text x="210" y="122" text-anchor="middle" font-family="Arial" font-size="10" fill="#fff">ORDER &amp; PICK-UP COUNTER</text>
-      <rect x="60" y="140" width="120" height="70" rx="4" fill="#2a2620"/><text x="120" y="178" text-anchor="middle" font-family="Arial" font-size="9" fill="#f5b93f">철판 3구</text>
-      <rect x="188" y="140" width="80" height="70" rx="4" fill="#3a342b"/><text x="228" y="178" text-anchor="middle" font-family="Arial" font-size="9" fill="#faf6ec">냉장·냉동</text>
-      <rect x="276" y="140" width="84" height="70" rx="4" fill="#3a342b"/><text x="318" y="178" text-anchor="middle" font-family="Arial" font-size="9" fill="#faf6ec">패스·포장</text>
+      <rect x="60" y="140" width="120" height="70" rx="4" fill="#2a2620"/><text data-i="151" x="120" y="178" text-anchor="middle" font-family="Arial" font-size="9" fill="#f5b93f">철판 3구</text>
+      <rect x="188" y="140" width="80" height="70" rx="4" fill="#3a342b"/><text data-i="152" x="228" y="178" text-anchor="middle" font-family="Arial" font-size="9" fill="#faf6ec">냉장·냉동</text>
+      <rect x="276" y="140" width="84" height="70" rx="4" fill="#3a342b"/><text data-i="153" x="318" y="178" text-anchor="middle" font-family="Arial" font-size="9" fill="#faf6ec">패스·포장</text>
       <rect x="380" y="100" width="200" height="110" rx="6" fill="#f2ece0" stroke="#c9bbab" stroke-dasharray="5 4"/>
-      <text x="480" y="140" text-anchor="middle" font-family="Arial" font-size="10" fill="#6d645d">포토 월 / 셀프 스팟</text>
-      <text x="480" y="158" text-anchor="middle" font-family="Arial" font-size="8" fill="#9a8f82">'Level 3 Berani?' 네온</text>
+      <text data-i="154" x="480" y="140" text-anchor="middle" font-family="Arial" font-size="10" fill="#6d645d">포토 월 / 셀프 스팟</text>
+      <text data-i="155" x="480" y="158" text-anchor="middle" font-family="Arial" font-size="8" fill="#9a8f82">'Level 3 Berani?' 네온</text>
       <rect x="380" y="220" width="200" height="34" rx="4" fill="#f5b93f"/><text x="480" y="242" text-anchor="middle" font-family="Arial" font-size="9" fill="#17150f">HALAL · BAHAN TERBUKA</text>
-      <rect x="60" y="220" width="300" height="34" rx="4" fill="#2e6b4c"/><text x="210" y="242" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">대기·줄 서는 라인 (바닥 스티커)</text>
-      <g font-family="Arial" font-size="8" fill="#6d645d"><text x="40" y="292">6.0m × 3.0m = 18㎡ · 오픈 키친(유리 파티션) · 좌측 카운터 동선으로 줄과 픽업 분리</text></g>
+      <rect x="60" y="220" width="300" height="34" rx="4" fill="#2e6b4c"/><text data-i="156" x="210" y="242" text-anchor="middle" font-family="Arial" font-size="9" fill="#fff">대기·줄 서는 라인 (바닥 스티커)</text>
+      <g font-family="Arial" font-size="8" fill="#6d645d"><text data-i="157" x="40" y="292">6.0m × 3.0m = 18㎡ · 오픈 키친(유리 파티션) · 좌측 카운터 동선으로 줄과 픽업 분리</text></g>
     </svg>
   </div>
   <div class="grid g2">
     <div class="card">
-      <h4 style="margin-top:0">설계 원칙</h4>
+      <h4 data-i="158" style="margin-top:0">설계 원칙</h4>
       <ul class="small" style="margin:0">
-        <li><b>불을 보여준다</b>: 철판과 불꽃을 유리 너머로. 냄새·소리가 가장 강한 광고.</li>
-        <li><b>줄과 픽업을 분리</b>: 18㎡에서 가장 흔한 실패가 동선 엉킴.</li>
-        <li><b>인증을 벽에</b>: 원료 목록·인증서를 액자로. 질문을 줄이고 신뢰를 만든다.</li>
-        <li><b>포토 스팟 1개</b>: 네온 문구 + 레드 벽. SNS 노출이 마케팅비를 절감.</li>
+        <li data-i="159"><b>불을 보여준다</b>: 철판과 불꽃을 유리 너머로. 냄새·소리가 가장 강한 광고.</li>
+        <li data-i="160"><b>줄과 픽업을 분리</b>: 18㎡에서 가장 흔한 실패가 동선 엉킴.</li>
+        <li data-i="161"><b>인증을 벽에</b>: 원료 목록·인증서를 액자로. 질문을 줄이고 신뢰를 만든다.</li>
+        <li data-i="162"><b>포토 스팟 1개</b>: 네온 문구 + 레드 벽. SNS 노출이 마케팅비를 절감.</li>
       </ul>
     </div>
     <div class="card">
-      <h4 style="margin-top:0">자재·시공 메모</h4>
+      <h4 data-i="163" style="margin-top:0">자재·시공 메모</h4>
       <ul class="small" style="margin:0">
-        <li>모듈러 알루미늄 프레임 + 스킨 패널 (재사용 가능)</li>
-        <li>간판: 전면 라이트박스 또는 네온(몰 전기 승인 확인)</li>
-        <li>후드·그리스 필터: 몰 소방 기준 충족 필수</li>
-        <li>인덕션 우선(LPG 반입 금지 몰 다수), 전력 증설 승인</li>
-        <li>바닥: 논슬립 시트 + 대기선 스티커</li>
+        <li data-i="164">모듈러 알루미늄 프레임 + 스킨 패널 (재사용 가능)</li>
+        <li data-i="165">간판: 전면 라이트박스 또는 네온(몰 전기 승인 확인)</li>
+        <li data-i="166">후드·그리스 필터: 몰 소방 기준 충족 필수</li>
+        <li data-i="167">인덕션 우선(LPG 반입 금지 몰 다수), 전력 증설 승인</li>
+        <li data-i="168">바닥: 논슬립 시트 + 대기선 스티커</li>
       </ul>
     </div>
   </div>
-  <p class="tiny">시공비 참고: 자카르타 팝업 전문 시공사 기준 9㎡ 모듈러 1차 제작 Rp 45–85M, 재사용 시 2차 이벤트 Rp 18–30M 수준이 공개 견적으로 제시됩니다. 18㎡ F&amp;B(후드·덕트 포함)는 Rp 120–210M으로 잡아야 합니다.</p>
+  <p data-i="169" class="tiny">시공비 참고: 자카르타 팝업 전문 시공사 기준 9㎡ 모듈러 1차 제작 Rp 45–85M, 재사용 시 2차 이벤트 Rp 18–30M 수준이 공개 견적으로 제시됩니다. 18㎡ F&amp;B(후드·덕트 포함)는 Rp 120–210M으로 잡아야 합니다.</p>
 </section>
 
 <hr class="sep">
@@ -491,36 +504,36 @@ hr.sep{border:0;border-top:1px dashed var(--line);margin:24px 0}
 <!-- 8 운영 -->
 <section id="s8">
   <p class="sec-no">08 · OPERATIONS</p>
-  <h2>매장 운영 가이드</h2>
-  <h3>8-1. 할랄 주장 규칙 (반드시 준수)</h3>
+  <h2 data-i="170">매장 운영 가이드</h2>
+  <h3 data-i="171">8-1. 할랄 주장 규칙 (반드시 준수)</h3>
   <div class="tblwrap">
   <table class="stack">
-    <thead><tr><th>상황</th><th>허용</th><th>금지</th></tr></thead>
+    <thead><tr><th data-i="172">상황</th><th data-i="173">허용</th><th data-i="174">금지</th></tr></thead>
     <tbody>
-      <tr><td data-label="상황">인증 취득 전</td><td data-label="허용">“No Pork · No Lard · Halal-Friendly”</td><td data-label="금지">“Halal”, “100% Halal”, 할랄 로고 모사</td></tr>
-      <tr><td data-label="상황">원료 안내</td><td data-label="허용">성분표·공급사 인증서 비치</td><td data-label="금지">구두로만 “할랄이에요”</td></tr>
-      <tr><td data-label="상황">조리</td><td data-label="허용">도구·철판 분리, 전용 집게</td><td data-label="금지">비할랄 제품과 도구 혼용</td></tr>
-      <tr><td data-label="상황">직원 교육</td><td data-label="허용">오리엔테이션 1시간 + 카드 지참</td><td data-label="금지">“잘 모르겠다”고 답하기</td></tr>
+      <tr><td data-i="175" data-label="상황">인증 취득 전</td><td data-label="허용">“No Pork · No Lard · Halal-Friendly”</td><td data-i="176" data-label="금지">“Halal”, “100% Halal”, 할랄 로고 모사</td></tr>
+      <tr><td data-i="177" data-label="상황">원료 안내</td><td data-i="178" data-label="허용">성분표·공급사 인증서 비치</td><td data-i="179" data-label="금지">구두로만 “할랄이에요”</td></tr>
+      <tr><td data-i="180" data-label="상황">조리</td><td data-i="181" data-label="허용">도구·철판 분리, 전용 집게</td><td data-i="182" data-label="금지">비할랄 제품과 도구 혼용</td></tr>
+      <tr><td data-i="183" data-label="상황">직원 교육</td><td data-i="184" data-label="허용">오리엔테이션 1시간 + 카드 지참</td><td data-i="185" data-label="금지">“잘 모르겠다”고 답하기</td></tr>
     </tbody>
   </table>
   </div>
 
-  <h3>8-2. 서비스 스크립트 (인니어)</h3>
+  <h3 data-i="186">8-2. 서비스 스크립트 (인니어)</h3>
   <div class="card">
-    <p class="small" style="margin:0 0 8px"><b>인사</b> — “Selamat datang di Cumi Oppa! Mau level 1, 2, atau 3?”</p>
-    <p class="small" style="margin:0 0 8px"><b>할랄 질문</b> — “Tidak ada babi dan tidak ada lard. Ini daftar bahannya, dan sertifikat sausnya ada di dinding.”</p>
-    <p class="small" style="margin:0 0 8px"><b>수량 안내</b> — “Satu porsi untuk satu orang, sudah termasuk nasi. Kalau berdua, ambil set berdua lebih hemat.”</p>
-    <p class="small" style="margin:0 0 8px"><b>매운맛 완화</b> — “Kalau terlalu pedas, kami bisa tambah keju atau nasi, gratis.”</p>
-    <p class="small" style="margin:0"><b>마무리</b> — “Mau kami bikin nasi goreng di sisa bumbunya? Ini yang paling enak.”</p>
+    <p data-i="187" class="small" style="margin:0 0 8px"><b>인사</b> — “Selamat datang di Cumi Oppa! Mau level 1, 2, atau 3?”</p>
+    <p data-i="188" class="small" style="margin:0 0 8px"><b>할랄 질문</b> — “Tidak ada babi dan tidak ada lard. Ini daftar bahannya, dan sertifikat sausnya ada di dinding.”</p>
+    <p data-i="189" class="small" style="margin:0 0 8px"><b>수량 안내</b> — “Satu porsi untuk satu orang, sudah termasuk nasi. Kalau berdua, ambil set berdua lebih hemat.”</p>
+    <p data-i="190" class="small" style="margin:0 0 8px"><b>매운맛 완화</b> — “Kalau terlalu pedas, kami bisa tambah keju atau nasi, gratis.”</p>
+    <p data-i="191" class="small" style="margin:0"><b>마무리</b> — “Mau kami bikin nasi goreng di sisa bumbunya? Ini yang paling enak.”</p>
   </div>
 
-  <h3>8-3. 품질 기준 5개</h3>
+  <h3 data-i="192">8-3. 품질 기준 5개</h3>
   <ol class="small">
-    <li>주꾸미는 <b>탱글함 유지</b>: 해동 후 재냉동 금지, 해동 24시간 내 사용.</li>
-    <li>철판 온도 <b>180~200℃</b>: 낮으면 물이 나오고, 높으면 양념이 탄다.</li>
-    <li>양념은 <b>1인분 계량 컵</b>으로. 눈대중 금지(원가·맛 편차의 최대 원인).</li>
-    <li>볶음밥은 <b>주문 후</b>: 미리 볶아두면 향이 죽는다.</li>
-    <li>매장 오픈 전 <b>인증서·성분표</b> 상태 확인(체크리스트 서명).</li>
+    <li data-i="193">주꾸미는 <b>탱글함 유지</b>: 해동 후 재냉동 금지, 해동 24시간 내 사용.</li>
+    <li data-i="194">철판 온도 <b>180~200℃</b>: 낮으면 물이 나오고, 높으면 양념이 탄다.</li>
+    <li data-i="195">양념은 <b>1인분 계량 컵</b>으로. 눈대중 금지(원가·맛 편차의 최대 원인).</li>
+    <li data-i="196">볶음밥은 <b>주문 후</b>: 미리 볶아두면 향이 죽는다.</li>
+    <li data-i="197">매장 오픈 전 <b>인증서·성분표</b> 상태 확인(체크리스트 서명).</li>
   </ol>
 </section>
 
@@ -529,32 +542,101 @@ hr.sep{border:0;border-top:1px dashed var(--line);margin:24px 0}
 <!-- 9 확장 -->
 <section id="s9">
   <p class="sec-no">09 · EXPANSION</p>
-  <h2>브랜드 확장</h2>
+  <h2 data-i="198">브랜드 확장</h2>
   <div class="grid g3">
-    <div class="card" style="margin:0"><span class="tag r">1단계</span><h4 style="margin-top:6px">리테일 소스</h4><p class="small" style="margin:0">고추장 볶음 소스 200g 3종(순한·보통·매운). 현지 OEM + 할랄·BPOM. 팝업에서 굿즈처럼 판매해 브랜드를 집으로 가져간다.</p></div>
-    <div class="card" style="margin:0"><span class="tag y">2단계</span><h4 style="margin-top:6px">RMR 밀키트</h4><p class="small" style="margin:0">냉동 볶음밥·주꾸미 볶음. 인도네시아는 냉동식품 유통이 빠르게 성장. 마진은 낮지만 인지도 확산에 유리.</p></div>
-    <div class="card" style="margin:0"><span class="tag g">3단계</span><h4 style="margin-top:6px">프랜차이즈 패키지</h4><p class="small" style="margin:0">18㎡ 키오스크형 모델을 표준화해 2~3호점 및 마스터 프랜차이즈로. 핵심은 <b>소스·원물 공급망</b>을 본사가 쥐는 구조.</p></div>
+    <div class="card" style="margin:0"><span data-i="199" class="tag r">1단계</span><h4 data-i="200" style="margin-top:6px">리테일 소스</h4><p data-i="201" class="small" style="margin:0">고추장 볶음 소스 200g 3종(순한·보통·매운). 현지 OEM + 할랄·BPOM. 팝업에서 굿즈처럼 판매해 브랜드를 집으로 가져간다.</p></div>
+    <div class="card" style="margin:0"><span data-i="202" class="tag y">2단계</span><h4 data-i="203" style="margin-top:6px">RMR 밀키트</h4><p data-i="204" class="small" style="margin:0">냉동 볶음밥·주꾸미 볶음. 인도네시아는 냉동식품 유통이 빠르게 성장. 마진은 낮지만 인지도 확산에 유리.</p></div>
+    <div class="card" style="margin:0"><span data-i="205" class="tag g">3단계</span><h4 data-i="206" style="margin-top:6px">프랜차이즈 패키지</h4><p data-i="207" class="small" style="margin:0">18㎡ 키오스크형 모델을 표준화해 2~3호점 및 마스터 프랜차이즈로. 핵심은 <b>소스·원물 공급망</b>을 본사가 쥐는 구조.</p></div>
   </div>
 
   <div class="dark" style="margin-top:20px">
-    <h3>브랜드가 지켜야 할 한 문장</h3>
-    <p class="small" style="margin:0">“우리는 <b>돼지고기를 빼서</b> 더 많은 사람이 앉을 수 있게 만들었다. 그 대신 맵기와 불향은 절대 빼지 않았다.”<br><br>이 문장이 흔들리면 브랜드는 ‘할랄 한식’ 수많은 브랜드 중 하나가 됩니다. 제품·카피·디자인 모든 결정에서 이 문장을 기준으로 삼으십시오.</p>
+    <h3 data-i="208">브랜드가 지켜야 할 한 문장</h3>
+    <p data-i="209" class="small" style="margin:0">“우리는 <b>돼지고기를 빼서</b> 더 많은 사람이 앉을 수 있게 만들었다. 그 대신 맵기와 불향은 절대 빼지 않았다.”<br><br>이 문장이 흔들리면 브랜드는 ‘할랄 한식’ 수많은 브랜드 중 하나가 됩니다. 제품·카피·디자인 모든 결정에서 이 문장을 기준으로 삼으십시오.</p>
   </div>
 </section>
 
 <section>
   <p class="sec-no">10 · NOTE</p>
-  <h2>제작 메모</h2>
+  <h2 data-i="210">제작 메모</h2>
   <div class="card">
     <ul class="small" style="margin:0">
-      <li>이 문서의 로고·패키징·평면도는 <b>SVG 시안</b>입니다. 실제 인쇄·시공 전에는 ①상표 검색(DGIP) ②인니어 카피 감수 ③몰 도면 기준 실측이 필요합니다.</li>
-      <li>웹폰트는 외부 링크 없이 시스템 폰트로 구현했습니다. 실제 제작 시 Archivo Black / Plus Jakarta Sans / Pretendard를 적용하면 인상이 크게 달라집니다.</li>
-      <li>가격·원가는 2026년 12월 시세 기반 <b>추정치</b>이며, 파일럿 2주차 실측으로 대체해야 합니다.</li>
-      <li>브랜드명·슬로건은 상표 검색 전 가안입니다. 1순위 CUMI OPPA, 대안 GURITA OPPA / TENTAKEL.</li>
+      <li data-i="211">이 문서의 로고·패키징·평면도는 <b>SVG 시안</b>입니다. 실제 인쇄·시공 전에는 ①상표 검색(DGIP) ②인니어 카피 감수 ③몰 도면 기준 실측이 필요합니다.</li>
+      <li data-i="212">웹폰트는 외부 링크 없이 시스템 폰트로 구현했습니다. 실제 제작 시 Archivo Black / Plus Jakarta Sans / Pretendard를 적용하면 인상이 크게 달라집니다.</li>
+      <li data-i="213">가격·원가는 2026년 12월 시세 기반 <b>추정치</b>이며, 파일럿 2주차 실측으로 대체해야 합니다.</li>
+      <li data-i="214">브랜드명·슬로건은 상표 검색 전 가안입니다. 1순위 CUMI OPPA, 대안 GURITA OPPA / TENTAKEL.</li>
     </ul>
   </div>
 </section>
 
 </main>
+
+<script id="cumi-i18n" type="application/json">{"id":{"1":"Brand Concept Book CUMI OPPA | Merek Jjukkumi Indonesia","2":"Strategi","3":"Cerita","4":"Bahasa","5":"Visual","6":"Menu","7":"Kemasan","8":"Booth","9":"Operasional","10":"Ekspansi","11":"Menyesuaikan jjukkumi aroma bakar Korea dengan malam Jakarta.<br>Tanpa babi, tanpa alkohol, tetap pedas dan lezat.","12":"Definisi merek dalam satu kalimat","13":"“Rasa bakaran pedas dari gang Korea,<br>dinikmati tanpa khawatir soal halal.”","14":"CUMI OPPA adalah merek casual dining yang merancang ulang kombinasi khas Korea — <b>seafood pedas + daging + nasi</b> — agar pelanggan Muslim Indonesia dapat memesannya dengan tenang. Intinya adalah menerjemahkan bahan yang belum dikenal, jjukkumi (gurita mini), lewat kata yang akrab ‘cumi’ dan kode K-culture ‘oppa’, sehingga orang penasaran tanpa perlu dijelaskan panjang.","15":"Target","16":"<b>Primer</b> Pengunjung mal Jakarta dan Bandung usia 18–34. Akrab dengan drama dan K-pop, menyukai makanan pedas (68% Gen Z)","17":"<b>Sekunder</b> Kelompok kecil 2–4 orang, teman atau pasangan (ukuran yang cocok untuk menu berbagi)","18":"<b>Tersier</b> Makan keluarga dan makan siang kantor (masuk lewat menu tidak pedas dan menu nasi)","19":"Posisi","20":"Harga: <b>Rp 70.000–90.000</b> per orang (sedikit di bawah AYCE Rp 99.000)","21":"Pengalaman: bukan ‘tanpa batas’ seperti AYCE, melainkan <b>‘aroma bakar, visual, dan sertifikasi’</b>","22":"Kepercayaan: No Pork · No Lard <b>dibuktikan di gerai</b>","23":"Kanal: pop-up mal → gerai permanen → aplikasi pesan-antar dan saus ritel","24":"Mengapa nama ini","25":"Unsur","26":"Makna","27":"Alasan strategis","28":"‘Cumi’ dalam bahasa Indonesia. Kata paling akrab untuk ‘seafood pedas’ dalam keseharian","29":"Alih-alih menjelaskan ‘jjukkumi’, kami menumpang pada kategori yang sudah terjual (sambal cumi, cumi goreng)","30":"Kata Korea ‘oppa’. Sapaan yang sudah populer lewat K-content","31":"Menyampaikan jati diri Korea dalam satu kata. Mudah diucapkan, diingat, dan dijadikan tagar","32":"Gabungan","33":"Nuansa hangat ‘masakan pedas yang disiapkan seorang oppa’","34":"Memberi ‘karakter’ yang enak diunggah Gen Z ke media sosial","35":"<b>Risiko bahasa yang wajib diperhatikan:</b> dalam bahasa Indonesia <b>cumi = cumi-cumi</b>, sedangkan <b>gurita = octopus</b>. Produk kami adalah gurita mini, tetapi namanya memakai cumi. Karena itu ①deskripsi menu wajib menyertakan <b>“Gurita mini (baby octopus)”</b> ②pajang bahan asli atau foto besar di gerai ③cegah kekecewaan pelanggan yang mengharapkan cincin cumi. Satu baris ini adalah pengaman kepercayaan merek.","36":"Nama alternatif (dapat diganti sesuai hasil penelusuran merek)","37":"Pilihan 1","38":"Daya jelas, mudah diingat, dan paling kuat di media sosial. Risiko kesan ‘oppa’ yang terlalu tua diimbangi lewat tone.","39":"Pilihan 2","40":"Tepat pada bahan bakunya. Namun ‘gurita’ kurang populer sebagai kata jualan.","41":"Pilihan 3","42":"Terasa seperti merek desain. Identitas Korea melemah.","43":"※ Merek di Indonesia didaftarkan ke DGIP (Direktorat Jenderal Kekayaan Intelektual). Sebelum pilot, telusuri tiga kandidat dan daftarkan satu lebih dulu. Bila ada merek serupa, segera beralih ke pilihan 2.","44":"Cerita merek","45":"“Di depan api, orang menjadi jujur.”","46":"Restoran jjukkumi di gang Dongdaemun, Seoul, selalu ramai. Aroma bumbu yang terbakar di arang, gurita kecil yang meletup di atas hot plate, dan orang-orang yang mengeruk nasi goreng hingga kerak di dasar wajan. Aturan gang itu hanya satu. <b>Cepat, panas, ramai-ramai.</b>","47":"CUMI OPPA membawa aturan itu ke Jakarta. Hanya satu yang kami ubah. Kami tidak memakai daging babi. Sebagai gantinya beef short plate, paha ayam, dan keju. Alkohol pada bumbu kami hilangkan, dan kepedasan kami bangun dari gochujang bersertifikat. Kami tidak menawar rasa; kami mengubahnya agar <b>lebih banyak orang bisa duduk di meja yang sama</b>.","48":"Karena itu restoran kami selalu dimulai dengan kalimat ini. “<b>Pedas-nya nendang, halalnya tenang.</b>” Pedasnya pasti, khawatirnya tidak ada.","49":"Nilai inti 1","50":"<b>Berani</b> — jujur soal pedas. Tiga level, tidak disembunyikan.","51":"Nilai inti 2","52":"<b>Tenang</b> — bahan dan sertifikat dipajang di gerai. Terlihat sebelum ditanya.","53":"Nilai inti 3","54":"<b>Bersama</b> — lebih baik berdua daripada sendiri. Satu hot plate untuk berbagi menjadi pusat meja.","55":"Slogan dan gaya bahasa","56":"“Pedasnya pasti, halalnya tenang.” Dalam bahasa Indonesia rimanya mengalir alami (nendang–tenang), dan dua kata itu sudah menyampaikan produk sekaligus kepercayaan.","57":"Sub-kopi","58":"<b>Inggris</b> — Korean fire. Halal heart.","59":"<b>Indonesia</b> — Gurita mini, bumbu Korea, tanpa babi.","60":"<b>Khusus pembukaan</b> — Cuma di sini, cuma sekarang.","61":"<b>Pemicu tantangan</b> — Level 3? Berani?","62":"Tagar","63":"Tone of voice","64":"Situasi","65":"Katakan begini","66":"Jangan katakan begini","67":"Panduan pedas","68":"“Yang pedas pasti paling enak”","69":"Pertanyaan halal","70":"“Halal kok.” (klaim tanpa dasar)","71":"Ajakan pesan","72":"“Pesan yang banyak ya”","73":"Singkat, emoji maksimal dua, satu foto dengan satu kalimat","74":"Terlalu banyak penjelasan, terasa hasil terjemahan","75":"Bahasa Indonesia terasa alami dengan kata sehari-hari seperti <b>‘-nya’, ‘sudah’, ‘banget’</b>. Kalimat hasil penerjemah langsung terlihat, jadi masukkan honor satu copywriter penutur asli (Rp 3–5 juta untuk skala pop-up) ke anggaran.","76":"Identitas visual","77":"4-1. Simbol — api dari kaki gurita","78":"● Delapan kaki = gurita (bahan baku)","79":"● Lengkung ke atas = api (panggangan langsung)","80":"● Garis kuning = panasnya hot plate","81":"● Bentuk sederhana = tetap terbaca di ukuran kecil","82":"Cocok untuk papan nama, kemasan, dan stiker","83":"Aturan pemakaian logo","84":"Ukuran minimum: cetak 18 mm / digital 96 px (lebar)","85":"Ruang aman: sisakan minimal 50% dari tinggi simbol","86":"Bentuk dasar: latar gelap + simbol merah / latar terang + wordmark gelap","87":"Dilarang: memiringkan, memberi bayangan, gradasi, memisahkan simbol","88":"Grafis pendukung","89":"<b>Grid hot plate</b>: pola garis 45°, hanya di sudut latar","90":"<b>Stempel</b>: cap bulat “NO PORK · NO LARD” di bagian atas kemasan","91":"<b>Nomor</b>: Level 1·2·3 dengan angka besar","92":"<b>Foto cut-out</b>: close-up hot plate + uap yang ditonjolkan","93":"4-2. Warna","94":"<b>Gochujang Red</b><code>#E0322A</code><br>Warna utama · logo, harga, CTA","95":"<b>Charcoal</b><code>#17150F</code><br>Latar dan tipografi · 30%","96":"<b>Rice White</b><code>#FAF6EC</code><br>Ruang kosong · dasar gerai","97":"<b>Perilla Green</b><code>#2E6B4C</code><br>Lencana halal dan kepercayaan","98":"<b>Butter Flame</b><code>#F5B93F</code><br>Aksen · api dan Level 3","99":"<b>Sambal Coral</b><code>#FF6B4A</code><br>Khusus media sosial · penekanan grafis","100":"Komposisi: Red 40 : Charcoal 30 : Rice 20 : Green/Butter 10. Hijau <b>hanya untuk “halal dan aman”</b> agar makna terbaca dari warna. Supaya merah tidak melelahkan, bidang luas selalu diberi jeda Rice White.","101":"4-3. Tipografi","102":"DISPLAY / Inggris dan Indonesia","103":"Sans-serif tebal dan bersudut. Khusus papan nama, harga, dan slogan. (alternatif: Arial Black, Impact)","104":"BODY / Inggris dan Indonesia","105":"Huruf buatan Indonesia yang dipesan Pemerintah Kota Jakarta. Cocok untuk nuansa lokal sekaligus urban. (alternatif: system-ui)","106":"KOREAN / Hangul","107":"Untuk teks Korea pendamping. Dipakai kecil hanya di bagian bawah menu sebagai sinyal ‘Korea asli’.","108":"Peran","109":"Ukuran (ponsel/desktop)","110":"Ketebalan","111":"Pemakaian","112":"Papan nama, slogan, angka poster","113":"Nama menu, judul bagian","114":"Subjudul","115":"Deskripsi, daftar bahan","116":"Pemberitahuan halal, asal bahan","117":"Susunan menu andalan","118":"Ada tiga prinsip. ①<b>Protein bisa dipilih</b> ②<b>Kepedasan tiga level secara jujur</b> ③<b>Selesai dengan nasi goreng sebagai set</b>. Jumlah menu dijaga maksimal 6. Di pop-up, menu yang terlalu banyak meruntuhkan sekaligus biaya, pelatihan, dan waktu tunggu.","119":"Beef short plate + gurita mini. Menu dasar sekaligus andalan kami.<br><span class=\"tiny\">Gurita mini &amp; beef short plate, bumbu gochujang.</span>","120":"Paha ayam + gurita mini. Menu massal paling aman dari sisi biaya dan halal.<br><span class=\"tiny\">Gurita mini &amp; paha ayam fillet.</span>","121":"Air terjun mozzarella. Satu piring yang paling laris di foto dan video.<br><span class=\"tiny\">Mozzarella melimpah, level 1 direkomendasikan.</span>","122":"Sosis sapi halal. Menu masuk untuk anak dan keluarga.<br><span class=\"tiny\">Sosis sapi halal, cocok untuk anak.</span>","123":"Daftar menu lengkap (harga jual dan biaya)","124":"Menu","125":"Harga jual","126":"Biaya (estimasi)","127":"Rasio biaya","128":"Isi","129":"Gurita 150g · beef short plate 80g · bumbu · tteok · sayur · nasi","130":"Gurita 150g · paha ayam 100g","131":"CUMI SAPI + mozzarella 60g","132":"Gurita 150g · sosis sapi 80g","133":"Hanya gurita 180g (penggemar seafood)","134":"CUMI BIBIMBAP (makan siang)","135":"Satu mangkuk per orang, untuk perputaran makan siang","136":"SET BERDUA (2 orang)","137":"2 porsi + 2 nasi + corn cheese + 2 minuman","138":"Pendamping","139":"Nasi, nasi goreng, tteokbokki, corn cheese","140":"Biaya adalah <b>estimasi</b> berdasarkan gurita kecil lokal Rp 48.000/kg (setelah dibersihkan), beef short plate Rp 120.000/kg, paha ayam Rp 42.000/kg, mozzarella Rp 110.000/kg. Ganti dengan biaya aktual pada minggu ke-2 pilot.","141":"<b>Rancangan tiga level pedas</b><br> <b>Level 1 “Santai”</b> gochujang 50% + kecap · anak, keluarga, pelanggan halal baru<br> <b>Level 2 “Nendang”</b> standar · porsi cabai Cheongyang lebih banyak<br> <b>Level 3 “Berani?”</b> cabai Vietnam dan Cheongyang tambahan · konten tantangan media sosial<br> Di semua level, <b>corn cheese atau santan</b> diberikan gratis sebagai pendamping agar pelanggan tidak berhenti.","142":"<b>Hambatan psikologis harga:</b> dengan AYCE di sekitar Rp 99.000, ‘Rp 150 ribu untuk dua orang’ bisa terasa mahal. Karena itu set ditulis <b>“2 orang Rp 149.000, Rp 74 ribu per orang”</b> dan diletakkan di kolom pertama menu. Menu satuan tetap ada untuk membentuk pembanding harga.","143":"Kemasan dan merchandise","144":"Kotak takeaway · kraft + cetak satu warna untuk menekan biaya","145":"<b>Kotak takeaway</b>: kraft + cetak satu warna (merah). Dua pertiga bagian depan dibiarkan kosong agar fotonya bagus.","146":"<b>Gelas</b>: gelas bening 16oz + stiker bulat. Perannya lebih sebagai properti foto daripada wadah minuman.","147":"<b>Stiker</b>: NO PORK · NO LARD · HALAL-FRIENDLY · penanda level. Targetnya ditempel pelanggan di laptop.","148":"<b>Kantong</b>: kraft polos + stempel merah. Biaya minimum, daya tarik foto diambil alih stiker.","149":"Di Indonesia porsi takeaway dan pengiriman besar. Untuk kotak, kami sarankan <b>bahan PP yang aman untuk microwave</b> dengan lubang uap agar tidak lembap.","150":"Konsep booth pop-up — kios 18㎡","151":"3 hot plate","152":"Kulkas dan freezer","153":"Pass dan pengemasan","154":"Photo wall / spot swafoto","155":"Neon 'Level 3 Berani?'","156":"Garis antre (stiker lantai)","157":"6,0 m × 3,0 m = 18㎡ · open kitchen (partisi kaca) · alur counter di kiri memisahkan antrean dan pengambilan","158":"Prinsip desain","159":"<b>Tunjukkan apinya</b>: hot plate dan api di balik kaca. Aroma dan suara adalah iklan terkuat.","160":"<b>Pisahkan antrean dan pengambilan</b>: kegagalan paling umum di 18㎡ adalah alur yang bertabrakan.","161":"<b>Sertifikat di dinding</b>: daftar bahan dan sertifikat dalam bingkai. Mengurangi pertanyaan, membangun kepercayaan.","162":"<b>Satu spot foto</b>: tulisan neon + dinding merah. Eksposur media sosial menghemat biaya pemasaran.","163":"Catatan material dan konstruksi","164":"Rangka aluminium modular + panel skin (dapat dipakai ulang)","165":"Papan nama: lightbox depan atau neon (pastikan izin listrik mal)","166":"Hood dan filter lemak: wajib memenuhi standar pemadam kebakaran mal","167":"Utamakan induksi (banyak mal melarang LPG), izin penambahan daya","168":"Lantai: sheet anti-slip + stiker garis antre","169":"Referensi biaya konstruksi: menurut kontraktor pop-up Jakarta, booth modular 9㎡ produksi pertama Rp 45–85 juta, dan Rp 18–30 juta untuk pemakaian ulang. Untuk F&amp;B 18㎡ (termasuk hood dan duct) siapkan Rp 120–210 juta.","170":"Panduan operasional gerai","171":"8-1. Aturan klaim halal (wajib dipatuhi)","172":"Situasi","173":"Diperbolehkan","174":"Dilarang","175":"Sebelum sertifikat terbit","176":"“Halal”, “100% Halal”, meniru logo halal","177":"Informasi bahan","178":"Daftar komposisi dan sertifikat pemasok dipajang","179":"Menyatakan “ini halal” hanya secara lisan","180":"Memasak","181":"Alat dan hot plate terpisah, penjepit khusus","182":"Mencampur produk dan alat non-halal","183":"Pelatihan staf","184":"Orientasi 1 jam + membawa kartu panduan","185":"Menjawab “tidak tahu”","186":"8-2. Skrip layanan (bahasa Indonesia)","187":"<b>Salam</b> — “Selamat datang di Cumi Oppa! Mau level 1, 2, atau 3?”","188":"<b>Pertanyaan halal</b> — “Tidak ada babi dan tidak ada lard. Ini daftar bahannya, dan sertifikat sausnya ada di dinding.”","189":"<b>Panduan porsi</b> — “Satu porsi untuk satu orang, sudah termasuk nasi. Kalau berdua, ambil set berdua lebih hemat.”","190":"<b>Mengurangi pedas</b> — “Kalau terlalu pedas, kami bisa tambah keju atau nasi, gratis.”","191":"<b>Penutup</b> — “Mau kami bikin nasi goreng di sisa bumbunya? Ini yang paling enak.”","192":"8-3. Lima standar kualitas","193":"Gurita harus <b>tetap kenyal</b>: jangan dibekukan ulang setelah dicairkan, pakai dalam 24 jam.","194":"Suhu hot plate <b>180–200℃</b>: terlalu rendah keluar air, terlalu tinggi bumbu gosong.","195":"Bumbu memakai <b>gelas ukur per porsi</b>. Dilarang mengira-ngira (penyebab terbesar variasi biaya dan rasa).","196":"Nasi goreng dibuat <b>setelah pesanan</b>: bila dimasak lebih dulu, aromanya hilang.","197":"Sebelum buka, periksa <b>sertifikat dan daftar bahan</b> (tanda tangan checklist).","198":"Ekspansi merek","199":"Tahap 1","200":"Saus ritel","201":"Saus tumis gochujang 200g dalam 3 varian (ringan, sedang, pedas). OEM lokal + halal dan BPOM. Dijual seperti merchandise di pop-up agar merek ikut pulang.","202":"Tahap 2","203":"Meal kit RMR","204":"Nasi goreng beku dan tumis gurita. Distribusi makanan beku di Indonesia tumbuh cepat. Marginnya rendah, tetapi baik untuk menyebarkan kesadaran merek.","205":"Tahap 3","206":"Paket waralaba","207":"Standarisasi model kios 18㎡ untuk gerai ke-2 dan ke-3 serta master franchise. Kuncinya adalah <b>rantai pasok saus dan bahan baku</b> yang dipegang pusat.","208":"Satu kalimat yang harus dijaga merek","209":"“Kami <b>menghilangkan daging babi</b> agar lebih banyak orang bisa duduk bersama. Sebaliknya, pedas dan aroma bakarnya tidak pernah kami hilangkan.”<br><br>Bila kalimat ini goyah, merek ini hanya akan menjadi satu dari banyak ‘masakan Korea halal’. Jadikan kalimat ini patokan dalam setiap keputusan produk, kopi, dan desain.","210":"Catatan produksi","211":"Logo, kemasan, dan denah dalam dokumen ini adalah <b>draf SVG</b>. Sebelum cetak dan konstruksi, perlu ①penelusuran merek (DGIP) ②penyuntingan kopi oleh penutur asli ③pengukuran aktual berdasarkan gambar mal.","212":"Web font diimplementasikan dengan font sistem tanpa tautan eksternal. Pada produksi sebenarnya, penerapan Archivo Black / Plus Jakarta Sans / Pretendard akan sangat mengubah kesan.","213":"Harga dan biaya adalah <b>estimasi</b> berdasarkan harga pasar Desember 2026, dan harus diganti dengan pengukuran aktual pada minggu ke-2 pilot.","214":"Nama merek dan slogan masih draf sebelum penelusuran merek. Pilihan 1 CUMI OPPA, alternatif GURITA OPPA / TENTAKEL.","a1":"Logo CUMI OPPA","a2":"Konstruksi simbol","a3":"Kotak takeaway","a4":"Lembar stiker","a5":"Denah booth"},"en":{"1":"CUMI OPPA Brand Concept Book | Indonesian jjukkumi brand","2":"Strategy","3":"Story","4":"Language","5":"Visual","6":"Menu","7":"Packaging","8":"Booth","9":"Operations","10":"Expansion","11":"Bringing Korea's flame-charred jjukkumi to a Jakarta night.<br>No pork, no alcohol, and still hot and delicious.","12":"The brand in one line","13":"“The blazing heat of a Korean alley,<br>with nothing to worry about halal.”","14":"CUMI OPPA is a casual dining brand that re-engineers the Korean combination of <b>spicy seafood + meat + rice</b> so Muslim customers in Indonesia can order it with confidence. The point is to translate an unfamiliar ingredient, jjukkumi (baby octopus), through the familiar word 'cumi' and the K-culture code 'oppa', so people are curious without needing an explanation.","15":"Target","16":"<b>Primary</b> Mall visitors aged 18–34 in Jakarta and Bandung. Comfortable with K-drama and K-pop, and fond of spicy food (68% of Gen Z)","17":"<b>Secondary</b> Small groups of 2–4 friends or couples (the unit that suits sharing menus)","18":"<b>Tertiary</b> Family meals and office lunches (entering through non-spicy and rice dishes)","19":"Positioning","20":"Price: <b>Rp 70,000–90,000</b> per person (slightly below the Rp 99,000 AYCE)","21":"Experience: not AYCE's 'unlimited' but <b>'flame aroma, visuals, certification'</b>","22":"Trust: No Pork · No Lard <b>proven in store</b>","23":"Channel: mall pop-up → permanent store → delivery apps and retail sauce","24":"Why this name","25":"Element","26":"Meaning","27":"Strategic reason","28":"Squid in Indonesian. The most familiar everyday word for 'spicy seafood'","29":"Instead of explaining 'jjukkumi', we ride a category that already sells (sambal cumi, cumi goreng)","30":"The Korean word 'oppa'. A form of address already popular through K-content","31":"Signals a Korean brand in one word. Easy to pronounce, remember and hashtag","32":"Together","33":"The warm nuance of 'spicy food an oppa made for you'","34":"Gives Gen Z a 'character' worth posting on social media","35":"<b>The language risk you must address:</b> in Indonesian <b>cumi means squid</b> and <b>gurita means octopus</b>. Our product is baby octopus, but the name uses cumi. So ①menu descriptions must always carry <b>“Gurita mini (baby octopus)”</b> ②display the real ingredient or a large photo in store ③prevent disappointment for customers expecting squid rings. This one line is the safeguard for brand trust.","36":"Alternative names (replaceable depending on the trademark search)","37":"First choice","38":"Best on clarity, memorability and social appeal. The 'aging' risk of 'oppa' is offset by tone.","39":"Second choice","40":"Accurate to the ingredient, but 'gurita' is a weaker selling word.","41":"Third choice","42":"Feels like a design brand. The Korean identity weakens.","43":"※ Indonesian trademarks are filed with DGIP (Directorate General of Intellectual Property). Before the pilot, search three candidates and file one first. If a similar mark exists, switch to the second choice immediately.","44":"Brand story","45":"“In front of a fire, people become honest.”","46":"The jjukkumi restaurants in the alleys of Dongdaemun, Seoul, are always loud. The smell of seasoning burning on charcoal, tiny octopus popping on the hot plate, and people scraping the fried rice down to the crusted bottom. That alley has one rule. <b>Fast, hot, together.</b>","47":"CUMI OPPA brought that rule to Jakarta. We changed one thing. We do not use pork. Instead we top it with beef short plate, chicken thigh and cheese. We strip the alcohol out of the seasoning and build the heat from certified gochujang. We did not compromise on taste; we changed it so that <b>more people can sit at the same table</b>.","48":"That is why our restaurant always opens with this line. “<b>Pedas-nya nendang, halalnya tenang.</b>” Certain heat, nothing to worry about.","49":"Core value 1","50":"<b>Berani</b> — honest about heat. Three levels, nothing hidden.","51":"Core value 2","52":"<b>Tenang</b> — ingredients and certificates are on the wall. Visible before you ask.","53":"Core value 3","54":"<b>Bersama</b> — better together than alone. One hot plate to share sits at the centre of the table.","55":"Slogan and tone of voice","56":"“Certain heat, easy halal.” In Indonesian the rhyme flows naturally (nendang–tenang), and two words already say both product and trust.","57":"Sub-copy","58":"<b>English</b> — Korean fire. Halal heart.","59":"<b>Indonesian</b> — Gurita mini, bumbu Korea, tanpa babi.","60":"<b>Opening only</b> — Cuma di sini, cuma sekarang. (Only here, only now)","61":"<b>Challenge hook</b> — Level 3? Berani?","62":"Hashtags","63":"Tone of voice","64":"Situation","65":"Say this","66":"Never say this","67":"Spice guidance","68":"“The spicy one is always the tastiest”","69":"Halal question","70":"“Halal kok.” (a claim with no basis)","71":"Order prompt","72":"“Order a lot”","73":"Short, at most two emoji, one photo with one sentence","74":"Over-explaining, translationese","75":"Indonesian sounds natural with everyday forms such as <b>'-nya', 'sudah', 'banget'</b>. Machine-translated sentences are obvious, so budget one native copywriter's review (Rp 3–5M at pop-up scale).","76":"Visual identity","77":"4-1. Symbol — a flame made of octopus legs","78":"● Eight legs = octopus (the ingredient)","79":"● The curve upward = flame (direct fire)","80":"● The yellow line = the heat of the griddle","81":"● Simple shapes = readable at small sizes","82":"Works on signage, packaging and stickers","83":"Logo usage rules","84":"Minimum size: 18 mm in print / 96 px wide on screen","85":"Clear space: at least 50% of the symbol height","86":"Base form: dark background + red symbol / light background + dark wordmark","87":"Never: rotate, add shadow or gradient, separate the symbol","88":"Supporting graphics","89":"<b>Griddle grid</b>: 45° line pattern, only at the corners of a layout","90":"<b>Stamp</b>: round “NO PORK · NO LARD” seal at the top of packaging","91":"<b>Numbers</b>: Level 1·2·3 set large","92":"<b>Cut-out photo</b>: griddle close-up with the steam pushed","93":"4-2. Colour","94":"<b>Gochujang Red</b><code>#E0322A</code><br>Primary · logo, price, CTA","95":"<b>Charcoal</b><code>#17150F</code><br>Background and type · 30%","96":"<b>Rice White</b><code>#FAF6EC</code><br>Negative space · store base","97":"<b>Perilla Green</b><code>#2E6B4C</code><br>Halal and trust badges","98":"<b>Butter Flame</b><code>#F5B93F</code><br>Accent · flame and Level 3","99":"<b>Sambal Coral</b><code>#FF6B4A</code><br>Social media only · graphic emphasis","100":"Mix: Red 40 : Charcoal 30 : Rice 20 : Green/Butter 10. Green is used <b>only for 'halal and safe'</b> so meaning is read from colour. To keep the red from tiring the eye, large areas always rest on Rice White.","101":"4-3. Typography","102":"DISPLAY / English and Indonesian","103":"Bold, angular sans. For signage, prices and slogans only. (fallback: Arial Black, Impact)","104":"BODY / English and Indonesian","105":"A typeface made in Indonesia, commissioned by the Jakarta city government. Fits both local feeling and urban character. (fallback: system-ui)","106":"KOREAN / Hangul","107":"For accompanying Korean. Used small, only at the foot of the menu, as a signal of 'real Korea'.","108":"Role","109":"Size (mobile / desktop)","110":"Weight","111":"Use","112":"Signage, slogan, poster numbers","113":"Menu names, section titles","114":"Subheads","115":"Descriptions, ingredient lists","116":"Halal notice, origin","117":"The signature menu structure","118":"Three principles. ①<b>Protein is a choice</b> ②<b>Heat stated honestly in three levels</b> ③<b>Finished with fried rice as a set</b>. The menu stays at six items or fewer. In a pop-up, too many items break cost, training and wait times at once.","119":"Beef short plate + baby octopus. Our default and our signature.<br><span class=\"tiny\">Gurita mini &amp; beef short plate, bumbu gochujang.</span>","120":"Chicken thigh + baby octopus. The safest volume menu on cost and halal.<br><span class=\"tiny\">Gurita mini &amp; paha ayam fillet.</span>","121":"A waterfall of mozzarella. The one plate that sells best in photos and video.<br><span class=\"tiny\">Mozzarella melimpah, level 1 direkomendasikan.</span>","122":"Halal beef sausage. The entry menu for children and families.<br><span class=\"tiny\">Sosis sapi halal, cocok untuk anak.</span>","123":"Full menu table (price and cost)","124":"Menu","125":"Price","126":"Cost (est.)","127":"Cost ratio","128":"Contents","129":"Octopus 150g · beef short plate 80g · sauce · rice cake · vegetables · rice","130":"Octopus 150g · chicken thigh 100g","131":"CUMI SAPI + mozzarella 60g","132":"Octopus 150g · beef sausage 80g","133":"Octopus only, 180g (for seafood lovers)","134":"CUMI BIBIMBAP (lunch)","135":"One bowl per person, for lunch turnover","136":"SET BERDUA (for two)","137":"2 portions + 2 rice + corn cheese + 2 drinks","138":"Sides","139":"Rice, fried rice, tteokbokki, corn cheese","140":"Costs are <b>estimates</b> based on local small octopus at Rp 48,000/kg (cleaned), beef short plate at Rp 120,000/kg, chicken thigh at Rp 42,000/kg and mozzarella at Rp 110,000/kg. Replace them with actual costs in week 2 of the pilot.","141":"<b>Three-level heat design</b><br> <b>Level 1 “Santai”</b> 50% gochujang + soy · children, families, new halal customers<br> <b>Level 2 “Nendang”</b> the default · a higher share of Cheongyang chilli<br> <b>Level 3 “Berani?”</b> added Vietnamese chilli and Cheongyang · social challenge content<br> At every level, <b>corn cheese or coconut milk</b> comes free as a side so people do not drop out.","142":"<b>The psychological price barrier:</b> with AYCE at Rp 99,000 nearby, 'Rp 150k for two' can feel expensive. So the set is written as <b>“Rp 149,000 for two, Rp 74k each”</b> and placed in the first column of the menu. À la carte stays to create a reference price.","143":"Packaging and merchandise","144":"Takeaway box · kraft + one-colour print to cut cost","145":"<b>Takeaway box</b>: kraft + one colour (red). Two thirds of the front is left empty so photos look good.","146":"<b>Cup</b>: 16oz clear cup + round sticker. More a photo prop than a drink vessel.","147":"<b>Stickers</b>: NO PORK · NO LARD · HALAL-FRIENDLY · level markers. The goal is for customers to stick them on a laptop.","148":"<b>Bag</b>: plain kraft + red stamp. Minimum cost, photo appeal handled by stickers.","149":"Takeaway and delivery take a large share in Indonesia. For boxes we recommend <b>microwave-safe PP</b> with a steam vent to reduce sogginess.","150":"Pop-up booth concept — an 18㎡ kiosk","151":"Three-burner griddle","152":"Fridge and freezer","153":"Pass and packing","154":"Photo wall / selfie spot","155":"'Level 3 Berani?' neon","156":"Queue line (floor stickers)","157":"6.0 m × 3.0 m = 18㎡ · open kitchen (glass partition) · counter flow on the left separates the queue from pick-up","158":"Design principles","159":"<b>Show the fire</b>: the griddle and flame behind glass. Smell and sound are the strongest advertising.","160":"<b>Separate queue and pick-up</b>: the most common failure in 18㎡ is tangled flow.","161":"<b>Certificates on the wall</b>: ingredient lists and certificates in frames. Fewer questions, more trust.","162":"<b>One photo spot</b>: a neon line + a red wall. Social exposure saves marketing spend.","163":"Materials and build notes","164":"Modular aluminium frame + skin panels (reusable)","165":"Signage: front lightbox or neon (confirm mall electrical approval)","166":"Hood and grease filter: must meet mall fire standards","167":"Prefer induction (many malls ban LPG), approval for a power upgrade","168":"Floor: anti-slip sheet + queue line stickers","169":"Build cost reference: according to Jakarta pop-up contractors, a 9㎡ modular booth is Rp 45–85M for the first build and Rp 18–30M for reuse. For 18㎡ of F&amp;B including hood and duct, budget Rp 120–210M.","170":"Store operations guide","171":"8-1. Halal claim rules (must be followed)","172":"Situation","173":"Allowed","174":"Forbidden","175":"Before certification","176":"“Halal”, “100% Halal”, imitating a halal logo","177":"Ingredient information","178":"Ingredient list and supplier certificates displayed","179":"Saying 'it's halal' only verbally","180":"Cooking","181":"Separate tools and griddle, dedicated tongs","182":"Mixing with non-halal products or utensils","183":"Staff training","184":"One-hour orientation + carrying a guide card","185":"Answering 'I don't know'","186":"8-2. Service scripts (Indonesian)","187":"<b>Greeting</b> — “Selamat datang di Cumi Oppa! Mau level 1, 2, atau 3?”","188":"<b>Halal question</b> — “Tidak ada babi dan tidak ada lard. Ini daftar bahannya, dan sertifikat sausnya ada di dinding.”","189":"<b>Portion guidance</b> — “Satu porsi untuk satu orang, sudah termasuk nasi. Kalau berdua, ambil set berdua lebih hemat.”","190":"<b>Cooling the heat</b> — “Kalau terlalu pedas, kami bisa tambah keju atau nasi, gratis.”","191":"<b>Closing</b> — “Mau kami bikin nasi goreng di sisa bumbunya? Ini yang paling enak.”","192":"8-3. Five quality standards","193":"Octopus must stay <b>springy</b>: never refreeze after thawing, use within 24 hours.","194":"Griddle at <b>180–200℃</b>: lower and it releases water, higher and the sauce burns.","195":"Sauce by <b>a measuring cup per portion</b>. No eyeballing (the biggest cause of cost and taste drift).","196":"Fried rice is made <b>to order</b>: made ahead, the aroma dies.","197":"Before opening, check <b>certificates and ingredient lists</b> (sign the checklist).","198":"Brand expansion","199":"Stage 1","200":"Retail sauce","201":"Gochujang stir-fry sauce, 200g in three variants (mild, medium, hot). Local OEM plus halal and BPOM. Sold like merchandise at the pop-up so the brand goes home.","202":"Stage 2","203":"RMR meal kits","204":"Frozen fried rice and octopus stir-fry. Frozen distribution is growing fast in Indonesia. Margins are low, but it spreads awareness.","205":"Stage 3","206":"Franchise package","207":"Standardise the 18㎡ kiosk model for stores two and three and master franchising. The key is that <b>the sauce and raw-material supply chain</b> stays with head office.","208":"The one sentence the brand must keep","209":"“We <b>removed pork</b> so more people can sit together. What we never removed is the heat and the flame.”<br><br>If this sentence wobbles, the brand becomes one of many 'halal Korean' brands. Make it the test for every product, copy and design decision.","210":"Production notes","211":"The logo, packaging and floor plan in this document are <b>SVG drafts</b>. Before printing and building, three things are needed: ①a trademark search (DGIP) ②native review of the Indonesian copy ③measurement against the mall's drawings.","212":"Web fonts are implemented with system fonts and no external links. In real production, applying Archivo Black / Plus Jakarta Sans / Pretendard will change the impression considerably.","213":"Prices and costs are <b>estimates</b> based on December 2026 market rates, and should be replaced with actual measurement in week 2 of the pilot.","214":"The brand name and slogan are drafts pending a trademark search. First choice CUMI OPPA, alternatives GURITA OPPA / TENTAKEL.","a1":"CUMI OPPA logo","a2":"Symbol construction","a3":"Takeaway box","a4":"Sticker sheet","a5":"Booth floor plan"}}</script>
+<script>
+(function(){
+  "use strict";
+  var dataEl = document.getElementById('cumi-i18n');
+  var DICT = dataEl ? JSON.parse(dataEl.textContent) : {ko:{},id:{},en:{}};
+  var DEF = document.documentElement.getAttribute('data-default-lang') || 'ko';
+  var LANGS = ['ko','id','en'];
+  var ATTRS = ['aria-label','alt','title','placeholder','content'];
+  var nodes = [].slice.call(document.querySelectorAll('[data-i]'));
+  var orig = {};
+  nodes.forEach(function(el){
+    var k = el.getAttribute('data-i');
+    if(!(k in orig)) orig[k] = el.innerHTML;
+  });
+  var aNodes = {};
+  ATTRS.forEach(function(a){ aNodes[a] = [].slice.call(document.querySelectorAll('[data-i-'+a+']')); });
+  function pick(k, lang){
+    if(lang === 'ko') return orig[k];
+    var d = DICT[lang];
+    return (d && d[k] != null) ? d[k] : null;
+  }
+  function setLang(lang, opts){
+    if(LANGS.indexOf(lang) < 0) lang = DEF;
+    nodes.forEach(function(el){
+      var v = pick(el.getAttribute('data-i'), lang);
+      if(v != null) el.innerHTML = v;
+    });
+    ATTRS.forEach(function(a){
+      aNodes[a].forEach(function(el){
+        var v = pick(el.getAttribute('data-i-'+a), lang);
+        if(v != null) el.setAttribute(a, v);
+      });
+    });
+    document.documentElement.lang = lang;
+    var bs = document.querySelectorAll('.langsw button');
+    for(var i=0;i<bs.length;i++){
+      bs[i].setAttribute('aria-pressed', bs[i].getAttribute('data-lang') === lang ? 'true' : 'false');
+    }
+    try{ localStorage.setItem('cumi_lang', lang); }catch(e){}
+    var links = document.querySelectorAll('a[href$=".html"], a[href*=".html?"]');
+    for(var j=0;j<links.length;j++){
+      var href = links[j].getAttribute('href') || '';
+      if(href.indexOf('http') === 0) continue;
+      var base = href.split('?')[0];
+      links[j].setAttribute('href', base + '?lang=' + lang);
+    }
+    if(opts && opts.url){
+      try{
+        var u = new URL(location.href);
+        if(lang === DEF) u.searchParams.delete('lang'); else u.searchParams.set('lang', lang);
+        history.replaceState(null, '', u.pathname + u.search + u.hash);
+      }catch(e){}
+    }
+  }
+  window.cumiSetLang = setLang;
+  var bs = document.querySelectorAll('.langsw button');
+  for(var i=0;i<bs.length;i++){
+    (function(b){ b.addEventListener('click', function(){ setLang(b.getAttribute('data-lang'), {url:true}); }); })(bs[i]);
+  }
+  var initial = null;
+  try{ initial = new URLSearchParams(location.search).get('lang'); }catch(e){}
+  if(!initial){ try{ initial = localStorage.getItem('cumi_lang'); }catch(e){} }
+  if(!initial) initial = DEF;
+  setLang(initial, {url:false});
+})();
+</script>
+
 </body>
 </html>

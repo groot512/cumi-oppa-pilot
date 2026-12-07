@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-default-lang="ko">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CUMI OPPA 문서 허브 | 쭈꾸미 인도네시아 팝업 파일럿</title>
-<meta name="description" content="CUMI OPPA (쭈꾸미) 인도네시아 팝업 파일럿 — 시장조사 기획서, 브랜드 컨셉북, 랜딩페이지 모음">
+<title data-i="1">CUMI OPPA 문서 허브 | 쭈꾸미 인도네시아 팝업 파일럿</title>
+<meta data-i-content="a1" name="description" content="CUMI OPPA (쭈꾸미) 인도네시아 팝업 파일럿 — 시장조사 기획서, 브랜드 컨셉북, 랜딩페이지 모음">
 <style>
   :root{
     --ink:#17150f; --ink-2:#2a2620; --cream:#faf6ec; --cream-2:#f7e7c4;
@@ -85,15 +85,34 @@
 
   footer{margin-top:32px; text-align:center; font-size:12px; color:var(--muted);}
   footer a{color:var(--muted);}
+
+  /* language switcher */
+  .langsw{position:fixed; top:12px; right:12px; z-index:90; display:flex; gap:2px;
+    background:rgba(23,21,15,.72); border:1px solid rgba(250,246,236,.3); border-radius:999px;
+    padding:3px; backdrop-filter:saturate(150%) blur(8px); -webkit-backdrop-filter:saturate(150%) blur(8px);}
+  .langsw button{border:0; background:transparent; color:#f4e8ce; font:inherit; font-size:12px;
+    font-weight:800; line-height:1.1; padding:6px 9px; border-radius:999px; cursor:pointer; white-space:nowrap;
+    -webkit-tap-highlight-color:transparent;}
+  .langsw button .full{display:none}
+  .langsw button .code{display:inline; font-size:11.5px; letter-spacing:.06em}
+  .langsw button[aria-pressed="true"]{background:var(--red); color:#fff}
+  @media(min-width:560px){.langsw button .code{display:none}.langsw button .full{display:inline}}
+  @media(max-width:420px){.langsw{top:8px; right:8px}}
 </style>
 </head>
 <body>
 
+<div class="langsw" role="group" aria-label="Language / 언어" data-noi18n>
+  <button type="button" data-lang="ko" aria-pressed="true" aria-label="한국어 (KR)" title="한국어 (KR)"><span class="full">한국어</span><span class="code">KR</span></button>
+  <button type="button" data-lang="id" aria-pressed="false" aria-label="Bahasa Indonesia (ID)" title="Bahasa Indonesia (ID)"><span class="full">Bahasa Indonesia</span><span class="code">ID</span></button>
+  <button type="button" data-lang="en" aria-pressed="false" aria-label="English (EN)" title="English (EN)"><span class="full">English</span><span class="code">EN</span></button>
+</div>
+
 <header>
   <div class="wrap">
     <div class="eyebrow">CUMI OPPA · Documents</div>
-    <h1>쭈꾸미, <span>인도네시아</span>로<br>가볍게 나가봅니다</h1>
-    <p class="tagline">인도네시아 팝업 파일럿을 위한 시장조사 기획서 · 브랜드 컨셉북 · 랜딩페이지 세 편을 한자리에 모았습니다.</p>
+    <h1 data-i="2">쭈꾸미, <span>인도네시아</span>로<br>가볍게 나가봅니다</h1>
+    <p data-i="3" class="tagline">인도네시아 팝업 파일럿을 위한 시장조사 기획서 · 브랜드 컨셉북 · 랜딩페이지 세 편을 한자리에 모았습니다.</p>
     <div class="chips">
       <span class="chip hot">Pedas Nendang</span>
       <span class="chip">Halal Tenang</span>
@@ -103,46 +122,115 @@
 </header>
 
 <main class="wrap">
-  <p class="lead">아래 문서를 누르면 바로 열립니다. 모바일에서도 한 화면에 맞춰 보여요.</p>
+  <p data-i="4" class="lead">아래 문서를 누르면 바로 열립니다. 모바일에서도 한 화면에 맞춰 보여요.</p>
 
   <a class="card" href="jjukkumi-market-plan.html">
     <div class="card-top">
       <div class="num">01</div>
-      <h2>시장조사 · 팝업 파일럿 기획서</h2>
+      <h2 data-i="5">시장조사 · 팝업 파일럿 기획서</h2>
     </div>
-    <p>한국 쭈꾸미 시장 현황과 인도네시아 팝업 파일럿 실행 계획, 수치·리스크·일정까지 담은 사업기획서.</p>
+    <p data-i="6">한국 쭈꾸미 시장 현황과 인도네시아 팝업 파일럿 실행 계획, 수치·리스크·일정까지 담은 사업기획서.</p>
     <span class="file">jjukkumi-market-plan.html</span>
-    <span class="go">열기 →</span>
+    <span data-i="7" class="go">열기 →</span>
   </a>
 
   <a class="card" href="jjukkumi-brand-concept.html">
     <div class="card-top">
       <div class="num">02</div>
-      <h2>브랜드 컨셉북</h2>
+      <h2 data-i="8">브랜드 컨셉북</h2>
     </div>
-    <p>CUMI OPPA의 네이밍·톤앤매너·비주얼 아이덴티티와 할랄 포지셔닝을 정리한 브랜드 가이드.</p>
+    <p data-i="9">CUMI OPPA의 네이밍·톤앤매너·비주얼 아이덴티티와 할랄 포지셔닝을 정리한 브랜드 가이드.</p>
     <span class="file">jjukkumi-brand-concept.html</span>
-    <span class="go">열기 →</span>
+    <span data-i="10" class="go">열기 →</span>
   </a>
 
   <a class="card" href="jjukkumi-landing-page.html">
     <div class="card-top">
       <div class="num">03</div>
-      <h2>랜딩페이지 (데모)</h2>
+      <h2 data-i="11">랜딩페이지 (데모)</h2>
     </div>
-    <p>인도네시아어 카피로 구성한 가상 랜딩페이지. 실제 서비스 오픈 전 반응을 보기 위한 시제품.</p>
+    <p data-i="12">인도네시아어 카피로 구성한 가상 랜딩페이지. 실제 서비스 오픈 전 반응을 보기 위한 시제품.</p>
     <span class="file">jjukkumi-landing-page.html</span>
-    <span class="go">열기 →</span>
+    <span data-i="13" class="go">열기 →</span>
   </a>
 
-  <div class="note">
+  <div data-i="14" class="note">
     <b>참고</b> — 랜딩페이지는 실제 매장이 아니라 가상 시나리오로 만든 데모입니다. 주문·결제 기능은 없습니다.
   </div>
 
   <footer>
-    CUMI OPPA Indonesia Popup Pilot · <a href="https://github.com/groot512/cumi-oppa-pilot">GitHub 저장소</a>
+    CUMI OPPA Indonesia Popup Pilot · <a data-i="15" href="https://github.com/groot512/cumi-oppa-pilot">GitHub 저장소</a>
   </footer>
 </main>
+
+
+<script id="cumi-i18n" type="application/json">{"id":{"1":"Pusat Dokumen CUMI OPPA | Pilot Pop-up Jjukkumi Indonesia","2":"Jjukkumi <span>Indonesia</span>,<br>kami masuk dengan ringan","3":"Tiga dokumen untuk pilot pop-up di Indonesia — rencana riset pasar, brand concept book, dan landing page — kami kumpulkan di satu tempat.","4":"Ketuk dokumen di bawah untuk langsung membuka. Tampilannya juga menyesuaikan satu layar di ponsel.","5":"Riset pasar · rencana pilot pop-up","6":"Rencana bisnis berisi kondisi pasar jjukkumi Korea, rencana eksekusi pilot pop-up di Indonesia, lengkap dengan angka, risiko, dan jadwal.","7":"Buka →","8":"Brand concept book","9":"Panduan merek yang merangkum penamaan, tone of voice, identitas visual, dan posisi halal CUMI OPPA.","10":"Buka →","11":"Landing page (demo)","12":"Landing page fiktif dengan kopi berbahasa Indonesia. Prototipe untuk melihat reaksi sebelum layanan dibuka.","13":"Buka →","14":"<b>Catatan</b> — landing page adalah demo dengan skenario fiktif, bukan gerai sungguhan. Tidak ada fungsi pemesanan atau pembayaran.","15":"Repositori GitHub","a1":"CUMI OPPA (jjukkumi) pilot pop-up Indonesia — rencana riset pasar, brand concept book, landing page"},"en":{"1":"CUMI OPPA Document Hub | Jjukkumi Indonesia Pop-up Pilot","2":"Jjukkumi to <span>Indonesia</span>,<br>starting light","3":"Three documents for the Indonesian pop-up pilot — market research plan, brand concept book and landing page — collected in one place.","4":"Tap a document below to open it. Each fits one screen on mobile too.","5":"Market research · pop-up pilot plan","6":"A business plan covering the Korean jjukkumi market and the Indonesian pilot execution plan, with figures, risks and schedule.","7":"Open →","8":"Brand concept book","9":"A brand guide covering CUMI OPPA's naming, tone of voice, visual identity and halal positioning.","10":"Open →","11":"Landing page (demo)","12":"A fictional landing page written in Indonesian. A prototype to test reaction before the real service opens.","13":"Open →","14":"<b>Note</b> — the landing page is a demo built on a fictional scenario, not a real store. There is no ordering or payment function.","15":"GitHub repository","a1":"CUMI OPPA (jjukkumi) Indonesia pop-up pilot — market research plan, brand concept book, landing page"}}</script>
+<script>
+(function(){
+  "use strict";
+  var dataEl = document.getElementById('cumi-i18n');
+  var DICT = dataEl ? JSON.parse(dataEl.textContent) : {ko:{},id:{},en:{}};
+  var DEF = document.documentElement.getAttribute('data-default-lang') || 'ko';
+  var LANGS = ['ko','id','en'];
+  var ATTRS = ['aria-label','alt','title','placeholder','content'];
+  var nodes = [].slice.call(document.querySelectorAll('[data-i]'));
+  var orig = {};
+  nodes.forEach(function(el){
+    var k = el.getAttribute('data-i');
+    if(!(k in orig)) orig[k] = el.innerHTML;
+  });
+  var aNodes = {};
+  ATTRS.forEach(function(a){ aNodes[a] = [].slice.call(document.querySelectorAll('[data-i-'+a+']')); });
+  function pick(k, lang){
+    if(lang === 'ko') return orig[k];
+    var d = DICT[lang];
+    return (d && d[k] != null) ? d[k] : null;
+  }
+  function setLang(lang, opts){
+    if(LANGS.indexOf(lang) < 0) lang = DEF;
+    nodes.forEach(function(el){
+      var v = pick(el.getAttribute('data-i'), lang);
+      if(v != null) el.innerHTML = v;
+    });
+    ATTRS.forEach(function(a){
+      aNodes[a].forEach(function(el){
+        var v = pick(el.getAttribute('data-i-'+a), lang);
+        if(v != null) el.setAttribute(a, v);
+      });
+    });
+    document.documentElement.lang = lang;
+    var bs = document.querySelectorAll('.langsw button');
+    for(var i=0;i<bs.length;i++){
+      bs[i].setAttribute('aria-pressed', bs[i].getAttribute('data-lang') === lang ? 'true' : 'false');
+    }
+    try{ localStorage.setItem('cumi_lang', lang); }catch(e){}
+    var links = document.querySelectorAll('a[href$=".html"], a[href*=".html?"]');
+    for(var j=0;j<links.length;j++){
+      var href = links[j].getAttribute('href') || '';
+      if(href.indexOf('http') === 0) continue;
+      var base = href.split('?')[0];
+      links[j].setAttribute('href', base + '?lang=' + lang);
+    }
+    if(opts && opts.url){
+      try{
+        var u = new URL(location.href);
+        if(lang === DEF) u.searchParams.delete('lang'); else u.searchParams.set('lang', lang);
+        history.replaceState(null, '', u.pathname + u.search + u.hash);
+      }catch(e){}
+    }
+  }
+  window.cumiSetLang = setLang;
+  var bs = document.querySelectorAll('.langsw button');
+  for(var i=0;i<bs.length;i++){
+    (function(b){ b.addEventListener('click', function(){ setLang(b.getAttribute('data-lang'), {url:true}); }); })(bs[i]);
+  }
+  var initial = null;
+  try{ initial = new URLSearchParams(location.search).get('lang'); }catch(e){}
+  if(!initial){ try{ initial = localStorage.getItem('cumi_lang'); }catch(e){} }
+  if(!initial) initial = DEF;
+  setLang(initial, {url:false});
+})();
+</script>
 
 </body>
 </html>

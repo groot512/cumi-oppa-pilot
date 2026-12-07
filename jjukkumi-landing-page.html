@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-default-lang="id">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,8 +35,17 @@ button{font-family:inherit}
 @media(min-width:860px){.nav{display:flex}}
 .lang{margin-left:auto;display:flex;border:1px solid rgba(255,255,255,.2);border-radius:999px;overflow:hidden}
 @media(min-width:860px){.lang{margin-left:12px}}
-.lang button{background:transparent;border:0;color:#c9bcae;font-size:12px;font-weight:800;padding:6px 11px;cursor:pointer;letter-spacing:.04em}
+.lang button{background:transparent;border:0;color:#c9bcae;font-size:12px;font-weight:800;padding:6px 10px;cursor:pointer;letter-spacing:.04em}
 .lang button.on{background:var(--red);color:#fff}
+/* concept photos */
+.hero-photo{margin:0;position:relative}
+.hero-photo img{display:block;width:100%;max-width:460px;margin:0 auto;border-radius:22px;border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 60px rgba(0,0,0,.55)}
+.hero-photo figcaption{margin-top:10px;text-align:center;font-size:10.5px;letter-spacing:.06em;color:#8c8073}
+.art-photo{display:block;width:100%;height:170px;object-fit:cover;border-radius:12px}
+.popshot{margin:26px 0 4px}
+.popshot img{display:block;width:100%;border-radius:20px;border:1px solid rgba(255,255,255,.12);max-height:340px;object-fit:cover}
+.popshot figcaption{margin-top:9px;font-size:10.5px;color:#8c8073;letter-spacing:.04em}
+.concept-note{display:inline-block;font-size:10px;font-weight:900;letter-spacing:.08em;background:rgba(245,185,63,.16);color:#f5b93f;border:1px solid rgba(245,185,63,.35);border-radius:5px;padding:3px 7px;margin-bottom:10px}
 /* hero */
 .hero{position:relative;padding:34px 0 0;overflow:hidden;background:
  radial-gradient(90% 70% at 85% 0%,rgba(224,50,42,.35) 0%,rgba(224,50,42,0) 60%),
@@ -205,15 +214,16 @@ footer .big i{font-style:normal;color:var(--red)}
       <b>CUMI <i>OPPA</i></b>
     </a>
     <nav class="nav">
-      <a href="#menu" data-id="Menu" data-en="Menu">Menu</a>
-      <a href="#halal" data-id="Halal" data-en="Halal">Halal</a>
-      <a href="#popup" data-id="Pop-up" data-en="Pop-up">Pop-up</a>
-      <a href="#vip" data-id="VIP" data-en="VIP">VIP</a>
-      <a href="#partner" data-id="Kemitraan" data-en="Partner">Kemitraan</a>
+      <a href="#menu" data-ko="메뉴" data-id="Menu" data-en="Menu">Menu</a>
+      <a href="#halal" data-ko="할랄" data-id="Halal" data-en="Halal">Halal</a>
+      <a href="#popup" data-ko="팝업" data-id="Pop-up" data-en="Pop-up">Pop-up</a>
+      <a href="#vip" data-ko="VIP" data-id="VIP" data-en="VIP">VIP</a>
+      <a href="#partner" data-ko="제휴" data-id="Kemitraan" data-en="Partner">Kemitraan</a>
     </nav>
-    <div class="lang" role="group" aria-label="Language">
-      <button id="btn-id" class="on" type="button">ID</button>
-      <button id="btn-en" type="button">EN</button>
+    <div class="lang" role="group" aria-label="Language / 언어" data-noi18n>
+      <button id="btn-ko" type="button" title="한국어 (KR)" aria-label="한국어 (KR)">KR</button>
+      <button id="btn-id" class="on" type="button" title="Bahasa Indonesia (ID)" aria-label="Bahasa Indonesia (ID)">ID</button>
+      <button id="btn-en" type="button" title="English (EN)" aria-label="English (EN)">EN</button>
     </div>
   </div>
 </header>
@@ -224,17 +234,17 @@ footer .big i{font-style:normal;color:var(--red)}
 <section class="hero">
   <div class="wrap grid2">
     <div>
-      <span class="eyebrow" data-id="GURITA MINI · BUMBU KOREA" data-en="BABY OCTOPUS · KOREAN FIRE">GURITA MINI · BUMBU KOREA</span>
+      <span class="eyebrow" data-ko="쭈꾸미 · 한국 양념" data-id="GURITA MINI · BUMBU KOREA" data-en="BABY OCTOPUS · KOREAN FIRE">GURITA MINI · BUMBU KOREA</span>
       <h1>
-        <span data-id="Pedas" data-en="Fire">Pedas</span>
-        <span class="l2" data-id="Nendang." data-en="That Kicks.">Nendang.</span>
-        <span data-id="Halal" data-en="Halal">Halal</span>
-        <span class="l2" data-id="Tenang." data-en="At Ease.">Tenang.</span>
+        <span data-ko="매운맛" data-id="Pedas" data-en="Fire">Pedas</span>
+        <span class="l2" data-ko="제대로." data-id="Nendang." data-en="That Kicks.">Nendang.</span>
+        <span data-ko="할랄" data-id="Halal" data-en="Halal">Halal</span>
+        <span class="l2" data-ko="안심." data-id="Tenang." data-en="At Ease.">Tenang.</span>
       </h1>
-      <p class="sub" data-id="Gurita mini dipanggang di atas plat panas dengan bumbu gochujang Korea, ditambah beef short plate atau paha ayam. Tanpa babi, tanpa lard, tanpa alkohol di bumbunya." data-en="Baby octopus seared on a hot plate with Korean gochujang, topped with beef short plate or chicken thigh. No pork, no lard, no alcohol in the sauce.">Gurita mini dipanggang di atas plat panas dengan bumbu gochujang Korea, ditambah beef short plate atau paha ayam. Tanpa babi, tanpa lard, tanpa alkohol di bumbunya.</p>
+      <p class="sub" data-ko="쭈꾸미를 뜨거운 철판에 구워 고추장 양념을 입히고, 우삼겹이나 닭다리살을 얹습니다. 돼지고기 없이, 라드 없이, 양념에 알코올 없이." data-id="Gurita mini dipanggang di atas plat panas dengan bumbu gochujang Korea, ditambah beef short plate atau paha ayam. Tanpa babi, tanpa lard, tanpa alkohol di bumbunya." data-en="Baby octopus seared on a hot plate with Korean gochujang, topped with beef short plate or chicken thigh. No pork, no lard, no alcohol in the sauce.">Gurita mini dipanggang di atas plat panas dengan bumbu gochujang Korea, ditambah beef short plate atau paha ayam. Tanpa babi, tanpa lard, tanpa alkohol di bumbunya.</p>
       <div class="cta-row">
-        <a class="btn btn-p" href="#vip" data-id="Klaim VIP Coupon" data-en="Claim VIP Coupon">Klaim VIP Coupon</a>
-        <a class="btn btn-g" href="#menu" data-id="Lihat Menu" data-en="See the Menu">Lihat Menu</a>
+        <a class="btn btn-p" href="#vip" data-ko="VIP 쿠폰 받기" data-id="Klaim VIP Coupon" data-en="Claim VIP Coupon">Klaim VIP Coupon</a>
+        <a class="btn btn-g" href="#menu" data-ko="메뉴 보기" data-id="Lihat Menu" data-en="See the Menu">Lihat Menu</a>
       </div>
       <div class="badges">
         <span class="bdg r">NO PORK</span>
@@ -243,36 +253,14 @@ footer .big i{font-style:normal;color:var(--red)}
         <span class="bdg">JAKARTA &amp; BANDUNG</span>
       </div>
     </div>
-    <div class="plate" aria-hidden="true">
-      <svg viewBox="0 0 400 360">
-        <g class="steam" fill="none" stroke="#f5b93f" stroke-width="3" stroke-linecap="round" opacity=".55">
-          <path d="M150 108c-12-16 6-24-4-38"/><path d="M200 96c-12-18 8-26-2-42"/><path d="M250 108c-12-16 6-24-4-38"/>
-        </g>
-        <ellipse cx="200" cy="248" rx="168" ry="72" fill="#0d0b08"/>
-        <ellipse cx="200" cy="238" rx="158" ry="64" fill="#221e16"/>
-        <ellipse cx="200" cy="234" rx="140" ry="54" fill="#100e0a"/>
-        <g class="flame" opacity=".9">
-          <ellipse cx="200" cy="236" rx="118" ry="42" fill="#8e2318" opacity=".65"/>
-        </g>
-        <g>
-          <ellipse cx="160" cy="226" rx="40" ry="26" fill="#c9302a"/>
-          <ellipse cx="160" cy="222" rx="36" ry="21" fill="#e04a33"/>
-          <ellipse cx="228" cy="214" rx="34" ry="22" fill="#9e2b1d"/>
-          <ellipse cx="196" cy="248" rx="38" ry="20" fill="#d94430"/>
-          <ellipse cx="246" cy="246" rx="26" ry="16" fill="#b8342a"/>
-          <path d="M124 204c14-10 32-12 46-8" stroke="#f5b93f" stroke-width="4" fill="none" stroke-linecap="round"/>
-          <circle cx="150" cy="216" r="4" fill="#ffe9bd"/><circle cx="172" cy="210" r="3.4" fill="#ffe9bd"/>
-          <circle cx="226" cy="206" r="3.6" fill="#ffe9bd"/><circle cx="240" cy="214" r="3" fill="#ffe9bd"/>
-          <circle cx="196" cy="242" r="3" fill="#ffe9bd"/>
-          <path d="M132 246c10 6 24 8 36 6M212 262c10 4 22 2 30-2" stroke="#7dd6a6" stroke-width="4" fill="none" stroke-linecap="round"/>
-        </g>
-        <g opacity=".9">
-          <rect x="286" y="196" width="34" height="14" rx="7" fill="#f0dcb8" transform="rotate(-18 303 203)"/>
-          <rect x="104" y="256" width="32" height="13" rx="6.5" fill="#f0dcb8" transform="rotate(12 120 262)"/>
-        </g>
-        <text x="200" y="336" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="13" letter-spacing="4" fill="#8a7d6e">GURITA MINI · BEEF SHORT PLATE</text>
-      </svg>
-    </div>
+        <figure class="hero-photo">
+      <img src="./images/hero-jjukkumi.jpg" width="1500" height="1000" loading="eager"
+           alt="Spicy baby octopus stir-fry on a hot iron plate"
+           data-alt-ko="뜨거운 철판 위의 매콤한 쭈꾸미 볶음"
+           data-alt-id="Tumis gurita mini pedas di atas plat besi panas"
+           data-alt-en="Spicy baby octopus stir-fry on a hot iron plate">
+      <figcaption data-ko="콘셉트 이미지 · 실제 매장 사진이 아닙니다" data-id="Gambar konsep · bukan foto gerai sebenarnya" data-en="Concept image · not an actual store photo">Gambar konsep · bukan foto gerai sebenarnya</figcaption>
+    </figure>
   </div>
   <div class="marq" aria-hidden="true">
     <div class="track">
@@ -285,24 +273,24 @@ footer .big i{font-style:normal;color:var(--red)}
 <!-- WHY -->
 <section class="sec">
   <div class="wrap">
-    <p class="kick" data-id="Kenapa Cumi Oppa" data-en="Why Cumi Oppa">Kenapa Cumi Oppa</p>
-    <h2 data-id="Tiga alasan orang datang, dan kembali." data-en="Three reasons people come, and come back.">Tiga alasan orang datang, dan kembali.</h2>
-    <p class="desc" data-id="Bukan sekadar makanan Korea. Ini soal api, kejelasan, dan meja yang bisa diduduki semua orang." data-en="Not just Korean food. It is about fire, clarity, and a table everyone can sit at.">Bukan sekadar makanan Korea. Ini soal api, kejelasan, dan meja yang bisa diduduki semua orang.</p>
+    <p class="kick" data-ko="왜 쭈꾸미 오빠인가" data-id="Kenapa Cumi Oppa" data-en="Why Cumi Oppa">Kenapa Cumi Oppa</p>
+    <h2 data-ko="사람이 오는 이유 세 가지, 그리고 다시 오는 이유." data-id="Tiga alasan orang datang, dan kembali." data-en="Three reasons people come, and come back.">Tiga alasan orang datang, dan kembali.</h2>
+    <p class="desc" data-ko="그냥 한국 음식이 아닙니다. 불, 투명함, 그리고 누구나 앉을 수 있는 한 상에 대한 이야기입니다." data-id="Bukan sekadar makanan Korea. Ini soal api, kejelasan, dan meja yang bisa diduduki semua orang." data-en="Not just Korean food. It is about fire, clarity, and a table everyone can sit at.">Bukan sekadar makanan Korea. Ini soal api, kejelasan, dan meja yang bisa diduduki semua orang.</p>
     <div class="grid3">
       <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 2c1 4-3 5-3 9 0 2 1 3 3 3s3-1 3-3c0-1 0-2-1-3 2 1 4 3 4 6a6 6 0 1 1-12 0c0-5 4-7 6-12z" fill="#e0322a"/></svg></div>
-        <h3 data-id="Api yang jujur" data-en="Honest fire">Api yang jujur</h3>
-        <p data-id="Dipanggang di plat panas di depan mata. Aroma gochujang yang terbakar sedikit adalah tanda kami tidak pakai shortcut." data-en="Seared on a hot plate in front of you. That faint char of gochujang is the sign we take no shortcuts.">Dipanggang di plat panas di depan mata. Aroma gochujang yang terbakar sedikit adalah tanda kami tidak pakai shortcut.</p>
+        <h3 data-ko="솔직한 불" data-id="Api yang jujur" data-en="Honest fire">Api yang jujur</h3>
+        <p data-ko="눈앞의 뜨거운 철판에서 굽습니다. 고추장이 살짝 타는 향이 우리가 지름길을 쓰지 않는다는 증거입니다." data-id="Dipanggang di plat panas di depan mata. Aroma gochujang yang terbakar sedikit adalah tanda kami tidak pakai shortcut." data-en="Seared on a hot plate in front of you. That faint char of gochujang is the sign we take no shortcuts.">Dipanggang di plat panas di depan mata. Aroma gochujang yang terbakar sedikit adalah tanda kami tidak pakai shortcut.</p>
       </div>
       <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6l7-3z" fill="none" stroke="#2e6b4c" stroke-width="2"/><path d="M8.5 12.2l2.4 2.4 4.6-4.8" fill="none" stroke="#2e6b4c" stroke-width="2" stroke-linecap="round"/></svg></div>
-        <h3 data-id="Bahan yang bisa ditanya" data-en="Ingredients you can question">Bahan yang bisa ditanya</h3>
-        <p data-id="Daftar bahan dan sertifikat saus dipasang di dinding. Kami tidak minta dipercaya—silakan baca." data-en="The ingredient list and sauce certificates are on the wall. We do not ask for blind trust—read them.">Daftar bahan dan sertifikat saus dipasang di dinding. Kami tidak minta dipercaya—silakan baca.</p>
+        <h3 data-ko="물어볼 수 있는 재료" data-id="Bahan yang bisa ditanya" data-en="Ingredients you can question">Bahan yang bisa ditanya</h3>
+        <p data-ko="재료 목록과 소스 인증서를 벽에 걸어 둡니다. 그냥 믿으라고 하지 않습니다—직접 읽어 보세요." data-id="Daftar bahan dan sertifikat saus dipasang di dinding. Kami tidak minta dipercaya—silakan baca." data-en="The ingredient list and sauce certificates are on the wall. We do not ask for blind trust—read them.">Daftar bahan dan sertifikat saus dipasang di dinding. Kami tidak minta dipercaya—silakan baca.</p>
       </div>
       <div class="card">
         <div class="ico"><svg viewBox="0 0 24 24" width="22" height="22"><circle cx="8" cy="8" r="3" fill="none" stroke="#f5b93f" stroke-width="2"/><circle cx="16" cy="8" r="3" fill="none" stroke="#f5b93f" stroke-width="2"/><path d="M3 20c0-3 2.5-5 5-5s5 2 5 5M11 20c0-3 2.5-5 5-5s5 2 5 5" fill="none" stroke="#f5b93f" stroke-width="2"/></svg></div>
-        <h3 data-id="Satu piring, berdua" data-en="One plate, two people">Satu piring, berdua</h3>
-        <p data-id="Porsi dibuat untuk dibagi. Tambah nasi, tambah keju, habiskan sampai nasi goreng terakhir." data-en="Portions are made to share. Add rice, add cheese, finish with fried rice in the leftover sauce.">Porsi dibuat untuk dibagi. Tambah nasi, tambah keju, habiskan sampai nasi goreng terakhir.</p>
+        <h3 data-ko="한 접시, 둘이서" data-id="Satu piring, berdua" data-en="One plate, two people">Satu piring, berdua</h3>
+        <p data-ko="나눠 먹도록 만든 양입니다. 밥을 더하고, 치즈를 더하고, 마지막 볶음밥까지." data-id="Porsi dibuat untuk dibagi. Tambah nasi, tambah keju, habiskan sampai nasi goreng terakhir." data-en="Portions are made to share. Add rice, add cheese, finish with fried rice in the leftover sauce.">Porsi dibuat untuk dibagi. Tambah nasi, tambah keju, habiskan sampai nasi goreng terakhir.</p>
       </div>
     </div>
   </div>
@@ -311,24 +299,24 @@ footer .big i{font-style:normal;color:var(--red)}
 <!-- MENU -->
 <section class="sec cream" id="menu">
   <div class="wrap">
-    <p class="kick" data-id="Menu" data-en="Menu">Menu</p>
-    <h2 data-id="Enam menu. Tidak lebih." data-en="Six dishes. No more.">Enam menu. Tidak lebih.</h2>
-    <p class="desc" data-id="Semua porsi sudah termasuk nasi. Pilih level pedas 1–3. Harga belum termasuk pajak dan service." data-en="Every portion includes rice. Choose spice level 1–3. Prices exclude tax and service.">Semua porsi sudah termasuk nasi. Pilih level pedas 1–3. Harga belum termasuk pajak dan service.</p>
+    <p class="kick" data-ko="메뉴" data-id="Menu" data-en="Menu">Menu</p>
+    <h2 data-ko="메뉴 여섯 개. 그 이상은 없습니다." data-id="Enam menu. Tidak lebih." data-en="Six dishes. No more.">Enam menu. Tidak lebih.</h2>
+    <p class="desc" data-ko="모든 메뉴에 밥이 포함됩니다. 매운맛은 1~3단계. 가격은 세금과 서비스료 별도입니다." data-id="Semua porsi sudah termasuk nasi. Pilih level pedas 1–3. Harga belum termasuk pajak dan service." data-en="Every portion includes rice. Choose spice level 1–3. Prices exclude tax and service.">Semua porsi sudah termasuk nasi. Pilih level pedas 1–3. Harga belum termasuk pajak dan service.</p>
 
     <div class="filters" role="group" aria-label="Filter level pedas">
-      <button class="on" data-filter="all" type="button" data-id="Semua" data-en="All">Semua</button>
-      <button data-filter="1" type="button" data-id="Level 1 · Santai" data-en="Level 1 · Mild">Level 1 · Santai</button>
-      <button data-filter="2" type="button" data-id="Level 2 · Nendang" data-en="Level 2 · Spicy">Level 2 · Nendang</button>
-      <button data-filter="3" type="button" data-id="Level 3 · Berani?" data-en="Level 3 · Dare?">Level 3 · Berani?</button>
+      <button class="on" data-filter="all" type="button" data-ko="전체" data-id="Semua" data-en="All">Semua</button>
+      <button data-filter="1" type="button" data-ko="Level 1 · 순한맛" data-id="Level 1 · Santai" data-en="Level 1 · Mild">Level 1 · Santai</button>
+      <button data-filter="2" type="button" data-ko="Level 2 · 매운맛" data-id="Level 2 · Nendang" data-en="Level 2 · Spicy">Level 2 · Nendang</button>
+      <button data-filter="3" type="button" data-ko="Level 3 · 도전?" data-id="Level 3 · Berani?" data-en="Level 3 · Dare?">Level 3 · Berani?</button>
     </div>
 
     <div class="menu" id="menuGrid">
       <!-- cards injected below via markup -->
       <article class="mcard" data-lv="2 3">
-        <div class="art"><svg viewBox="0 0 240 120" aria-hidden="true"><ellipse cx="120" cy="66" rx="104" ry="44" fill="#2a261d"/><ellipse cx="120" cy="63" rx="94" ry="38" fill="#12100c"/><ellipse cx="100" cy="62" rx="32" ry="21" fill="#c9302a"/><ellipse cx="136" cy="56" rx="24" ry="16" fill="#8a2b20"/><ellipse cx="118" cy="76" rx="26" ry="15" fill="#d94b33"/><path d="M74 46c12-8 28-10 40-6" stroke="#f5b93f" stroke-width="3.4" fill="none" stroke-linecap="round"/><circle cx="94" cy="58" r="3" fill="#f7e7c4"/><circle cx="134" cy="54" r="3" fill="#f7e7c4"/></svg></div>
+        <div class="art"><img class="art-photo" src="./images/menu-share-table.jpg" loading="lazy" alt="Two portions of baby octopus with rice, shared by two" data-alt-ko="밥과 함께 두 사람이 나눠 먹는 쭈꾸미 요리" data-alt-id="Dua porsi gurita mini dengan nasi, untuk dibagi berdua" data-alt-en="Two portions of baby octopus with rice, shared by two"></div>
         <div class="body">
           <div class="top"><h3>CUMI SAPI</h3><span class="price">69K</span></div>
-          <p data-id="Gurita mini + beef short plate. Menu andalan, level 2 direkomendasikan." data-en="Baby octopus + beef short plate. The signature; level 2 recommended.">Gurita mini + beef short plate. Menu andalan, level 2 direkomendasikan.</p>
+          <p data-ko="쭈꾸미 + 우삼겹. 대표 메뉴, Level 2를 권합니다." data-id="Gurita mini + beef short plate. Menu andalan, level 2 direkomendasikan." data-en="Baby octopus + beef short plate. The signature; level 2 recommended.">Gurita mini + beef short plate. Menu andalan, level 2 direkomendasikan.</p>
           <span class="lvl" data-l="2"><i></i><i></i><i></i></span>
           <div class="tagrow"><span class="mini g">INCLUDES RICE</span><span class="mini">BEEF</span></div>
         </div>
@@ -338,17 +326,17 @@ footer .big i{font-style:normal;color:var(--red)}
         <div class="art"><svg viewBox="0 0 240 120" aria-hidden="true"><ellipse cx="120" cy="66" rx="104" ry="44" fill="#2a261d"/><ellipse cx="120" cy="63" rx="94" ry="38" fill="#12100c"/><ellipse cx="98" cy="60" rx="30" ry="20" fill="#b8432f"/><ellipse cx="140" cy="66" rx="26" ry="17" fill="#e8c79a"/><rect x="128" y="52" width="30" height="11" rx="5.5" fill="#f0dcb8"/><rect x="86" y="72" width="28" height="10" rx="5" fill="#f0dcb8"/><path d="M72 44c12-6 24-6 34-2" stroke="#f5b93f" stroke-width="3.4" fill="none" stroke-linecap="round"/></svg></div>
         <div class="body">
           <div class="top"><h3>CUMI AYAM</h3><span class="price">59K</span></div>
-          <p data-id="Gurita mini + paha ayam fillet. Paling ringan di kantong, cocok untuk pertama kali." data-en="Baby octopus + chicken thigh fillet. The lightest on the wallet, best for a first try.">Gurita mini + paha ayam fillet. Paling ringan di kantong, cocok untuk pertama kali.</p>
+          <p data-ko="쭈꾸미 + 닭다리살. 가장 부담 없는 가격, 처음이라면 이 메뉴." data-id="Gurita mini + paha ayam fillet. Paling ringan di kantong, cocok untuk pertama kali." data-en="Baby octopus + chicken thigh fillet. The lightest on the wallet, best for a first try.">Gurita mini + paha ayam fillet. Paling ringan di kantong, cocok untuk pertama kali.</p>
           <span class="lvl" data-l="1"><i></i><i></i><i></i></span>
           <div class="tagrow"><span class="mini g">INCLUDES RICE</span><span class="mini">CHICKEN</span></div>
         </div>
       </article>
 
       <article class="mcard" data-lv="1 2">
-        <div class="art"><svg viewBox="0 0 240 120" aria-hidden="true"><ellipse cx="120" cy="66" rx="104" ry="44" fill="#2a261d"/><ellipse cx="120" cy="63" rx="94" ry="38" fill="#12100c"/><ellipse cx="108" cy="64" rx="36" ry="23" fill="#c9302a"/><path d="M78 62c8-12 24-16 38-13 12 2 18 9 18 16 0 7-10 11-22 11-12 0-19-5-19-10" fill="#f2c94c"/><path d="M112 44c12 2 21 9 23 16" stroke="#f5b93f" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="146" cy="56" r="3" fill="#fff3d1"/></svg></div>
+        <div class="art"><img class="art-photo" src="./images/menu-keju-plate.jpg" loading="lazy" alt="Baby octopus with beef short plate and melted mozzarella" data-alt-ko="우삼겹 쭈꾸미에 모차렐라 치즈를 올린 철판 요리" data-alt-id="Gurita mini dengan beef short plate dan mozzarella meleleh" data-alt-en="Baby octopus with beef short plate and melted mozzarella"></div>
         <div class="body">
           <div class="top"><h3>CUMI KEJU</h3><span class="price">75K</span></div>
-          <p data-id="Cumi Sapi dengan mozzarella melimpah. Paling sering difoto, paling sering dipesan berdua." data-en="Cumi Sapi with a generous pour of mozzarella. Most photographed, most ordered for two.">Cumi Sapi dengan mozzarella melimpah. Paling sering difoto, paling sering dipesan berdua.</p>
+          <p data-ko="우삼겹 쭈꾸미에 모차렐라를 듬뿍. 가장 많이 찍히고, 가장 많이 둘이서 시키는 메뉴." data-id="Cumi Sapi dengan mozzarella melimpah. Paling sering difoto, paling sering dipesan berdua." data-en="Cumi Sapi with a generous pour of mozzarella. Most photographed, most ordered for two.">Cumi Sapi dengan mozzarella melimpah. Paling sering difoto, paling sering dipesan berdua.</p>
           <span class="lvl" data-l="1"><i></i><i></i><i></i></span>
           <div class="tagrow"><span class="mini g">INCLUDES RICE</span><span class="mini">CHEESE</span></div>
         </div>
@@ -358,7 +346,7 @@ footer .big i{font-style:normal;color:var(--red)}
         <div class="art"><svg viewBox="0 0 240 120" aria-hidden="true"><ellipse cx="120" cy="66" rx="104" ry="44" fill="#2a261d"/><ellipse cx="120" cy="63" rx="94" ry="38" fill="#12100c"/><ellipse cx="100" cy="62" rx="30" ry="20" fill="#b8432f"/><rect x="118" y="52" width="34" height="12" rx="6" fill="#8d4a33" transform="rotate(-12 135 58)"/><rect x="84" y="72" width="32" height="11" rx="5.5" fill="#a55a3d" transform="rotate(8 100 77)"/><path d="M72 46c12-6 24-8 34-4" stroke="#f5b93f" stroke-width="3.4" fill="none" stroke-linecap="round"/></svg></div>
         <div class="body">
           <div class="top"><h3>CUMI SOSIS</h3><span class="price">62K</span></div>
-          <p data-id="Gurita mini + sosis sapi halal. Aman untuk anak, tetap pedas untuk orang tua." data-en="Baby octopus + halal beef sausage. Safe for kids, still spicy for the parents.">Gurita mini + sosis sapi halal. Aman untuk anak, tetap pedas untuk orang tua.</p>
+          <p data-ko="쭈꾸미 + 할랄 비프 소시지. 아이에게는 안전하게, 어른에게는 매콤하게." data-id="Gurita mini + sosis sapi halal. Aman untuk anak, tetap pedas untuk orang tua." data-en="Baby octopus + halal beef sausage. Safe for kids, still spicy for the parents.">Gurita mini + sosis sapi halal. Aman untuk anak, tetap pedas untuk orang tua.</p>
           <span class="lvl" data-l="2"><i></i><i></i><i></i></span>
           <div class="tagrow"><span class="mini g">INCLUDES RICE</span><span class="mini">KID FRIENDLY</span></div>
         </div>
@@ -368,7 +356,7 @@ footer .big i{font-style:normal;color:var(--red)}
         <div class="art"><svg viewBox="0 0 240 120" aria-hidden="true"><ellipse cx="120" cy="66" rx="104" ry="44" fill="#2a261d"/><ellipse cx="120" cy="63" rx="94" ry="38" fill="#12100c"/><ellipse cx="112" cy="64" rx="42" ry="26" fill="#c9302a"/><ellipse cx="112" cy="60" rx="34" ry="20" fill="#e04a33"/><circle cx="98" cy="58" r="3.2" fill="#7dd6a6"/><circle cx="124" cy="66" r="3" fill="#7dd6a6"/><path d="M74 46c12-6 26-8 38-4" stroke="#f5b93f" stroke-width="3.4" fill="none" stroke-linecap="round"/></svg></div>
         <div class="body">
           <div class="top"><h3>CUMI ORIGINAL</h3><span class="price">59K</span></div>
-          <p data-id="Hanya gurita mini, porsi lebih besar. Untuk yang datang karena seafood, bukan karena daging." data-en="Baby octopus only, larger portion. For those who come for seafood, not meat.">Hanya gurita mini, porsi lebih besar. Untuk yang datang karena seafood, bukan karena daging.</p>
+          <p data-ko="쭈꾸미만, 더 푸짐하게. 고기가 아니라 해산물을 먹으러 온 분께." data-id="Hanya gurita mini, porsi lebih besar. Untuk yang datang karena seafood, bukan karena daging." data-en="Baby octopus only, larger portion. For those who come for seafood, not meat.">Hanya gurita mini, porsi lebih besar. Untuk yang datang karena seafood, bukan karena daging.</p>
           <span class="lvl" data-l="3"><i></i><i></i><i></i></span>
           <div class="tagrow"><span class="mini g">INCLUDES RICE</span><span class="mini">SEAFOOD ONLY</span></div>
         </div>
@@ -378,135 +366,145 @@ footer .big i{font-style:normal;color:var(--red)}
         <div class="art"><svg viewBox="0 0 240 120" aria-hidden="true"><ellipse cx="120" cy="66" rx="104" ry="44" fill="#2a261d"/><ellipse cx="120" cy="63" rx="94" ry="38" fill="#12100c"/><rect x="66" y="46" width="108" height="40" rx="8" fill="#f0dcb8"/><ellipse cx="104" cy="66" rx="26" ry="15" fill="#c9302a"/><ellipse cx="140" cy="70" rx="20" ry="12" fill="#d94b33"/><path d="M84 52c10-4 22-4 30 0" stroke="#f5b93f" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="112" cy="64" r="2.6" fill="#2e6b4c"/><circle cx="136" cy="68" r="2.6" fill="#2e6b4c"/></svg></div>
         <div class="body">
           <div class="top"><h3>SET BERDUA</h3><span class="price">149K</span></div>
-          <p data-id="2 porsi + 2 nasi + corn cheese + 2 minuman. Rata-rata 74 ribu per orang." data-en="2 portions + 2 rice + corn cheese + 2 drinks. Around 74K per person.">2 porsi + 2 nasi + corn cheese + 2 minuman. Rata-rata 74 ribu per orang.</p>
+          <p data-ko="2인분 + 밥 2 + 콘치즈 + 음료 2. 1인당 평균 7만 4천 루피아." data-id="2 porsi + 2 nasi + corn cheese + 2 minuman. Rata-rata 74 ribu per orang." data-en="2 portions + 2 rice + corn cheese + 2 drinks. Around 74K per person.">2 porsi + 2 nasi + corn cheese + 2 minuman. Rata-rata 74 ribu per orang.</p>
           <span class="lvl" data-l="2"><i></i><i></i><i></i></span>
           <div class="tagrow"><span class="mini">FOR TWO</span><span class="mini g">BEST VALUE</span></div>
         </div>
       </article>
     </div>
-    <p class="fine" style="margin-top:16px;color:#8a8076" data-id="* Harga dapat berubah. Untuk pesanan besar atau katering, hubungi kami lewat formulir kemitraan." data-en="* Prices may change. For large orders or catering, reach us through the partnership form.">* Harga dapat berubah. Untuk pesanan besar atau katering, hubungi kami lewat formulir kemitraan.</p>
+    <p class="fine" style="margin-top:16px;color:#8a8076" data-ko="* 가격은 바뀔 수 있습니다. 단체 주문이나 케이터링은 제휴 문의로 연락 주세요." data-id="* Harga dapat berubah. Untuk pesanan besar atau katering, hubungi kami lewat formulir kemitraan." data-en="* Prices may change. For large orders or catering, reach us through the partnership form.">* Harga dapat berubah. Untuk pesanan besar atau katering, hubungi kami lewat formulir kemitraan.</p>
   </div>
 </section>
 
 <!-- HALAL -->
 <section class="sec dark2" id="halal">
   <div class="wrap">
-    <p class="kick" data-id="Transparansi Halal" data-en="Halal Transparency">Transparansi Halal</p>
-    <h2 data-id="Kami tidak minta dipercaya. Kami tunjukkan." data-en="We do not ask for trust. We show it.">Kami tidak minta dipercaya. Kami tunjukkan.</h2>
-    <p class="desc" data-id="Sertifikasi halal untuk usaha kecil masih dalam proses. Sampai sertifikat terbit, kami memasang label yang bisa kami buktikan: No Pork · No Lard · Halal-Friendly." data-en="Halal certification for our scale is in progress. Until it is issued, we carry claims we can prove: No Pork · No Lard · Halal-Friendly.">Sertifikasi halal untuk usaha kecil masih dalam proses. Sampai sertifikat terbit, kami memasang label yang bisa kami buktikan: No Pork · No Lard · Halal-Friendly.</p>
+    <p class="kick" data-ko="할랄 투명성" data-id="Transparansi Halal" data-en="Halal Transparency">Transparansi Halal</p>
+    <h2 data-ko="믿어 달라고 하지 않습니다. 보여 드립니다." data-id="Kami tidak minta dipercaya. Kami tunjukkan." data-en="We do not ask for trust. We show it.">Kami tidak minta dipercaya. Kami tunjukkan.</h2>
+    <p class="desc" data-ko="소규모 사업장의 할랄 인증은 진행 중입니다. 인증서가 나오기 전까지는 증명할 수 있는 표기만 답니다: No Pork · No Lard · Halal-Friendly." data-id="Sertifikasi halal untuk usaha kecil masih dalam proses. Sampai sertifikat terbit, kami memasang label yang bisa kami buktikan: No Pork · No Lard · Halal-Friendly." data-en="Halal certification for our scale is in progress. Until it is issued, we carry claims we can prove: No Pork · No Lard · Halal-Friendly.">Sertifikasi halal untuk usaha kecil masih dalam proses. Sampai sertifikat terbit, kami memasang label yang bisa kami buktikan: No Pork · No Lard · Halal-Friendly.</p>
 
     <div class="hal">
       <div>
-        <h3 style="font-size:16px;color:#ffa48f;margin-bottom:8px" data-id="Yang tidak ada di dapur kami" data-en="What is not in our kitchen">Yang tidak ada di dapur kami</h3>
+        <h3 style="font-size:16px;color:#ffa48f;margin-bottom:8px" data-ko="우리 주방에 없는 것" data-id="Yang tidak ada di dapur kami" data-en="What is not in our kitchen">Yang tidak ada di dapur kami</h3>
         <ul class="hlist">
-          <li><span class="x">✕</span><span data-id="Babi, dalam bentuk apa pun — daging, lemak, kaldu, sosis." data-en="Pork in any form — meat, fat, stock, sausage.">Babi, dalam bentuk apa pun — daging, lemak, kaldu, sosis.</span></li>
-          <li><span class="x">✕</span><span data-id="Lard dan minyak dari lemak babi." data-en="Lard and any fat-derived oil from pork.">Lard dan minyak dari lemak babi.</span></li>
-          <li><span class="x">✕</span><span data-id="Mirin, sake, atau alkohol memasak di bumbu kami." data-en="Mirin, sake, or cooking alcohol in our seasoning.">Mirin, sake, atau alkohol memasak di bumbu kami.</span></li>
-          <li><span class="x">✕</span><span data-id="Saus yang tidak punya daftar bahan dan sumber yang jelas." data-en="Sauces without a clear ingredient list and source.">Saus yang tidak punya daftar bahan dan sumber yang jelas.</span></li>
+          <li><span class="x">✕</span><span data-ko="어떤 형태의 돼지고기도 — 고기, 지방, 육수, 소시지." data-id="Babi, dalam bentuk apa pun — daging, lemak, kaldu, sosis." data-en="Pork in any form — meat, fat, stock, sausage.">Babi, dalam bentuk apa pun — daging, lemak, kaldu, sosis.</span></li>
+          <li><span class="x">✕</span><span data-ko="라드와 돼지 지방에서 나온 기름." data-id="Lard dan minyak dari lemak babi." data-en="Lard and any fat-derived oil from pork.">Lard dan minyak dari lemak babi.</span></li>
+          <li><span class="x">✕</span><span data-ko="미림, 사케, 요리용 알코올." data-id="Mirin, sake, atau alkohol memasak di bumbu kami." data-en="Mirin, sake, or cooking alcohol in our seasoning.">Mirin, sake, atau alkohol memasak di bumbu kami.</span></li>
+          <li><span class="x">✕</span><span data-ko="재료 목록과 출처가 없는 소스." data-id="Saus yang tidak punya daftar bahan dan sumber yang jelas." data-en="Sauces without a clear ingredient list and source.">Saus yang tidak punya daftar bahan dan sumber yang jelas.</span></li>
         </ul>
       </div>
       <div class="stack-badges">
-        <div class="sb r"><b>NO PORK</b><span data-id="Dibuktikan dengan daftar bahan" data-en="Backed by ingredient lists">Dibuktikan dengan daftar bahan</span></div>
-        <div class="sb r"><b>NO LARD</b><span data-id="Minyak nabati &amp; mentega halal" data-en="Vegetable oil &amp; halal butter">Minyak nabati &amp; mentega halal</span></div>
-        <div class="sb g"><b>HALAL-FRIENDLY</b><span data-id="Bahan &amp; proses diaudit internal" data-en="Ingredients &amp; process internally audited">Bahan &amp; proses diaudit internal</span></div>
-        <div class="sb g"><b>NO ALCOHOL</b><span data-id="Tanpa mirin, tanpa sake" data-en="No mirin, no sake">Tanpa mirin, tanpa sake</span></div>
+        <div class="sb r"><b>NO PORK</b><span data-ko="재료 목록으로 증명합니다" data-id="Dibuktikan dengan daftar bahan" data-en="Backed by ingredient lists">Dibuktikan dengan daftar bahan</span></div>
+        <div class="sb r"><b>NO LARD</b><span data-ko="식물성 기름 &amp;amp; 할랄 버터" data-id="Minyak nabati &amp; mentega halal" data-en="Vegetable oil &amp; halal butter">Minyak nabati &amp; mentega halal</span></div>
+        <div class="sb g"><b>HALAL-FRIENDLY</b><span data-ko="재료 &amp;amp; 공정 내부 감사" data-id="Bahan &amp; proses diaudit internal" data-en="Ingredients &amp; process internally audited">Bahan &amp; proses diaudit internal</span></div>
+        <div class="sb g"><b>NO ALCOHOL</b><span data-ko="미림 없이, 사케 없이" data-id="Tanpa mirin, tanpa sake" data-en="No mirin, no sake">Tanpa mirin, tanpa sake</span></div>
       </div>
     </div>
-    <p class="fine" style="margin-top:18px" data-id="Catatan: label Halal-Friendly bukan sertifikat halal. Sertifikat resmi (BPJPH) sedang kami proses melalui skema self-declare untuk usaha kecil. Sertifikat saus dan bahan tersedia untuk dilihat di kasir." data-en="Note: Halal-Friendly is not a halal certificate. Our official BPJPH certificate is being processed via the self-declare scheme for small businesses. Sauce and ingredient certificates are available at the counter.">Catatan: label Halal-Friendly bukan sertifikat halal. Sertifikat resmi (BPJPH) sedang kami proses melalui skema self-declare untuk usaha kecil. Sertifikat saus dan bahan tersedia untuk dilihat di kasir.</p>
+    <p class="fine" style="margin-top:18px" data-ko="참고: Halal-Friendly는 할랄 인증서가 아닙니다. 정식 인증(BPJPH)은 소규모 사업자 자체 선언 제도로 진행 중입니다. 소스와 재료 인증서는 카운터에서 확인하실 수 있습니다." data-id="Catatan: label Halal-Friendly bukan sertifikat halal. Sertifikat resmi (BPJPH) sedang kami proses melalui skema self-declare untuk usaha kecil. Sertifikat saus dan bahan tersedia untuk dilihat di kasir." data-en="Note: Halal-Friendly is not a halal certificate. Our official BPJPH certificate is being processed via the self-declare scheme for small businesses. Sauce and ingredient certificates are available at the counter.">Catatan: label Halal-Friendly bukan sertifikat halal. Sertifikat resmi (BPJPH) sedang kami proses melalui skema self-declare untuk usaha kecil. Sertifikat saus dan bahan tersedia untuk dilihat di kasir.</p>
   </div>
 </section>
 
 <!-- POPUP -->
 <section class="sec" id="popup">
   <div class="wrap">
-    <p class="kick" data-id="Pop-up Pilot 2027" data-en="Pop-up Pilot 2027">Pop-up Pilot 2027</p>
-    <h2 data-id="Dua kota. Delapan minggu. Satu uji rasa." data-en="Two cities. Eight weeks. One taste test.">Dua kota. Delapan minggu. Satu uji rasa.</h2>
-    <p class="desc" data-id="Kami membuka dapur sementara di Jakarta dan Bandung. Kalau dua kota ini bilang ya, kami buka permanen." data-en="We are opening a temporary kitchen in Jakarta and Bandung. If these two cities say yes, we stay.">Kami membuka dapur sementara di Jakarta dan Bandung. Kalau dua kota ini bilang ya, kami buka permanen.</p>
+    <p class="kick" data-ko="팝업 파일럿 2027" data-id="Pop-up Pilot 2027" data-en="Pop-up Pilot 2027">Pop-up Pilot 2027</p>
+    <h2 data-ko="도시 둘. 여덟 주. 한 번의 맛 테스트." data-id="Dua kota. Delapan minggu. Satu uji rasa." data-en="Two cities. Eight weeks. One taste test.">Dua kota. Delapan minggu. Satu uji rasa.</h2>
+    <p class="desc" data-ko="자카르타와 반둥에 임시 주방을 엽니다. 두 도시가 '좋다'고 하면, 정식으로 문을 엽니다." data-id="Kami membuka dapur sementara di Jakarta dan Bandung. Kalau dua kota ini bilang ya, kami buka permanen." data-en="We are opening a temporary kitchen in Jakarta and Bandung. If these two cities say yes, we stay.">Kami membuka dapur sementara di Jakarta dan Bandung. Kalau dua kota ini bilang ya, kami buka permanen.</p>
+
+        <figure class="popshot">
+      <span class="concept-note" data-ko="콘셉트 이미지" data-id="GAMBAR KONSEP" data-en="CONCEPT IMAGE">GAMBAR KONSEP</span>
+      <img src="./images/popup-booth.jpg" width="1500" height="1000" loading="lazy"
+           alt="K-food pop-up kitchen booth inside an Indonesian mall"
+           data-alt-ko="인도네시아 쇼핑몰 안의 K-푸드 팝업 키친 부스"
+           data-alt-id="Booth pop-up K-food di dalam mal Indonesia"
+           data-alt-en="K-food pop-up kitchen booth inside an Indonesian mall">
+      <figcaption data-ko="팝업 부스 콘셉트 · 실제 매장 사진이 아닙니다" data-id="Konsep booth pop-up · bukan foto gerai sebenarnya" data-en="Pop-up booth concept · not an actual store photo">Konsep booth pop-up · bukan foto gerai sebenarnya</figcaption>
+    </figure>
 
     <div class="pops">
       <div class="pop">
-        <div class="hd"><b>JAKARTA</b><span data-id="PILOT 1" data-en="PILOT 1">PILOT 1</span></div>
+        <div class="hd"><b>JAKARTA</b><span data-ko="파일럿 1" data-id="PILOT 1" data-en="PILOT 1">PILOT 1</span></div>
         <div class="bd">
           <p class="date">5 Feb – 1 Mar 2027</p>
-          <p class="place" data-id="Kota Kasablanka, Lantai Ground — area kuliner" data-en="Kota Kasablanka, Ground Floor — dining area">Kota Kasablanka, Lantai Ground — area kuliner</p>
+          <p class="place" data-ko="코타 카사블랑카, 지상층 — 푸드존" data-id="Kota Kasablanka, Lantai Ground — area kuliner" data-en="Kota Kasablanka, Ground Floor — dining area">Kota Kasablanka, Lantai Ground — area kuliner</p>
           <ul>
-            <li data-id="Senin–Minggu, 10.00–22.00 WIB" data-en="Mon–Sun, 10:00–22:00 WIB">Senin–Minggu, 10.00–22.00 WIB</li>
-            <li data-id="25 hari operasional" data-en="25 operating days">25 hari operasional</li>
-            <li data-id="Kapasitas 24 kursi + bar" data-en="24 seats + bar">Kapasitas 24 kursi + bar</li>
+            <li data-ko="월~일, 10:00–22:00 (WIB)" data-id="Senin–Minggu, 10.00–22.00 WIB" data-en="Mon–Sun, 10:00–22:00 WIB">Senin–Minggu, 10.00–22.00 WIB</li>
+            <li data-ko="25일 영업" data-id="25 hari operasional" data-en="25 operating days">25 hari operasional</li>
+            <li data-ko="24석 + 바" data-id="Kapasitas 24 kursi + bar" data-en="24 seats + bar">Kapasitas 24 kursi + bar</li>
           </ul>
           <div class="count" data-countdown="2027-02-05T10:00:00+07:00" aria-live="off">
-            <div class="cbox"><b>--</b><span data-id="HARI" data-en="DAYS">HARI</span></div>
-            <div class="cbox"><b>--</b><span data-id="JAM" data-en="HRS">JAM</span></div>
-            <div class="cbox"><b>--</b><span data-id="MNT" data-en="MIN">MNT</span></div>
-            <div class="cbox"><b>--</b><span data-id="DTK" data-en="SEC">DTK</span></div>
+            <div class="cbox"><b>--</b><span data-ko="일" data-id="HARI" data-en="DAYS">HARI</span></div>
+            <div class="cbox"><b>--</b><span data-ko="시간" data-id="JAM" data-en="HRS">JAM</span></div>
+            <div class="cbox"><b>--</b><span data-ko="분" data-id="MNT" data-en="MIN">MNT</span></div>
+            <div class="cbox"><b>--</b><span data-ko="초" data-id="DTK" data-en="SEC">DTK</span></div>
           </div>
-          <p class="note" data-id="Menuju hari pembukaan" data-en="Until opening day">Menuju hari pembukaan</p>
+          <p class="note" data-ko="개점까지" data-id="Menuju hari pembukaan" data-en="Until opening day">Menuju hari pembukaan</p>
         </div>
       </div>
 
       <div class="pop">
-        <div class="hd"><b>BANDUNG</b><span data-id="PILOT 2" data-en="PILOT 2">PILOT 2</span></div>
+        <div class="hd"><b>BANDUNG</b><span data-ko="파일럿 2" data-id="PILOT 2" data-en="PILOT 2">PILOT 2</span></div>
         <div class="bd">
           <p class="date">20 Mar – 16 Apr 2027</p>
-          <p class="place" data-id="Paris Van Java, Resort Level — dekat food court" data-en="Paris Van Java, Resort Level — near the food court">Paris Van Java, Resort Level — dekat food court</p>
+          <p class="place" data-ko="파리 반 자바, 리조트층 — 푸드코트 옆" data-id="Paris Van Java, Resort Level — dekat food court" data-en="Paris Van Java, Resort Level — near the food court">Paris Van Java, Resort Level — dekat food court</p>
           <ul>
-            <li data-id="Senin–Minggu, 10.00–22.00 WIB" data-en="Mon–Sun, 10:00–22:00 WIB">Senin–Minggu, 10.00–22.00 WIB</li>
-            <li data-id="28 hari operasional" data-en="28 operating days">28 hari operasional</li>
-            <li data-id="Kapasitas 18 kursi + standing bar" data-en="18 seats + standing bar">Kapasitas 18 kursi + standing bar</li>
+            <li data-ko="월~일, 10:00–22:00 (WIB)" data-id="Senin–Minggu, 10.00–22.00 WIB" data-en="Mon–Sun, 10:00–22:00 WIB">Senin–Minggu, 10.00–22.00 WIB</li>
+            <li data-ko="28일 영업" data-id="28 hari operasional" data-en="28 operating days">28 hari operasional</li>
+            <li data-ko="18석 + 스탠딩 바" data-id="Kapasitas 18 kursi + standing bar" data-en="18 seats + standing bar">Kapasitas 18 kursi + standing bar</li>
           </ul>
           <div class="count" data-countdown="2027-03-20T10:00:00+07:00" aria-live="off">
-            <div class="cbox"><b>--</b><span data-id="HARI" data-en="DAYS">HARI</span></div>
-            <div class="cbox"><b>--</b><span data-id="JAM" data-en="HRS">JAM</span></div>
-            <div class="cbox"><b>--</b><span data-id="MNT" data-en="MIN">MNT</span></div>
-            <div class="cbox"><b>--</b><span data-id="DTK" data-en="SEC">DTK</span></div>
+            <div class="cbox"><b>--</b><span data-ko="일" data-id="HARI" data-en="DAYS">HARI</span></div>
+            <div class="cbox"><b>--</b><span data-ko="시간" data-id="JAM" data-en="HRS">JAM</span></div>
+            <div class="cbox"><b>--</b><span data-ko="분" data-id="MNT" data-en="MIN">MNT</span></div>
+            <div class="cbox"><b>--</b><span data-ko="초" data-id="DTK" data-en="SEC">DTK</span></div>
           </div>
-          <p class="note" data-id="Menuju hari pembukaan" data-en="Until opening day">Menuju hari pembukaan</p>
+          <p class="note" data-ko="개점까지" data-id="Menuju hari pembukaan" data-en="Until opening day">Menuju hari pembukaan</p>
         </div>
       </div>
     </div>
-    <p class="fine" style="margin-top:14px" data-id="Jadwal dan lokasi bersifat indikatif dan dapat berubah sesuai perizinan mal. Pengumuman final dikirim ke pemegang VIP coupon lebih dulu." data-en="Dates and locations are indicative and subject to mall permits. Final announcements go to VIP coupon holders first.">Jadwal dan lokasi bersifat indikatif dan dapat berubah sesuai perizinan mal. Pengumuman final dikirim ke pemegang VIP coupon lebih dulu.</p>
+    <p class="fine" style="margin-top:14px" data-ko="일정과 장소는 잠정적이며 몰 허가에 따라 바뀔 수 있습니다. 최종 공지는 VIP 쿠폰 보유자에게 먼저 보냅니다." data-id="Jadwal dan lokasi bersifat indikatif dan dapat berubah sesuai perizinan mal. Pengumuman final dikirim ke pemegang VIP coupon lebih dulu." data-en="Dates and locations are indicative and subject to mall permits. Final announcements go to VIP coupon holders first.">Jadwal dan lokasi bersifat indikatif dan dapat berubah sesuai perizinan mal. Pengumuman final dikirim ke pemegang VIP coupon lebih dulu.</p>
   </div>
 </section>
 
 <!-- VIP -->
 <section class="sec cream" id="vip">
   <div class="wrap">
-    <p class="kick" data-id="VIP Coupon" data-en="VIP Coupon">VIP Coupon</p>
-    <h2 data-id="Datang lebih awal, bayar lebih sedikit." data-en="Come early, pay less.">Datang lebih awal, bayar lebih sedikit.</h2>
+    <p class="kick" data-ko="VIP 쿠폰" data-id="VIP Coupon" data-en="VIP Coupon">VIP Coupon</p>
+    <h2 data-ko="일찍 오면, 덜 냅니다." data-id="Datang lebih awal, bayar lebih sedikit." data-en="Come early, pay less.">Datang lebih awal, bayar lebih sedikit.</h2>
     <div class="vip">
       <div class="vipcard">
         <p class="t">CUMI OPPA · VIP</p>
         <h3>20% OFF</h3>
-        <p data-id="Berlaku di hari pembukaan Jakarta &amp; Bandung. Khusus 500 orang pertama. Satu kupon per orang." data-en="Valid on opening days in Jakarta &amp; Bandung. First 500 people only. One coupon per person.">Berlaku di hari pembukaan Jakarta &amp; Bandung. Khusus 500 orang pertama. Satu kupon per orang.</p>
-        <div class="stamp" data-id="PEDAS NENDANG · HALAL TENANG" data-en="PEDAS NENDANG · HALAL TENANG">PEDAS NENDANG · HALAL TENANG</div>
+        <p data-ko="자카르타 &amp;amp; 반둥 개점일 한정. 선착순 500명. 1인 1쿠폰." data-id="Berlaku di hari pembukaan Jakarta &amp; Bandung. Khusus 500 orang pertama. Satu kupon per orang." data-en="Valid on opening days in Jakarta &amp; Bandung. First 500 people only. One coupon per person.">Berlaku di hari pembukaan Jakarta &amp; Bandung. Khusus 500 orang pertama. Satu kupon per orang.</p>
+        <div class="stamp" data-ko="매운맛 제대로 · 할랄은 안심" data-id="PEDAS NENDANG · HALAL TENANG" data-en="PEDAS NENDANG · HALAL TENANG">PEDAS NENDANG · HALAL TENANG</div>
       </div>
 
       <div>
         <form id="vipForm" novalidate>
           <div class="two">
-            <div><label for="vname" data-id="NAMA" data-en="NAME">NAMA</label><input id="vname" name="name" type="text" autocomplete="name" placeholder="Nama kamu" data-ph-id="Nama kamu" data-ph-en="Your name"></div>
-            <div><label for="vwa" data-id="WHATSAPP" data-en="WHATSAPP">WHATSAPP</label><input id="vwa" name="wa" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xx xxxx xxxx" data-ph-id="08xx xxxx xxxx" data-ph-en="08xx xxxx xxxx"></div>
+            <div><label for="vname" data-ko="이름" data-id="NAMA" data-en="NAME">NAMA</label><input id="vname" name="name" type="text" autocomplete="name" placeholder="Nama kamu" data-ph-ko="이름" data-ph-id="Nama kamu" data-ph-en="Your name"></div>
+            <div><label for="vwa" data-ko="왓츠앱" data-id="WHATSAPP" data-en="WHATSAPP">WHATSAPP</label><input id="vwa" name="wa" type="tel" inputmode="tel" autocomplete="tel" placeholder="08xx xxxx xxxx" data-ph-ko="08xx xxxx xxxx" data-ph-id="08xx xxxx xxxx" data-ph-en="08xx xxxx xxxx"></div>
           </div>
-          <div><label for="vcity" data-id="KOTA" data-en="CITY">KOTA</label>
+          <div><label for="vcity" data-ko="도시" data-id="KOTA" data-en="CITY">KOTA</label>
             <select id="vcity" name="city">
-              <option value="jakarta" data-id="Jakarta — 5 Feb 2027" data-en="Jakarta — 5 Feb 2027">Jakarta — 5 Feb 2027</option>
-              <option value="bandung" data-id="Bandung — 20 Mar 2027" data-en="Bandung — 20 Mar 2027">Bandung — 20 Mar 2027</option>
+              <option value="jakarta" data-ko="자카르타 — 2027년 2월 5일" data-id="Jakarta — 5 Feb 2027" data-en="Jakarta — 5 Feb 2027">Jakarta — 5 Feb 2027</option>
+              <option value="bandung" data-ko="반둥 — 2027년 3월 20일" data-id="Bandung — 20 Mar 2027" data-en="Bandung — 20 Mar 2027">Bandung — 20 Mar 2027</option>
             </select>
           </div>
-          <label for="vlevel" data-id="LEVEL PEDAS FAVORIT" data-en="FAVOURITE SPICE LEVEL">LEVEL PEDAS FAVORIT</label>
+          <label for="vlevel" data-ko="좋아하는 매운맛 단계" data-id="LEVEL PEDAS FAVORIT" data-en="FAVOURITE SPICE LEVEL">LEVEL PEDAS FAVORIT</label>
           <select id="vlevel" name="level">
             <option value="1">Level 1 · Santai</option>
             <option value="2" selected>Level 2 · Nendang</option>
             <option value="3">Level 3 · Berani?</option>
           </select>
-          <button class="btn btn-p" type="submit" style="margin-top:6px" data-id="Kirim &amp; dapatkan kode" data-en="Send &amp; get my code">Kirim &amp; dapatkan kode</button>
-          <p class="fine" data-id="Dengan mengirim, kamu setuju dihubungi lewat WhatsApp soal pembukaan pop-up. Data tidak dijual." data-en="By submitting you agree to be contacted on WhatsApp about the pop-up opening. We do not sell data.">Dengan mengirim, kamu setuju dihubungi lewat WhatsApp soal pembukaan pop-up. Data tidak dijual.</p>
+          <button class="btn btn-p" type="submit" style="margin-top:6px" data-ko="보내고 코드 받기" data-id="Kirim &amp; dapatkan kode" data-en="Send &amp; get my code">Kirim &amp; dapatkan kode</button>
+          <p class="fine" data-ko="보내면 팝업 개점 소식을 왓츠앱으로 받는 데 동의하는 것입니다. 데이터는 판매하지 않습니다." data-id="Dengan mengirim, kamu setuju dihubungi lewat WhatsApp soal pembukaan pop-up. Data tidak dijual." data-en="By submitting you agree to be contacted on WhatsApp about the pop-up opening. We do not sell data.">Dengan mengirim, kamu setuju dihubungi lewat WhatsApp soal pembukaan pop-up. Data tidak dijual.</p>
           <div class="msg" id="vipMsg" role="status"></div>
         </form>
         <div class="coupon" id="coupon" role="status" aria-live="polite">
-          <p style="margin:0;font-size:11px;letter-spacing:.16em;font-weight:900;color:#8a8076" data-id="KODE VIP KAMU" data-en="YOUR VIP CODE">KODE VIP KAMU</p>
+          <p style="margin:0;font-size:11px;letter-spacing:.16em;font-weight:900;color:#8a8076" data-ko="내 VIP 코드" data-id="KODE VIP KAMU" data-en="YOUR VIP CODE">KODE VIP KAMU</p>
           <div class="code" id="couponCode">OPPA-0000</div>
-          <p data-id="Tunjukkan kode ini di kasir saat hari pembukaan. Simpan tangkapan layar — kode ini juga dikirim ke WhatsApp kamu (simulasi)." data-en="Show this code at the counter on opening day. Save a screenshot — it is also sent to your WhatsApp (simulated).">Tunjukkan kode ini di kasir saat hari pembukaan. Simpan tangkapan layar — kode ini juga dikirim ke WhatsApp kamu (simulasi).</p>
+          <p data-ko="개점일에 카운터에서 이 코드를 보여 주세요. 화면을 캡처해 두세요 — 왓츠앱으로도 보내 드립니다(시뮬레이션)." data-id="Tunjukkan kode ini di kasir saat hari pembukaan. Simpan tangkapan layar — kode ini juga dikirim ke WhatsApp kamu (simulasi)." data-en="Show this code at the counter on opening day. Save a screenshot — it is also sent to your WhatsApp (simulated).">Tunjukkan kode ini di kasir saat hari pembukaan. Simpan tangkapan layar — kode ini juga dikirim ke WhatsApp kamu (simulasi).</p>
         </div>
       </div>
     </div>
@@ -516,41 +514,41 @@ footer .big i{font-style:normal;color:var(--red)}
 <!-- PARTNER -->
 <section class="sec" id="partner">
   <div class="wrap">
-    <p class="kick" data-id="Kemitraan" data-en="Partnership">Kemitraan</p>
-    <h2 data-id="Punya tempat, atau ingin bawa brand ini?" data-en="Have a space, or want to bring this brand?">Punya tempat, atau ingin bawa brand ini?</h2>
-    <p class="desc" data-id="Kami mencari partner mal, pemasok gurita dan daging halal, serta operator F&amp;B untuk ekspansi 2027–2028." data-en="We are looking for mall partners, halal octopus and meat suppliers, and F&amp;B operators for 2027–2028 expansion.">Kami mencari partner mal, pemasok gurita dan daging halal, serta operator F&amp;B untuk ekspansi 2027–2028.</p>
+    <p class="kick" data-ko="제휴" data-id="Kemitraan" data-en="Partnership">Kemitraan</p>
+    <h2 data-ko="공간이 있으신가요, 이 브랜드를 가져가고 싶으신가요?" data-id="Punya tempat, atau ingin bawa brand ini?" data-en="Have a space, or want to bring this brand?">Punya tempat, atau ingin bawa brand ini?</h2>
+    <p class="desc" data-ko="2027–2028년 확장을 함께할 몰 파트너, 할랄 쭈꾸미·육류 공급사, F&amp;amp;B 운영사를 찾습니다." data-id="Kami mencari partner mal, pemasok gurita dan daging halal, serta operator F&amp;B untuk ekspansi 2027–2028." data-en="We are looking for mall partners, halal octopus and meat suppliers, and F&amp;B operators for 2027–2028 expansion.">Kami mencari partner mal, pemasok gurita dan daging halal, serta operator F&amp;B untuk ekspansi 2027–2028.</p>
 
     <div class="pt">
       <div class="card" style="background:rgba(255,255,255,.04)">
-        <h3 style="font-size:16px;margin-bottom:10px" data-id="Yang kami cari" data-en="What we look for">Yang kami cari</h3>
+        <h3 style="font-size:16px;margin-bottom:10px" data-ko="우리가 찾는 것" data-id="Yang kami cari" data-en="What we look for">Yang kami cari</h3>
         <ul class="hlist" style="border:0">
-          <li><span class="x" style="background:rgba(245,185,63,.18);color:#f5b93f">01</span><span data-id="Pemasok gurita mini (baby octopus) skala konsisten, 300–800 kg/bulan." data-en="Baby octopus suppliers with consistent sizing, 300–800 kg/month.">Pemasok gurita mini (baby octopus) skala konsisten, 300–800 kg/bulan.</span></li>
-          <li><span class="x" style="background:rgba(245,185,63,.18);color:#f5b93f">02</span><span data-id="Produsen saus gochujang halal &amp; bersertifikat BPOM untuk OEM." data-en="Halal, BPOM-certified gochujang producers for OEM.">Produsen saus gochujang halal &amp; bersertifikat BPOM untuk OEM.</span></li>
-          <li><span class="x" style="background:rgba(245,185,63,.18);color:#f5b93f">03</span><span data-id="Manajemen mal dengan slot pop-up 18–24 m² di Jakarta/Bandung." data-en="Mall management with 18–24 sqm pop-up slots in Jakarta/Bandung.">Manajemen mal dengan slot pop-up 18–24 m² di Jakarta/Bandung.</span></li>
-          <li><span class="x" style="background:rgba(245,185,63,.18);color:#f5b93f">04</span><span data-id="Operator F&amp;B lokal untuk lisensi wilayah." data-en="Local F&amp;B operators for territory licensing.">Operator F&amp;B lokal untuk lisensi wilayah.</span></li>
+          <li><span class="x" style="background:rgba(245,185,63,.18);color:#f5b93f">01</span><span data-ko="규격이 일정한 쭈꾸미 공급사, 월 300–800kg." data-id="Pemasok gurita mini (baby octopus) skala konsisten, 300–800 kg/bulan." data-en="Baby octopus suppliers with consistent sizing, 300–800 kg/month.">Pemasok gurita mini (baby octopus) skala konsisten, 300–800 kg/bulan.</span></li>
+          <li><span class="x" style="background:rgba(245,185,63,.18);color:#f5b93f">02</span><span data-ko="OEM을 위한 할랄·BPOM 인증 고추장 소스 제조사." data-id="Produsen saus gochujang halal &amp; bersertifikat BPOM untuk OEM." data-en="Halal, BPOM-certified gochujang producers for OEM.">Produsen saus gochujang halal &amp; bersertifikat BPOM untuk OEM.</span></li>
+          <li><span class="x" style="background:rgba(245,185,63,.18);color:#f5b93f">03</span><span data-ko="자카르타/반둥에 18–24㎡ 팝업 자리가 있는 몰." data-id="Manajemen mal dengan slot pop-up 18–24 m² di Jakarta/Bandung." data-en="Mall management with 18–24 sqm pop-up slots in Jakarta/Bandung.">Manajemen mal dengan slot pop-up 18–24 m² di Jakarta/Bandung.</span></li>
+          <li><span class="x" style="background:rgba(245,185,63,.18);color:#f5b93f">04</span><span data-ko="지역 라이선스를 맡을 현지 F&amp;amp;B 운영사." data-id="Operator F&amp;B lokal untuk lisensi wilayah." data-en="Local F&amp;B operators for territory licensing.">Operator F&amp;B lokal untuk lisensi wilayah.</span></li>
         </ul>
       </div>
 
       <div>
         <form id="ptForm" novalidate>
           <div class="two">
-            <div><label for="pco" data-id="PERUSAHAAN" data-en="COMPANY">PERUSAHAAN</label><input id="pco" type="text" placeholder="PT / Mall / Brand" data-ph-id="PT / Mall / Brand" data-ph-en="PT / Mall / Brand"></div>
-            <div><label for="pname" data-id="NAMA" data-en="NAME">NAMA</label><input id="pname" type="text" placeholder="Nama lengkap" data-ph-id="Nama lengkap" data-ph-en="Full name"></div>
+            <div><label for="pco" data-ko="회사" data-id="PERUSAHAAN" data-en="COMPANY">PERUSAHAAN</label><input id="pco" type="text" placeholder="PT / Mall / Brand" data-ph-ko="PT / 몰 / 브랜드" data-ph-id="PT / Mall / Brand" data-ph-en="PT / Mall / Brand"></div>
+            <div><label for="pname" data-ko="이름" data-id="NAMA" data-en="NAME">NAMA</label><input id="pname" type="text" placeholder="Nama lengkap" data-ph-ko="성명" data-ph-id="Nama lengkap" data-ph-en="Full name"></div>
           </div>
           <div class="two">
-            <div><label for="pemail" data-id="EMAIL" data-en="EMAIL">EMAIL</label><input id="pemail" type="email" inputmode="email" placeholder="nama@perusahaan.com" data-ph-id="nama@perusahaan.com" data-ph-en="name@company.com"></div>
-            <div><label for="ptype" data-id="JENIS" data-en="TYPE">JENIS</label>
+            <div><label for="pemail" data-ko="이메일" data-id="EMAIL" data-en="EMAIL">EMAIL</label><input id="pemail" type="email" inputmode="email" placeholder="nama@perusahaan.com" data-ph-ko="name@company.com" data-ph-id="nama@perusahaan.com" data-ph-en="name@company.com"></div>
+            <div><label for="ptype" data-ko="유형" data-id="JENIS" data-en="TYPE">JENIS</label>
               <select id="ptype">
-                <option data-id="Pemasok bahan" data-en="Ingredient supplier">Pemasok bahan</option>
-                <option data-id="Saus / OEM" data-en="Sauce / OEM">Saus / OEM</option>
-                <option data-id="Mal / Properti" data-en="Mall / Property">Mal / Properti</option>
-                <option data-id="Operator / Investor" data-en="Operator / Investor">Operator / Investor</option>
+                <option data-ko="재료 공급" data-id="Pemasok bahan" data-en="Ingredient supplier">Pemasok bahan</option>
+                <option data-ko="소스 / OEM" data-id="Saus / OEM" data-en="Sauce / OEM">Saus / OEM</option>
+                <option data-ko="몰 / 부동산" data-id="Mal / Properti" data-en="Mall / Property">Mal / Properti</option>
+                <option data-ko="운영사 / 투자자" data-id="Operator / Investor" data-en="Operator / Investor">Operator / Investor</option>
               </select>
             </div>
           </div>
-          <label for="pmsg" data-id="PESAN" data-en="MESSAGE">PESAN</label>
-          <textarea id="pmsg" placeholder="Ceritakan singkat: lokasi, kapasitas, atau produk." data-ph-id="Ceritakan singkat: lokasi, kapasitas, atau produk." data-ph-en="Briefly: location, capacity, or product."></textarea>
-          <button class="btn btn-p" type="submit" data-id="Kirim pesan" data-en="Send message">Kirim pesan</button>
+          <label for="pmsg" data-ko="메시지" data-id="PESAN" data-en="MESSAGE">PESAN</label>
+          <textarea id="pmsg" placeholder="Ceritakan singkat: lokasi, kapasitas, atau produk." data-ph-ko="간단히 알려 주세요: 위치, 규모, 제품." data-ph-id="Ceritakan singkat: lokasi, kapasitas, atau produk." data-ph-en="Briefly: location, capacity, or product."></textarea>
+          <button class="btn btn-p" type="submit" data-ko="메시지 보내기" data-id="Kirim pesan" data-en="Send message">Kirim pesan</button>
           <div class="msg" id="ptMsg" role="status"></div>
         </form>
       </div>
@@ -565,19 +563,19 @@ footer .big i{font-style:normal;color:var(--red)}
     <div class="cols">
       <div>
         <p class="big">CUMI <i>OPPA</i></p>
-        <p style="margin:8px 0 0" data-id="Gurita mini, bumbu Korea, tanpa babi. Dibuat untuk meja yang lebih ramai." data-en="Baby octopus, Korean fire, no pork. Made for a fuller table.">Gurita mini, bumbu Korea, tanpa babi. Dibuat untuk meja yang lebih ramai.</p>
+        <p style="margin:8px 0 0" data-ko="쭈꾸미, 한국 양념, 돼지고기 없이. 더 북적이는 한 상을 위해." data-id="Gurita mini, bumbu Korea, tanpa babi. Dibuat untuk meja yang lebih ramai." data-en="Baby octopus, Korean fire, no pork. Made for a fuller table.">Gurita mini, bumbu Korea, tanpa babi. Dibuat untuk meja yang lebih ramai.</p>
       </div>
       <div>
-        <h4 data-id="JELAJAHI" data-en="EXPLORE">JELAJAHI</h4>
+        <h4 data-ko="둘러보기" data-id="JELAJAHI" data-en="EXPLORE">JELAJAHI</h4>
         <ul>
-          <li><a href="#menu" data-id="Menu" data-en="Menu">Menu</a></li>
-          <li><a href="#halal" data-id="Transparansi Halal" data-en="Halal transparency">Transparansi Halal</a></li>
-          <li><a href="#popup" data-id="Jadwal Pop-up" data-en="Pop-up schedule">Jadwal Pop-up</a></li>
-          <li><a href="#partner" data-id="Kemitraan" data-en="Partnership">Kemitraan</a></li>
+          <li><a href="#menu" data-ko="메뉴" data-id="Menu" data-en="Menu">Menu</a></li>
+          <li><a href="#halal" data-ko="할랄 투명성" data-id="Transparansi Halal" data-en="Halal transparency">Transparansi Halal</a></li>
+          <li><a href="#popup" data-ko="팝업 일정" data-id="Jadwal Pop-up" data-en="Pop-up schedule">Jadwal Pop-up</a></li>
+          <li><a href="#partner" data-ko="제휴" data-id="Kemitraan" data-en="Partnership">Kemitraan</a></li>
         </ul>
       </div>
       <div>
-        <h4 data-id="HUBUNGI" data-en="CONTACT">HUBUNGI</h4>
+        <h4 data-ko="문의" data-id="HUBUNGI" data-en="CONTACT">HUBUNGI</h4>
         <ul>
           <li>hello@cumioppa.id</li>
           <li>+62 811 0000 000</li>
@@ -585,7 +583,7 @@ footer .big i{font-style:normal;color:var(--red)}
         </ul>
       </div>
     </div>
-    <div class="legal" data-id="Halaman ini adalah purwarupa (mock-up) untuk presentasi brand. Formulir tidak mengirim data ke server mana pun — isian hanya diproses di peramban kamu. Tanggal, lokasi, dan harga bersifat indikatif. Label Halal-Friendly bukan sertifikat halal BPJPH." data-en="This page is a prototype for brand presentation. Forms do not send data to any server — input is processed only in your browser. Dates, locations and prices are indicative. Halal-Friendly is not a BPJPH halal certificate.">Halaman ini adalah purwarupa (mock-up) untuk presentasi brand. Formulir tidak mengirim data ke server mana pun — isian hanya diproses di peramban kamu. Tanggal, lokasi, dan harga bersifat indikatif. Label Halal-Friendly bukan sertifikat halal BPJPH.</div>
+    <div class="legal" data-ko="이 페이지는 브랜드 발표용 시제품입니다. 양식은 어떤 서버로도 데이터를 보내지 않으며, 입력은 브라우저에서만 처리됩니다. 날짜·장소·가격은 잠정적입니다. Halal-Friendly는 BPJPH 할랄 인증서가 아닙니다. 요리 사진은 분위기 전달용 컨셉 이미지입니다." data-id="Halaman ini adalah purwarupa (mock-up) untuk presentasi brand. Formulir tidak mengirim data ke server mana pun — isian hanya diproses di peramban kamu. Tanggal, lokasi, dan harga bersifat indikatif. Label Halal-Friendly bukan sertifikat halal BPJPH. Foto makanan dan booth di halaman ini adalah gambar konsep (AI), bukan foto gerai sebenarnya." data-en="This page is a prototype for brand presentation. Forms do not send data to any server — input is processed only in your browser. Dates, locations and prices are indicative. Halal-Friendly is not a BPJPH halal certificate. The food and booth photos on this page are concept images (AI-generated), not photos of an actual store.">Halaman ini adalah purwarupa (mock-up) untuk presentasi brand. Formulir tidak mengirim data ke server mana pun — isian hanya diproses di peramban kamu. Tanggal, lokasi, dan harga bersifat indikatif. Label Halal-Friendly bukan sertifikat halal BPJPH. Foto makanan dan booth di halaman ini adalah gambar konsep (AI), bukan foto gerai sebenarnya.</div>
   </div>
 </footer>
 
@@ -594,13 +592,18 @@ footer .big i{font-style:normal;color:var(--red)}
   "use strict";
 
   /* ---------- i18n ---------- */
-  var current = 'id';
-  function applyLang(lang){
+  var LANGS = ['ko','id','en'];
+  var DEF = 'id';
+  var current = DEF;
+  function applyLang(lang, updateUrl){
+    if (LANGS.indexOf(lang) < 0) lang = DEF;
     current = lang;
     document.documentElement.lang = lang;
-    document.getElementById('btn-id').classList.toggle('on', lang==='id');
-    document.getElementById('btn-en').classList.toggle('on', lang==='en');
-    var nodes = document.querySelectorAll('[data-id][data-en]');
+    for (var b=0;b<LANGS.length;b++){
+      var btn = document.getElementById('btn-'+LANGS[b]);
+      if (btn) btn.classList.toggle('on', LANGS[b] === lang);
+    }
+    var nodes = document.querySelectorAll('[data-ko][data-id][data-en]');
     for (var i=0;i<nodes.length;i++){
       var el = nodes[i];
       var txt = el.getAttribute('data-'+lang);
@@ -609,14 +612,29 @@ footer .big i{font-style:normal;color:var(--red)}
         el.innerHTML = txt;
       }
     }
-    var phs = document.querySelectorAll('[data-ph-id][data-ph-en]');
+    var phs = document.querySelectorAll('[data-ph-ko][data-ph-id][data-ph-en]');
     for (var j=0;j<phs.length;j++){
       phs[j].setAttribute('placeholder', phs[j].getAttribute('data-ph-'+lang));
     }
-    try{ localStorage.setItem('cumioppa_lang', lang); }catch(e){}
+    var imgs = document.querySelectorAll('[data-alt-ko][data-alt-id][data-alt-en]');
+    for (var k=0;k<imgs.length;k++){
+      imgs[k].setAttribute('alt', imgs[k].getAttribute('data-alt-'+lang));
+    }
+    try{ localStorage.setItem('cumi_lang', lang); }catch(e){}
+    if (updateUrl){
+      try{
+        var u = new URL(location.href);
+        if (lang === DEF) u.searchParams.delete('lang'); else u.searchParams.set('lang', lang);
+        history.replaceState(null, '', u.pathname + u.search + u.hash);
+      }catch(e){}
+    }
   }
-  document.getElementById('btn-id').addEventListener('click', function(){ applyLang('id'); });
-  document.getElementById('btn-en').addEventListener('click', function(){ applyLang('en'); });
+  for (var lb=0;lb<LANGS.length;lb++){
+    (function(l){
+      var btn = document.getElementById('btn-'+l);
+      if (btn) btn.addEventListener('click', function(){ applyLang(l, true); });
+    })(LANGS[lb]);
+  }
 
   /* ---------- menu filter ---------- */
   var fbtns = document.querySelectorAll('.filters button');
@@ -666,9 +684,9 @@ footer .big i{font-style:normal;color:var(--red)}
   var coupon = document.getElementById('coupon');
   var couponCode = document.getElementById('couponCode');
   var T = {
-    req: { id:'Nama dan nomor WhatsApp wajib diisi.', en:'Name and WhatsApp number are required.' },
-    phone: { id:'Nomor WhatsApp belum benar. Contoh: 0812 3456 7890', en:'That WhatsApp number looks wrong. Example: 0812 3456 7890' },
-    ok: { id:'Berhasil. Kode VIP kamu sudah dibuat di bawah.', en:'Done. Your VIP code is ready below.' }
+    req: { id:'Nama dan nomor WhatsApp wajib diisi.', en:'Name and WhatsApp number are required.', ko:'이름과 왓츠앱 번호를 입력해 주세요.' },
+    phone: { id:'Nomor WhatsApp belum benar. Contoh: 0812 3456 7890', en:'That WhatsApp number looks wrong. Example: 0812 3456 7890', ko:'왓츠앱 번호가 올바르지 않습니다. 예: 0812 3456 7890' },
+    ok: { id:'Berhasil. Kode VIP kamu sudah dibuat di bawah.', en:'Done. Your VIP code is ready below.', ko:'완료. VIP 코드가 아래에 생성되었습니다.' }
   };
   function t(k){ return T[k][current]; }
 
@@ -696,9 +714,9 @@ footer .big i{font-style:normal;color:var(--red)}
   var pt = document.getElementById('ptForm');
   var ptMsg = document.getElementById('ptMsg');
   var PT = {
-    req: { id:'Perusahaan, nama, dan email wajib diisi.', en:'Company, name and email are required.' },
-    email: { id:'Alamat email belum benar.', en:'That email address looks wrong.' },
-    ok: { id:'Terkirim. Tim kami akan membalas dalam 3 hari kerja (simulasi).', en:'Sent. Our team will reply within 3 working days (simulated).' }
+    req: { id:'Perusahaan, nama, dan email wajib diisi.', en:'Company, name and email are required.', ko:'회사, 이름, 이메일을 입력해 주세요.' },
+    email: { id:'Alamat email belum benar.', en:'That email address looks wrong.', ko:'이메일 주소가 올바르지 않습니다.' },
+    ok: { id:'Terkirim. Tim kami akan membalas dalam 3 hari kerja (simulasi).', en:'Sent. Our team will reply within 3 working days (simulated).', ko:'전송되었습니다. 3영업일 안에 답변드립니다(시뮬레이션).' }
   };
   function pt_(k){ return PT[k][current]; }
   pt.addEventListener('submit', function(e){
@@ -713,10 +731,10 @@ footer .big i{font-style:normal;color:var(--red)}
   });
 
   /* ---------- restore ---------- */
-  try{
-    var saved = localStorage.getItem('cumioppa_lang');
-    if (saved === 'en') applyLang('en');
-  }catch(e){}
+  var startLang = null;
+  try{ startLang = new URLSearchParams(location.search).get('lang'); }catch(e){}
+  if (!startLang){ try{ startLang = localStorage.getItem('cumi_lang') || localStorage.getItem('cumioppa_lang'); }catch(e){} }
+  if (startLang && LANGS.indexOf(startLang) > -1) applyLang(startLang, false);
 })();
 </script>
 </body>
